@@ -44,6 +44,18 @@ function canon(list, unknown) {
   });
 }
 
+/**
+ * Perfume de referência que a marca cita na descrição, nas várias redações usadas:
+ * "agradará aqueles que apreciam a fragrância X", "agradará quem aprecia o perfume X",
+ * "agradará àqueles que buscam características olfativas similares ao X".
+ */
+export function refFrom(text) {
+  const m = text.match(
+    /[Aa]gradará\s+(?:àqueles|aqueles|aos|quem)\s+(?:que\s+)?(?:apreciam|aprecia|buscam\s+características\s+olfativas\s+similares)\s+(?:(?:ao|à|às|a)\s+)?(?:versões\s+atuais\s+do\s+)?(?:(?:a\s+)?fragrância\s+(?:clássica\s+)?|o\s+perfume\s+)?([A-Z0-9ÀÁÂÉÍÓÚÊÔ'*][^.]{1,90}?)(?:\.(?:\s|$)|,|\s+lançad[oa]\s|\s+\(diferente|\s+em\s+suas|$)/,
+  );
+  return m?.[1]?.trim() || null;
+}
+
 /* ——— Leitura de uma página ——— */
 const LABELS = /^(saída|impacto inicial|notas de corpo|ponto central do perfume|notas de fundo|impressão duradoura|descrição)$/i;
 
@@ -62,7 +74,7 @@ function section(lines, start, end) {
 function extract(url, html) {
   const lines = textOf(html).split("\n");
   const titleLine = html.match(/<title>([\s\S]*?)<\/title>/)?.[1] ?? "";
-  const rawName = decode(titleLine).replace(/\s+/g, " ").replace(/\s*[–-]\s*In The Box Perfumes\s*$/i, "").trim();
+  const rawName = decode(titleLine).replace(/\s+/g, " ").replace(/\s*[–|-]\s*In The Box Perfumes\s*$/i, "").trim();
   if (!rawName) return null;
   const size = rawName.match(/(\d{2,3})\s*ml\b/i)?.[1];
   const name = rawName
@@ -78,7 +90,7 @@ function extract(url, html) {
   const text = lines.join(" ");
   const desc = text.slice(text.search(/\bDescrição\b/));
   const g = desc.match(/é um perfume [^.]*?\b(masculino|feminino|unissex|compartilhável)\b/i)?.[1]?.toLowerCase();
-  const ref = desc.match(/agradará aqueles que apreciam a fragrância\s+([^.]{2,80}?)\s*\./i)?.[1]?.trim();
+  const ref = refFrom(desc);
 
   const unknown = [];
   const notes = top || heart || base ? { top: canon(top ?? [], unknown), heart: canon(heart ?? [], unknown), base: canon(base ?? [], unknown) } : null;
@@ -111,7 +123,16 @@ async function productUrls() {
 async function main() {
   if (args.includes("--retranslate")) {
     const db = JSON.parse(fs.readFileSync(OUT, "utf8"));
+    // Descrições de todos os produtos numa só leitura (products.json), para reler a referência citada.
+    const desc = new Map();
+    for (let page = 1; page <= 5; page++) {
+      const j = JSON.parse(await get(`${BASE}/products.json?limit=250&page=${page}`));
+      for (const p of j.products) desc.set(`${BASE}/products/${p.handle}`, decode(p.body_html.replace(/<[^>]+>/g, " ")).replace(/\s+/g, " "));
+      if (j.products.length < 250) break;
+    }
     for (const it of db.items) {
+      it.name = it.name.replace(/\s*[|–-]\s*In The Box Perfumes\s*$/i, "").trim();
+      if (desc.has(it.url)) it.inspiredName = refFrom(desc.get(it.url));
       const unknown = [];
       const r = it.notesRaw ?? {};
       it.notes = r.top || r.heart || r.base ? { top: canon(r.top ?? [], unknown), heart: canon(r.heart ?? [], unknown), base: canon(r.base ?? [], unknown) } : null;

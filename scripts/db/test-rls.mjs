@@ -290,7 +290,7 @@ await as("authenticated", ADMIN, async () => {
   await db.exec(`insert into import_drafts (source, url, brand_slug, payload) values
     ('in-the-box', 'https://itb.local/a', 'in-the-box', '{"name":"Copia Pub","brandName":"In The Box","family":"Cítrica Aromática","inspiredName":"${refName}","notes":{"top":["Bergamota"],"heart":[],"base":[]}}'),
     ('in-the-box', 'https://itb.local/b', 'in-the-box', '{"name":"Outra","brandName":"In The Box","inspiredName":"Desconhecido X"}')`);
-  const ids = (await db.query(`select id, url from import_drafts where source = 'in-the-box' order by url`)).rows;
+  const ids = (await db.query(`select id, url from import_drafts where url like 'https://itb.local/%' order by url`)).rows;
   await as("authenticated", ADMIN, async () => {
     const a = await tryq(`select public.approve_draft('${ids[0].id}') as id`);
     const b = await tryq(`select public.approve_draft('${ids[1].id}') as id`);

@@ -1889,5 +1889,482 @@
    "doce": 0.2,
    "ambarado": 0.2
   }
+ },
+ "lima": {
+  "name": "Lima",
+  "weights": {
+   "citrico": 1,
+   "verde": 0.3
+  }
+ },
+ "alga marinha": {
+  "name": "Alga marinha",
+  "weights": {
+   "aromatico": 0.4,
+   "verde": 0.4
+  }
+ },
+ "licor": {
+  "name": "Licor",
+  "weights": {
+   "doce": 0.6,
+   "frutado": 0.3
+  }
+ },
+ "manteiga de cacau": {
+  "name": "Manteiga de cacau",
+  "weights": {
+   "doce": 0.7
+  }
+ },
+ "flor de framboesa": {
+  "name": "Flor de framboesa",
+  "weights": {
+   "floral": 0.6,
+   "frutado": 0.5
+  }
+ },
+ "flor de baunilha": {
+  "name": "Flor de baunilha",
+  "weights": {
+   "floral": 0.5,
+   "doce": 0.6
+  }
+ },
+ "violeta de parma": {
+  "name": "Violeta de Parma",
+  "weights": {
+   "floral": 1,
+   "almiscarado": 0.2
+  }
+ },
+ "ameixa mirabelle": {
+  "name": "Ameixa mirabelle",
+  "weights": {
+   "frutado": 1,
+   "doce": 0.3
+  }
+ },
+ "cravo-frances": {
+  "name": "Cravo-francês",
+  "weights": {
+   "floral": 0.6,
+   "verde": 0.4
+  }
+ },
+ "mate": {
+  "name": "Mate",
+  "weights": {
+   "verde": 0.7,
+   "aromatico": 0.4
+  }
+ },
+ "pasta de nozes de cacau": {
+  "name": "Pasta de nozes de cacau",
+  "weights": {
+   "doce": 0.8,
+   "amadeirado": 0.2
+  }
+ },
+ "couro camurca": {
+  "name": "Couro camurça",
+  "weights": {
+   "almiscarado": 0.6,
+   "amadeirado": 0.4
+  }
+ },
+ "oleo de monoi": {
+  "name": "Óleo de monoi",
+  "weights": {
+   "floral": 0.8,
+   "doce": 0.3
+  }
+ },
+ "dama-da-noite": {
+  "name": "Dama-da-noite",
+  "weights": {
+   "floral": 1
+  }
+ },
+ "feno": {
+  "name": "Feno",
+  "weights": {
+   "verde": 0.6,
+   "aromatico": 0.4,
+   "doce": 0.2
+  }
+ },
+ "ambar vermelho": {
+  "name": "Âmbar vermelho",
+  "weights": {
+   "ambarado": 1,
+   "especiado": 0.2
+  }
+ },
+ "acai": {
+  "name": "Açaí",
+  "weights": {
+   "frutado": 0.9
+  }
+ },
+ "madeira loira": {
+  "name": "Madeira loira",
+  "weights": {
+   "amadeirado": 1
+  }
+ },
+ "ambar cristal": {
+  "name": "Âmbar cristal",
+  "weights": {
+   "ambarado": 1
+  }
+ },
+ "flor de nectarina": {
+  "name": "Flor de nectarina",
+  "weights": {
+   "floral": 0.5,
+   "frutado": 0.6
+  }
+ },
+ "chantilly": {
+  "name": "Chantilly",
+  "weights": {
+   "doce": 0.9
+  }
+ },
+ "sabonete preto": {
+  "name": "Sabonete preto",
+  "weights": {
+   "almiscarado": 0.6,
+   "aromatico": 0.3
+  }
+ },
+ "murta": {
+  "name": "Murta",
+  "weights": {
+   "aromatico": 0.8,
+   "verde": 0.4
+  }
+ },
+ "madeiras brancas": {
+  "name": "Madeiras brancas",
+  "weights": {
+   "amadeirado": 0.9,
+   "almiscarado": 0.3
+  }
+ },
+ "madeiras exoticas": {
+  "name": "Madeiras exóticas",
+  "weights": {
+   "amadeirado": 1
+  }
+ },
+ "agua de rosas": {
+  "name": "Água de rosas",
+  "weights": {
+   "floral": 1
+  }
+ },
+ "peonia aquatica": {
+  "name": "Peônia aquática",
+  "weights": {
+   "floral": 0.8,
+   "verde": 0.2
+  }
+ },
+ "linho": {
+  "name": "Linho",
+  "weights": {
+   "almiscarado": 0.7
+  }
+ },
+ "jacinto d'agua": {
+  "name": "Jacinto d'água",
+  "weights": {
+   "floral": 0.7,
+   "verde": 0.4
+  }
+ },
+ "pitosporo": {
+  "name": "Pitosporo",
+  "weights": {
+   "floral": 1
+  }
+ },
+ "mirtilo": {
+  "name": "Mirtilo",
+  "weights": {
+   "frutado": 1
+  }
+ },
+ "madeira": {
+  "name": "Madeira",
+  "weights": {
+   "amadeirado": 1
+  }
+ },
+ "absinto": {
+  "name": "Absinto",
+  "weights": {
+   "aromatico": 0.8,
+   "verde": 0.4
+  }
+ },
+ "malte": {
+  "name": "Malte",
+  "weights": {
+   "doce": 0.4,
+   "amadeirado": 0.5
+  }
+ },
+ "turfa": {
+  "name": "Turfa",
+  "weights": {
+   "amadeirado": 0.5,
+   "especiado": 0.3
+  }
+ },
+ "vodka": {
+  "name": "Vodka",
+  "weights": {
+   "aromatico": 0.3,
+   "citrico": 0.2
+  }
+ },
+ "gin": {
+  "name": "Gin",
+  "weights": {
+   "aromatico": 0.6,
+   "verde": 0.3,
+   "citrico": 0.2
+  }
+ },
+ "rosa-cha": {
+  "name": "Rosa-chá",
+  "weights": {
+   "floral": 1
+  }
+ },
+ "flor de tabaco": {
+  "name": "Flor de tabaco",
+  "weights": {
+   "floral": 0.5,
+   "doce": 0.3,
+   "ambarado": 0.3
+  }
+ },
+ "frutas secas": {
+  "name": "Frutas secas",
+  "weights": {
+   "frutado": 0.7,
+   "doce": 0.4
+  }
+ },
+ "vitoria-regia": {
+  "name": "Vitória-régia",
+  "weights": {
+   "floral": 0.7,
+   "verde": 0.3
+  }
+ },
+ "notas lactonicas": {
+  "name": "Notas lactônicas",
+  "weights": {
+   "doce": 0.6,
+   "almiscarado": 0.3
+  }
+ },
+ "maca do amor": {
+  "name": "Maçã do amor",
+  "weights": {
+   "frutado": 0.7,
+   "doce": 0.7
+  }
+ },
+ "nardo do himalaia": {
+  "name": "Nardo do Himalaia",
+  "weights": {
+   "amadeirado": 0.6,
+   "aromatico": 0.4
+  }
+ },
+ "frutas": {
+  "name": "Frutas",
+  "weights": {
+   "frutado": 1
+  }
+ },
+ "frutas tropicais": {
+  "name": "Frutas tropicais",
+  "weights": {
+   "frutado": 1
+  }
+ },
+ "agua de coco": {
+  "name": "Água de coco",
+  "weights": {
+   "frutado": 0.5,
+   "doce": 0.3
+  }
+ },
+ "estragao": {
+  "name": "Estragão",
+  "weights": {
+   "aromatico": 0.9
+  }
+ },
+ "shisso": {
+  "name": "Shissô",
+  "weights": {
+   "aromatico": 0.8,
+   "verde": 0.4
+  }
+ },
+ "limao cristalizado": {
+  "name": "Limão cristalizado",
+  "weights": {
+   "citrico": 0.8,
+   "doce": 0.4
+  }
+ },
+ "panacota": {
+  "name": "Panacota",
+  "weights": {
+   "doce": 0.9
+  }
+ },
+ "cha darjeeling": {
+  "name": "Chá Darjeeling",
+  "weights": {
+   "aromatico": 0.6,
+   "verde": 0.3
+  }
+ },
+ "pera glaceada": {
+  "name": "Pera glaceada",
+  "weights": {
+   "frutado": 0.7,
+   "doce": 0.6
+  }
+ },
+ "creme de baunilha": {
+  "name": "Creme de baunilha",
+  "weights": {
+   "doce": 1
+  }
+ },
+ "jujuba": {
+  "name": "Jujuba",
+  "weights": {
+   "frutado": 0.6,
+   "doce": 0.4
+  }
+ },
+ "acucar cristalizado": {
+  "name": "Açúcar cristalizado",
+  "weights": {
+   "doce": 1
+  }
+ },
+ "cana-de-acucar": {
+  "name": "Cana-de-açúcar",
+  "weights": {
+   "doce": 0.9,
+   "verde": 0.2
+  }
+ },
+ "pau-de-lagoa": {
+  "name": "Pau-de-lagoa",
+  "weights": {
+   "amadeirado": 1
+  }
+ },
+ "thanaka": {
+  "name": "Thanaka",
+  "weights": {
+   "amadeirado": 0.8
+  }
+ },
+ "casca de baunilha negra": {
+  "name": "Casca de baunilha negra",
+  "weights": {
+   "doce": 0.8,
+   "ambarado": 0.3
+  }
+ },
+ "notas orientais": {
+  "name": "Notas orientais",
+  "weights": {
+   "ambarado": 0.8,
+   "especiado": 0.4
+  }
+ },
+ "flor de gengibre": {
+  "name": "Flor de gengibre",
+  "weights": {
+   "floral": 0.6,
+   "especiado": 0.4
+  }
+ },
+ "notas salgadas": {
+  "name": "Notas salgadas",
+  "weights": {
+   "aromatico": 0.4
+  }
+ },
+ "kulfi": {
+  "name": "Kulfi",
+  "weights": {
+   "doce": 0.8,
+   "especiado": 0.2
+  }
+ },
+ "trufa": {
+  "name": "Trufa",
+  "weights": {
+   "amadeirado": 0.5
+  }
+ },
+ "papiro": {
+  "name": "Papiro",
+  "weights": {
+   "amadeirado": 0.7,
+   "verde": 0.3
+  }
+ },
+ "kyphi": {
+  "name": "Kyphi",
+  "weights": {
+   "ambarado": 0.6,
+   "especiado": 0.5
+  }
+ },
+ "acorde de polvora": {
+  "name": "Acorde de pólvora",
+  "weights": {
+   "especiado": 0.4,
+   "amadeirado": 0.3
+  }
+ },
+ "acorde jb": {
+  "name": "Acorde JB",
+  "weights": {
+   "amadeirado": 0.5,
+   "ambarado": 0.3
+  }
+ },
+ "sementes de cenoura": {
+  "name": "Sementes de cenoura",
+  "weights": {
+   "amadeirado": 0.5,
+   "aromatico": 0.4
+  }
+ },
+ "espinheiro-branco": {
+  "name": "Espinheiro-branco",
+  "weights": {
+   "floral": 0.8,
+   "verde": 0.2
+  }
  }
 }

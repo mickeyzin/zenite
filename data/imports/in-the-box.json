@@ -1,0 +1,7808 @@
+{
+  "brand": "In The Box",
+  "source": "https://intheboxperfumes.com.br",
+  "items": [
+    {
+      "url": "https://intheboxperfumes.com.br/products/power-commander-100ml",
+      "name": "Power Commander",
+      "size": "100 ML",
+      "gender": "Masculino",
+      "family": "Oriental Baunilha",
+      "notes": {
+        "top": [
+          "Cereja",
+          "Tangerina"
+        ],
+        "heart": [
+          "Especiarias",
+          "Lavanda"
+        ],
+        "base": [
+          "Baunilha",
+          "Castanha",
+          "Amberwood"
+        ]
+      },
+      "notesRaw": {
+        "top": [
+          "Cereja",
+          "Mandarina"
+        ],
+        "heart": [
+          "Especiarias",
+          "Lavanda"
+        ],
+        "base": [
+          "Baunilha",
+          "Castanha",
+          "Madeira de Âmbar"
+        ]
+      },
+      "unknownNotes": [],
+      "inspiredName": "Stronger With You Powerfully",
+      "review": "ok",
+      "fetchedAt": "2026-12-01T01:31:42.047Z"
+    },
+    {
+      "url": "https://intheboxperfumes.com.br/products/green-crown-100ml",
+      "name": "Green Crown",
+      "size": "100 ML",
+      "gender": "Masculino",
+      "family": "Cítrica Aromática",
+      "notes": {
+        "top": [
+          "Bergamota",
+          "Pimenta-rosa",
+          "Baga timur"
+        ],
+        "heart": [
+          "Rosa",
+          "Cassis",
+          "Gerânio"
+        ],
+        "base": [
+          "Vetiver",
+          "Amberwood",
+          "Cedro"
+        ]
+      },
+      "notesRaw": {
+        "top": [
+          "Bergamota",
+          "Pimenta Rosa",
+          "Pimenta Timur"
+        ],
+        "heart": [
+          "Rosa",
+          "Groselha Preta",
+          "Gerânio"
+        ],
+        "base": [
+          "Vetiver",
+          "Madeira de Âmbar",
+          "Cedro"
+        ]
+      },
+      "unknownNotes": [],
+      "inspiredName": "Wild Vetiver",
+      "review": "ok",
+      "fetchedAt": "2026-12-01T01:31:52.784Z"
+    },
+    {
+      "url": "https://intheboxperfumes.com.br/products/le-coton-blanc-100ml",
+      "name": "Le Coton Blanc",
+      "size": "100 ML",
+      "gender": "Feminino",
+      "family": "Floral Amadeirada Almiscarada",
+      "notes": {
+        "top": [
+          "Aldeídos",
+          "Bergamota"
+        ],
+        "heart": [
+          "Flor de laranjeira"
+        ],
+        "base": [
+          "Almíscar branco",
+          "Cedro"
+        ]
+      },
+      "notesRaw": {
+        "top": [
+          "Aldeídos",
+          "Bergamota"
+        ],
+        "heart": [
+          "Flor de Laranjeira"
+        ],
+        "base": [
+          "Musk Branco",
+          "Cedro"
+        ]
+      },
+      "unknownNotes": [],
+      "inspiredName": "Cedar Chic",
+      "review": "ok",
+      "fetchedAt": "2026-12-01T01:32:03.438Z"
+    },
+    {
+      "url": "https://intheboxperfumes.com.br/products/up-fresh-100ml",
+      "name": "Up Fresh",
+      "size": "100 ML",
+      "gender": "Masculino",
+      "family": "Fougère Aromática Amadeirada",
+      "notes": {
+        "top": [
+          "Limão",
+          "Tangerina",
+          "Bergamota"
+        ],
+        "heart": [
+          "Acorde de pólvora",
+          "Zimbro",
+          "Noz-moscada",
+          "Pimenta",
+          "Lavanda",
+          "Jasmim"
+        ],
+        "base": [
+          "Sândalo",
+          "Vetiver",
+          "Cedro"
+        ]
+      },
+      "notesRaw": {
+        "top": [
+          "Limão",
+          "Mandarina",
+          "Bergamota"
+        ],
+        "heart": [
+          "Acorde de Pólvora",
+          "Bagas de Zimbro",
+          "Noz-moscada",
+          "Pimenta",
+          "Lavanda",
+          "Jasmim"
+        ],
+        "base": [
+          "Sândalo",
+          "Vetiver",
+          "Cedro"
+        ]
+      },
+      "unknownNotes": [],
+      "inspiredName": "Himalaya",
+      "review": "ok",
+      "fetchedAt": "2026-12-01T01:32:18.403Z"
+    },
+    {
+      "url": "https://intheboxperfumes.com.br/products/light-of-freedom-100ml",
+      "name": "Light Of Freedom",
+      "size": "100 ML",
+      "gender": "Feminino",
+      "family": "Âmbar Floral",
+      "notes": {
+        "top": [
+          "Lótus"
+        ],
+        "heart": [
+          "Jasmim",
+          "Pimenta-rosa",
+          "Elemi"
+        ],
+        "base": [
+          "Sândalo",
+          "Mirra",
+          "Kyphi",
+          "Canela"
+        ]
+      },
+      "notesRaw": {
+        "top": [
+          "Lótus Azul"
+        ],
+        "heart": [
+          "Jasmim",
+          "Pimenta Rosa",
+          "Elemi"
+        ],
+        "base": [
+          "Sândalo",
+          "Mirra",
+          "Kyphi",
+          "Canela"
+        ]
+      },
+      "unknownNotes": [],
+      "inspiredName": "Nomade Lumière D'Égypte",
+      "review": "ok",
+      "fetchedAt": "2026-12-01T01:32:29.171Z"
+    },
+    {
+      "url": "https://intheboxperfumes.com.br/products/dream-in-bloom-100ml",
+      "name": "Dream In Bloom",
+      "size": "100 ML",
+      "gender": "Feminino",
+      "family": "Floral",
+      "notes": {
+        "top": [
+          "Pimenta-rosa",
+          "Tangerina",
+          "Bergamota"
+        ],
+        "heart": [
+          "Rosa",
+          "Notas atalcadas",
+          "Peônia",
+          "Lírio-do-vale"
+        ],
+        "base": [
+          "Almíscar",
+          "Ambroxan",
+          "Madeira de cashmere",
+          "Baunilha"
+        ]
+      },
+      "notesRaw": {
+        "top": [
+          "Pimenta Rosa",
+          "Mandarina",
+          "Bergamota"
+        ],
+        "heart": [
+          "Rosa",
+          "Notas Atalcadas",
+          "Peônia",
+          "Lírio-do-Vale"
+        ],
+        "base": [
+          "Musk",
+          "Ambroxan",
+          "Madeira de Cashmere",
+          "Baunilha"
+        ]
+      },
+      "unknownNotes": [],
+      "inspiredName": "Eladaria",
+      "review": "ok",
+      "fetchedAt": "2026-12-01T01:32:40.066Z"
+    },
+    {
+      "url": "https://intheboxperfumes.com.br/products/mohan-100ml",
+      "name": "Mohan",
+      "size": "100 ML",
+      "gender": "Masculino",
+      "family": "Cítrica",
+      "notes": {
+        "top": [
+          "Toranja",
+          "Tangerina",
+          "Bergamota",
+          "Limão"
+        ],
+        "heart": [
+          "Açafrão",
+          "Gengibre",
+          "Jasmim",
+          "Íris",
+          "Rosa"
+        ],
+        "base": [
+          "Vetiver",
+          "Açúcar",
+          "Âmbar",
+          "Patchouli",
+          "Musgo de carvalho",
+          "Almíscar"
+        ]
+      },
+      "notesRaw": {
+        "top": [
+          "Toranja",
+          "Mandarina",
+          "Bergamota",
+          "Limão"
+        ],
+        "heart": [
+          "Açafrão",
+          "Gengibre",
+          "Jasmim",
+          "Íris",
+          "Rosa"
+        ],
+        "base": [
+          "Vetiver",
+          "Açúcar",
+          "Âmbar",
+          "Patchouli",
+          "Musgo de Carvalho",
+          "Musk"
+        ]
+      },
+      "unknownNotes": [],
+      "inspiredName": "Tiger Eye Power",
+      "review": "ok",
+      "fetchedAt": "2026-12-01T01:32:50.839Z"
+    },
+    {
+      "url": "https://intheboxperfumes.com.br/products/schauy-100ml",
+      "name": "Schauy",
+      "size": "100 ML",
+      "gender": "Feminino",
+      "family": "Chipre Floral",
+      "notes": {
+        "top": [
+          "Amora",
+          "Flor de sabugueiro"
+        ],
+        "heart": [
+          "Jasmim sambac",
+          "Jasmim"
+        ],
+        "base": [
+          "Notas amadeiradas",
+          "Carvalho"
+        ]
+      },
+      "notesRaw": {
+        "top": [
+          "Amora",
+          "Sabugueiro"
+        ],
+        "heart": [
+          "Jasmim Sambac",
+          "Jasmim"
+        ],
+        "base": [
+          "Notas Amadeiradas",
+          "Carvalho"
+        ]
+      },
+      "unknownNotes": [],
+      "inspiredName": "Miss Dior Essence",
+      "review": "ok",
+      "fetchedAt": "2026-12-01T01:33:01.604Z"
+    },
+    {
+      "url": "https://intheboxperfumes.com.br/products/vaniglia-magnific-extrait-100ml",
+      "name": "Vaniglia Magnific Extrait",
+      "size": "100 ML",
+      "gender": "Unissex",
+      "family": "Oriental Baunilha",
+      "notes": {
+        "top": [
+          "Baunilha",
+          "Especiarias"
+        ],
+        "heart": [
+          "Baunilha"
+        ],
+        "base": [
+          "Âmbar",
+          "Opoponax",
+          "Almíscar"
+        ]
+      },
+      "notesRaw": {
+        "top": [
+          "Baunilha",
+          "Especiarias"
+        ],
+        "heart": [
+          "Baunilha"
+        ],
+        "base": [
+          "Âmbar",
+          "Opoponax",
+          "Musk"
+        ]
+      },
+      "unknownNotes": [],
+      "inspiredName": "Vanille Planifolia Extrait 21",
+      "review": "ok",
+      "fetchedAt": "2026-12-01T01:33:12.239Z"
+    },
+    {
+      "url": "https://intheboxperfumes.com.br/products/aggraziata-100ml",
+      "name": "Aggraziata",
+      "size": "100 ML",
+      "gender": "Feminino",
+      "family": "Floral Frutada Gourmand",
+      "notes": {
+        "top": [
+          "Framboesa",
+          "Licor",
+          "Bergamota"
+        ],
+        "heart": [
+          "Folha de violeta",
+          "Rosa"
+        ],
+        "base": [
+          "Couro",
+          "Manteiga de cacau",
+          "Cedro"
+        ]
+      },
+      "notesRaw": {
+        "top": [
+          "Framboesa",
+          "Licor",
+          "Bergamota da Calábria"
+        ],
+        "heart": [
+          "Folha de Violeta",
+          "Rosa"
+        ],
+        "base": [
+          "Couro",
+          "Manteiga de Cacau",
+          "Cedro"
+        ]
+      },
+      "unknownNotes": [],
+      "inspiredName": "La Vie Est Belle L’Elixir",
+      "review": "ok",
+      "fetchedAt": "2026-12-01T01:33:22.909Z"
+    },
+    {
+      "url": "https://intheboxperfumes.com.br/products/makathen-100ml",
+      "name": "Makathén",
+      "size": null,
+      "gender": "Masculino",
+      "family": "Chipre",
+      "notes": {
+        "top": [
+          "Abacaxi",
+          "Toranja",
+          "Bergamota"
+        ],
+        "heart": [
+          "Cedro",
+          "Patchouli",
+          "Jasmim"
+        ],
+        "base": [
+          "Musgo de carvalho",
+          "Notas amadeiradas"
+        ]
+      },
+      "notesRaw": {
+        "top": [
+          "Abacaxi",
+          "Toranja",
+          "Bergamota"
+        ],
+        "heart": [
+          "Cedro",
+          "Patchouli",
+          "Jasmim"
+        ],
+        "base": [
+          "Musgo de Carvalho",
+          "Notas Amadeiradas"
+        ]
+      },
+      "unknownNotes": [],
+      "inspiredName": null,
+      "review": "ok",
+      "fetchedAt": "2026-12-01T01:33:33.619Z"
+    },
+    {
+      "url": "https://intheboxperfumes.com.br/products/pinkish-100ml",
+      "name": "Pinkish",
+      "size": null,
+      "gender": "Feminino",
+      "family": "Floral Frutada",
+      "notes": {
+        "top": [
+          "Champanhe",
+          "Pimenta-rosa"
+        ],
+        "heart": [
+          "Flor de pessegueiro",
+          "Rosa"
+        ],
+        "base": [
+          "Almíscar branco",
+          "Notas amadeiradas"
+        ]
+      },
+      "notesRaw": {
+        "top": [
+          "Champanhe Rosé",
+          "Pimenta Rosa"
+        ],
+        "heart": [
+          "Flor de Pêssego",
+          "Rosa"
+        ],
+        "base": [
+          "Musk Branco",
+          "Notas Amadeiradas"
+        ]
+      },
+      "unknownNotes": [],
+      "inspiredName": "212 Vip Rosé",
+      "review": "ok",
+      "fetchedAt": "2026-12-01T01:33:44.183Z"
+    },
+    {
+      "url": "https://intheboxperfumes.com.br/products/supremo-absolu-100ml",
+      "name": "Supremo Absolu",
+      "size": "100 ML",
+      "gender": "Masculino",
+      "family": "Chipre Frutada",
+      "notes": {
+        "top": [
+          "Bergamota",
+          "Limão",
+          "Cassis",
+          "Toranja",
+          "Gengibre"
+        ],
+        "heart": [
+          "Abacaxi",
+          "Patchouli",
+          "Pimenta-rosa",
+          "Cardamomo",
+          "Canela"
+        ],
+        "base": [
+          "Vetiver",
+          "Madeira de cashmere",
+          "Ládano",
+          "Ambroxan",
+          "Almíscar",
+          "Musgo de carvalho"
+        ]
+      },
+      "notesRaw": {
+        "top": [
+          "Bergamota",
+          "Limão",
+          "Groselha Preta",
+          "Toranja",
+          "Gengibre"
+        ],
+        "heart": [
+          "Abacaxi",
+          "Patchouli",
+          "Pimenta Rosa",
+          "Cardamomo",
+          "Canela"
+        ],
+        "base": [
+          "Vetiver do Haiti",
+          "Madeira de Cashmere",
+          "Ládano",
+          "Ambroxan",
+          "Musk",
+          "Musgo de Carvalho"
+        ]
+      },
+      "unknownNotes": [],
+      "inspiredName": "Absolu Aventus",
+      "review": "ok",
+      "fetchedAt": "2026-12-01T01:33:54.813Z"
+    },
+    {
+      "url": "https://intheboxperfumes.com.br/products/delight-chapter-ii-legends-never-die-75ml",
+      "name": "Delight",
+      "size": null,
+      "gender": "Masculino",
+      "family": "Chipre Aromática Fresca",
+      "notes": {
+        "top": [
+          "Bergamota",
+          "Artemísia",
+          "Hortelã",
+          "Cardamomo",
+          "Pimenta-preta"
+        ],
+        "heart": [
+          "Canela",
+          "Gengibre",
+          "Sândalo",
+          "Patchouli",
+          "Acorde JB"
+        ],
+        "base": [
+          "Benjoim",
+          "Musgo de carvalho",
+          "Almíscar",
+          "Âmbar",
+          "Fava-tonka",
+          "Couro"
+        ]
+      },
+      "notesRaw": {
+        "top": [
+          "Bergamota",
+          "Artemísia",
+          "Hortelã",
+          "Cardamomo",
+          "Pimenta Preta"
+        ],
+        "heart": [
+          "Canela",
+          "Gengibre",
+          "Sândalo",
+          "Patchouli",
+          "Acorde JB"
+        ],
+        "base": [
+          "Benjoim",
+          "Musgo de Carvalho",
+          "Musk",
+          "Âmbar",
+          "Fava Tonka",
+          "Couro"
+        ]
+      },
+      "unknownNotes": [],
+      "inspiredName": null,
+      "review": "ok",
+      "fetchedAt": "2026-12-01T01:34:05.621Z"
+    },
+    {
+      "url": "https://intheboxperfumes.com.br/products/overdark-chapter-i-legends-never-die-75ml",
+      "name": "Overdark",
+      "size": null,
+      "gender": "Masculino",
+      "family": "Aromática Amadeirada",
+      "notes": {
+        "top": [
+          "Limão-siciliano",
+          "Toranja",
+          "Lavanda",
+          "Noz-moscada",
+          "Cardamomo",
+          "Pimenta-rosa",
+          "Gengibre",
+          "Licor"
+        ],
+        "heart": [
+          "Cravo-da-índia",
+          "Jasmim",
+          "Gerânio",
+          "Patchouli",
+          "Peônia",
+          "Framboesa",
+          "Acorde JB"
+        ],
+        "base": [
+          "Fava-tonka",
+          "Almíscar",
+          "Vetiver",
+          "Baunilha",
+          "Âmbar",
+          "Ládano",
+          "Sândalo",
+          "Madeira de cashmere",
+          "Cedro"
+        ]
+      },
+      "notesRaw": {
+        "top": [
+          "Limão Siciliano",
+          "Toranja",
+          "Lavanda",
+          "Noz-moscada",
+          "Cardamomo",
+          "Pimenta Rosa",
+          "Gengibre",
+          "Licor"
+        ],
+        "heart": [
+          "Cravo",
+          "Jasmim",
+          "Gerânio",
+          "Patchouli",
+          "Peônia",
+          "Framboesa",
+          "Acorde JB"
+        ],
+        "base": [
+          "Fava Tonka",
+          "Musk",
+          "Vetiver",
+          "Baunilha",
+          "Âmbar",
+          "Ládano",
+          "Sândalo",
+          "Madeira de Cashmere",
+          "Cedro"
+        ]
+      },
+      "unknownNotes": [],
+      "inspiredName": null,
+      "review": "ok",
+      "fetchedAt": "2026-12-01T01:34:16.457Z"
+    },
+    {
+      "url": "https://intheboxperfumes.com.br/products/always-on-the-way-100ml",
+      "name": "Always On The Way",
+      "size": null,
+      "gender": "Feminino",
+      "family": "Floral",
+      "notes": {
+        "top": [
+          "Flor de laranjeira",
+          "Bergamota"
+        ],
+        "heart": [
+          "Tuberosa",
+          "Jasmim sambac"
+        ],
+        "base": [
+          "Baunilha de Madagascar",
+          "Almíscar branco",
+          "Cedro"
+        ]
+      },
+      "notesRaw": {
+        "top": [
+          "Flor de Laranjeira",
+          "Bergamota"
+        ],
+        "heart": [
+          "Tuberosa",
+          "Jasmim Indiano"
+        ],
+        "base": [
+          "Baunilha de Madagascar",
+          "Musk Branco",
+          "Cedro da Virgínia"
+        ]
+      },
+      "unknownNotes": [],
+      "inspiredName": "My Way",
+      "review": "ok",
+      "fetchedAt": "2026-12-01T01:34:27.093Z"
+    },
+    {
+      "url": "https://intheboxperfumes.com.br/products/nuit-noir-100ml",
+      "name": "Nuit Noir",
+      "size": null,
+      "gender": null,
+      "family": "Oriental Baunilha Amadeirada",
+      "notes": {
+        "top": [
+          "Cardamomo",
+          "Gengibre",
+          "Tangerina",
+          "Neroli",
+          "Notas cítricas"
+        ],
+        "heart": [
+          "Kulfi",
+          "Rosa búlgara",
+          "Flor de laranjeira",
+          "Jasmim"
+        ],
+        "base": [
+          "Baunilha",
+          "Couro",
+          "Camurça",
+          "Âmbar",
+          "Guaiaco",
+          "Fava-tonka",
+          "Cedro"
+        ]
+      },
+      "notesRaw": {
+        "top": [
+          "Cardamomo",
+          "Gengibre",
+          "Mandarina",
+          "Néroli",
+          "Cítricos"
+        ],
+        "heart": [
+          "Kulfi",
+          "Rosa da Bulgária",
+          "Flor de Laranjeira",
+          "Jasmim"
+        ],
+        "base": [
+          "Baunilha",
+          "Couro",
+          "Camurça",
+          "Âmbar",
+          "Madeira Guaiac",
+          "Fava Tonka",
+          "Cedro"
+        ]
+      },
+      "unknownNotes": [],
+      "inspiredName": "Noir Extreme Parfum",
+      "review": "ok",
+      "fetchedAt": "2026-12-01T01:34:37.864Z"
+    },
+    {
+      "url": "https://intheboxperfumes.com.br/products/pomme-tentation-100ml",
+      "name": "Pomme Tentation",
+      "size": null,
+      "gender": "Feminino",
+      "family": "Floral Frutada Gourmand",
+      "notes": {
+        "top": [
+          "Maçã",
+          "Lichia",
+          "Cassis",
+          "Toranja rosa"
+        ],
+        "heart": [
+          "Frutas vermelhas",
+          "Flor de framboesa",
+          "Jasmim",
+          "Rosa centifólia"
+        ],
+        "base": [
+          "Açúcar",
+          "Almíscar",
+          "Flor de baunilha",
+          "Âmbar",
+          "Musgo"
+        ]
+      },
+      "notesRaw": {
+        "top": [
+          "Maçã Vermelha",
+          "Lichia",
+          "Groselha Preta",
+          "Toranja Rosa"
+        ],
+        "heart": [
+          "Frutos Silvestres",
+          "Flor de Framboesa",
+          "Jasmim",
+          "Rosa de Maio"
+        ],
+        "base": [
+          "Açúcar",
+          "Musk",
+          "Flor de Baunilha",
+          "Âmbar",
+          "Musgo"
+        ]
+      },
+      "unknownNotes": [],
+      "inspiredName": null,
+      "review": "ok",
+      "fetchedAt": "2026-12-01T01:34:48.554Z"
+    },
+    {
+      "url": "https://intheboxperfumes.com.br/products/the-eternal-idol-100ml",
+      "name": "The Eternal Idol",
+      "size": null,
+      "gender": "Masculino",
+      "family": "Amadeirada Floral Especiada",
+      "notes": {
+        "top": [
+          "Açafrão",
+          "Maçã",
+          "Canela"
+        ],
+        "heart": [
+          "Couro",
+          "Rosa"
+        ],
+        "base": [
+          "Papiro",
+          "Patchouli",
+          "Almíscar",
+          "Musgo"
+        ]
+      },
+      "notesRaw": {
+        "top": [
+          "Açafrão",
+          "Maçã",
+          "Canela"
+        ],
+        "heart": [
+          "Couro",
+          "Rosa"
+        ],
+        "base": [
+          "Papiro",
+          "Patchouli",
+          "Musk",
+          "Musgo"
+        ]
+      },
+      "unknownNotes": [],
+      "inspiredName": null,
+      "review": "ok",
+      "fetchedAt": "2026-12-01T01:34:59.240Z"
+    },
+    {
+      "url": "https://intheboxperfumes.com.br/products/rajah-essence-extrait-100ml",
+      "name": "Rajah Essence Extrait",
+      "size": null,
+      "gender": "Masculino",
+      "family": "Cítrica Oriental",
+      "notes": {
+        "top": [
+          "Toranja",
+          "Notas cítricas"
+        ],
+        "heart": [
+          "Âmbar"
+        ],
+        "base": [
+          "Bálsamo-do-peru",
+          "Âmbar-gris"
+        ]
+      },
+      "notesRaw": {
+        "top": [
+          "Toranja",
+          "Notas Cítricas"
+        ],
+        "heart": [
+          "Âmbar"
+        ],
+        "base": [
+          "Bálsamo do Peru",
+          "Ambergris"
+        ]
+      },
+      "unknownNotes": [],
+      "inspiredName": "Le Gemme Tygar Extrait",
+      "review": "ok",
+      "fetchedAt": "2026-12-01T01:35:09.946Z"
+    },
+    {
+      "url": "https://intheboxperfumes.com.br/products/all-flowers-in-one-100-ml",
+      "name": "All Flowers In One",
+      "size": null,
+      "gender": "Feminino",
+      "family": "Floral",
+      "notes": {
+        "top": [
+          "Pimenta-rosa",
+          "Espinheiro-branco",
+          "Cassis",
+          "Tangerina"
+        ],
+        "heart": [
+          "Rosa",
+          "Violeta de Parma",
+          "Opoponax",
+          "Jasmim"
+        ],
+        "base": [
+          "Baunilha",
+          "Almíscar branco",
+          "Incenso"
+        ]
+      },
+      "notesRaw": {
+        "top": [
+          "Pimenta Rosa",
+          "Espinheiro Branco",
+          "Groselha Preta",
+          "Mandarina"
+        ],
+        "heart": [
+          "Rosa",
+          "Violeta de Parma",
+          "Opoponax",
+          "Jasmim"
+        ],
+        "base": [
+          "Baunilha",
+          "Musk Branco",
+          "Incenso"
+        ]
+      },
+      "unknownNotes": [],
+      "inspiredName": "Flower by Kenzo",
+      "review": "ok",
+      "fetchedAt": "2026-12-01T01:35:20.856Z"
+    },
+    {
+      "url": "https://intheboxperfumes.com.br/products/black-flower-100ml",
+      "name": "Black Flower",
+      "size": null,
+      "gender": "Unissex",
+      "family": "Oriental Floral",
+      "notes": {
+        "top": [
+          "Trufa",
+          "Gardênia",
+          "Cassis",
+          "Ylang-ylang",
+          "Jasmim",
+          "Bergamota",
+          "Tangerina",
+          "Limão-siciliano"
+        ],
+        "heart": [
+          "Orquídea",
+          "Especiarias",
+          "Gardênia",
+          "Notas frutadas",
+          "Ylang-ylang",
+          "Jasmim",
+          "Lótus"
+        ],
+        "base": [
+          "Chocolate",
+          "Patchouli",
+          "Baunilha",
+          "Incenso",
+          "Âmbar",
+          "Sândalo",
+          "Vetiver",
+          "Almíscar branco"
+        ]
+      },
+      "notesRaw": {
+        "top": [
+          "Trufa",
+          "Gardênia",
+          "Groselha Preta",
+          "Ylang-Ylang",
+          "Jasmim",
+          "Bergamota",
+          "Mandarina",
+          "Limão de Amalfi"
+        ],
+        "heart": [
+          "Orquídea",
+          "Especiarias",
+          "Gardênia",
+          "Notas Frutadas",
+          "Ylang-Ylang",
+          "Jasmim",
+          "Lótus"
+        ],
+        "base": [
+          "Chocolate Mexicano",
+          "Patchouli",
+          "Baunilha",
+          "Incenso",
+          "Âmbar",
+          "Sândalo",
+          "Vetiver",
+          "Musk Branco"
+        ]
+      },
+      "unknownNotes": [],
+      "inspiredName": "Black Orchid",
+      "review": "ok",
+      "fetchedAt": "2026-12-01T01:35:31.559Z"
+    },
+    {
+      "url": "https://intheboxperfumes.com.br/products/blue-memory-100ml",
+      "name": "Blue Memory",
+      "size": null,
+      "gender": null,
+      "family": "Aromática Fougère",
+      "notes": {
+        "top": [
+          "Aldeídos",
+          "Hortelã",
+          "Lavanda",
+          "Bergamota",
+          "Tangerina",
+          "Limão",
+          "Artemísia",
+          "Neroli"
+        ],
+        "heart": [
+          "Alga marinha",
+          "Gengibre",
+          "Jasmim",
+          "Gerânio",
+          "Cíclame",
+          "Pau-rosa",
+          "Rosa"
+        ],
+        "base": [
+          "Almíscar",
+          "Sândalo",
+          "Cedro",
+          "Guaiaco",
+          "Âmbar"
+        ]
+      },
+      "notesRaw": {
+        "top": [
+          "Aldeídos",
+          "Hortelã",
+          "Lavanda",
+          "Bergamota",
+          "Mandarina",
+          "Limão",
+          "Artemísia",
+          "Néroli"
+        ],
+        "heart": [
+          "Alga Marinha",
+          "Gengibre",
+          "Jasmim",
+          "Gerânio",
+          "Cyclamen",
+          "Pau-Rosa",
+          "Rosa"
+        ],
+        "base": [
+          "Musk",
+          "Sândalo",
+          "Cedro",
+          "Madeira Guaiac",
+          "Âmbar"
+        ]
+      },
+      "unknownNotes": [],
+      "inspiredName": "Polo Sport",
+      "review": "ok",
+      "fetchedAt": "2026-12-01T01:35:42.305Z"
+    },
+    {
+      "url": "https://intheboxperfumes.com.br/products/absolute-whoop-100ml",
+      "name": "Absolute Whoop",
+      "size": null,
+      "gender": "Masculino",
+      "family": "Amadeirada Gourmand",
+      "notes": {
+        "top": [
+          "Ameixa mirabelle"
+        ],
+        "heart": [
+          "Castanha"
+        ],
+        "base": [
+          "Sândalo"
+        ]
+      },
+      "notesRaw": {
+        "top": [
+          "Ameixa Mirabelle"
+        ],
+        "heart": [
+          "Castanha"
+        ],
+        "base": [
+          "Sândalo"
+        ]
+      },
+      "unknownNotes": [],
+      "inspiredName": "Scandal Pour Homme Absolu",
+      "review": "ok",
+      "fetchedAt": "2026-12-01T01:35:52.921Z"
+    },
+    {
+      "url": "https://intheboxperfumes.com.br/products/brandie-1848-100ml",
+      "name": "Brandie 1848",
+      "size": null,
+      "gender": "Unissex",
+      "family": "Frutada Amadeirada",
+      "notes": {
+        "top": [
+          "Cardamomo",
+          "Bergamota"
+        ],
+        "heart": [
+          "Maçã",
+          "Abacaxi",
+          "Rum",
+          "Conhaque",
+          "Baunilha",
+          "Musgo"
+        ],
+        "base": [
+          "Cedro",
+          "Ambroxan"
+        ]
+      },
+      "notesRaw": {
+        "top": [
+          "Cardamomo",
+          "Bergamota"
+        ],
+        "heart": [
+          "Maçã",
+          "Abacaxi",
+          "Rum",
+          "Conhaque",
+          "Baunilha",
+          "Musgo"
+        ],
+        "base": [
+          "Cedro",
+          "Ambroxan"
+        ]
+      },
+      "unknownNotes": [],
+      "inspiredName": "Apple Brandy on the Rocks",
+      "review": "ok",
+      "fetchedAt": "2026-12-01T01:36:03.734Z"
+    },
+    {
+      "url": "https://intheboxperfumes.com.br/products/bluish-light-100ml",
+      "name": "Bluish Light",
+      "size": null,
+      "gender": "Feminino",
+      "family": "Floral Frutada Cítrica",
+      "notes": {
+        "top": [
+          "Limão",
+          "Maçã verde"
+        ],
+        "heart": [
+          "Jasmim",
+          "Cravo-francês"
+        ],
+        "base": [
+          "Almíscar",
+          "Amberwood"
+        ]
+      },
+      "notesRaw": {
+        "top": [
+          "Limão",
+          "Maçã Granny Smith"
+        ],
+        "heart": [
+          "Jasmim",
+          "Cravo-Francês"
+        ],
+        "base": [
+          "Musk",
+          "Madeira de Âmbar"
+        ]
+      },
+      "unknownNotes": [],
+      "inspiredName": "Light Blue Intense",
+      "review": "ok",
+      "fetchedAt": "2026-12-01T01:36:14.389Z"
+    },
+    {
+      "url": "https://intheboxperfumes.com.br/products/blanche-exquise-100-ml",
+      "name": "Blanche Exquise",
+      "size": null,
+      "gender": "Feminino",
+      "family": "Floral Amadeirada",
+      "notes": {
+        "top": [
+          "Amêndoa",
+          "Tangerina",
+          "Bergamota"
+        ],
+        "heart": [
+          "Notas atalcadas",
+          "Flores brancas",
+          "Flor de laranjeira"
+        ],
+        "base": [
+          "Baunilha",
+          "Ambroxan",
+          "Akigalawood",
+          "Sândalo"
+        ]
+      },
+      "notesRaw": {
+        "top": [
+          "Amêndoa",
+          "Mandarina",
+          "Bergamota"
+        ],
+        "heart": [
+          "Notas Atalcadas",
+          "Flores Brancas",
+          "Flor de Laranjeira"
+        ],
+        "base": [
+          "Baunilha",
+          "Ambroxan",
+          "Akigalawood",
+          "Sândalo"
+        ]
+      },
+      "unknownNotes": [],
+      "inspiredName": "Valaya Exclusif",
+      "review": "ok",
+      "fetchedAt": "2026-12-01T01:36:25.142Z"
+    },
+    {
+      "url": "https://intheboxperfumes.com.br/products/altum-magnis-colecao-match-of-senses-parfum-50ml",
+      "name": "Altum Magnis",
+      "size": null,
+      "gender": null,
+      "family": "Amadeirada Especiada Couro",
+      "notes": {
+        "top": [
+          "Limão-siciliano",
+          "Rum",
+          "Zimbro",
+          "Laranja sanguínea",
+          "Açafrão"
+        ],
+        "heart": [
+          "Cardamomo",
+          "Fava-tonka",
+          "Patchouli",
+          "Rosa",
+          "Mate"
+        ],
+        "base": [
+          "Cedro",
+          "Cashmeran",
+          "Couro",
+          "Sândalo"
+        ]
+      },
+      "notesRaw": {
+        "top": [
+          "Limão Siciliano",
+          "Rum",
+          "Zimbro",
+          "Laranja Sanguínea",
+          "Açafrão"
+        ],
+        "heart": [
+          "Cardamomo",
+          "Fava Tonka",
+          "Patchouli",
+          "Rosa",
+          "Mate"
+        ],
+        "base": [
+          "Cedro",
+          "Cashmeran",
+          "Couro",
+          "Sândalo"
+        ]
+      },
+      "unknownNotes": [],
+      "inspiredName": null,
+      "review": "ok",
+      "fetchedAt": "2026-12-01T01:36:35.799Z"
+    },
+    {
+      "url": "https://intheboxperfumes.com.br/products/belle-femme-100ml",
+      "name": "Belle Femme",
+      "size": null,
+      "gender": "Feminino",
+      "family": "Floral Amadeirada Musk",
+      "notes": {
+        "top": [
+          "Rosa",
+          "Pêssego"
+        ],
+        "heart": [
+          "Almíscar",
+          "Âmbar"
+        ],
+        "base": [
+          "Patchouli",
+          "Sândalo"
+        ]
+      },
+      "notesRaw": {
+        "top": [
+          "Rosa",
+          "Pêssego"
+        ],
+        "heart": [
+          "Musk",
+          "Âmbar"
+        ],
+        "base": [
+          "Patchouli",
+          "Sândalo"
+        ]
+      },
+      "unknownNotes": [],
+      "inspiredName": "Narciso Rodriguez for Her EDP",
+      "review": "ok",
+      "fetchedAt": "2026-12-01T01:36:46.558Z"
+    },
+    {
+      "url": "https://intheboxperfumes.com.br/products/bad-girl-100ml",
+      "name": "Bad Girl",
+      "size": null,
+      "gender": "Feminino",
+      "family": "Oriental Floral",
+      "notes": {
+        "top": [
+          "Amêndoa",
+          "Café",
+          "Bergamota",
+          "Limão"
+        ],
+        "heart": [
+          "Tuberosa",
+          "Jasmim sambac",
+          "Flor de laranjeira",
+          "Íris",
+          "Rosa búlgara"
+        ],
+        "base": [
+          "Fava-tonka",
+          "Cacau",
+          "Baunilha",
+          "Praliné",
+          "Sândalo",
+          "Almíscar",
+          "Âmbar",
+          "Madeira de cashmere",
+          "Canela",
+          "Patchouli",
+          "Cedro"
+        ]
+      },
+      "notesRaw": {
+        "top": [
+          "Amêndoa",
+          "Café",
+          "Bergamota",
+          "Limão"
+        ],
+        "heart": [
+          "Tuberosa",
+          "Jasmim Sambac",
+          "Flor de Laranjeira",
+          "Raiz de Orris",
+          "Rosa da Bulgária"
+        ],
+        "base": [
+          "Fava Tonka",
+          "Cacau",
+          "Baunilha",
+          "Pralinê",
+          "Sândalo",
+          "Musk",
+          "Âmbar",
+          "Madeira de Cashmere",
+          "Canela",
+          "Patchouli",
+          "Cedro"
+        ]
+      },
+      "unknownNotes": [],
+      "inspiredName": "Good Girl",
+      "review": "ok",
+      "fetchedAt": "2026-12-01T01:36:57.151Z"
+    },
+    {
+      "url": "https://intheboxperfumes.com.br/products/codice-uno-100ml",
+      "name": "Codice Uno",
+      "size": null,
+      "gender": "Masculino",
+      "family": "Oriental Especiada",
+      "notes": {
+        "top": [
+          "Tangerina",
+          "Maçã"
+        ],
+        "heart": [
+          "Noz-moscada",
+          "Flor de laranjeira",
+          "Sementes de cenoura"
+        ],
+        "base": [
+          "Rum",
+          "Baunilha",
+          "Fava-tonka",
+          "Camurça",
+          "Notas amadeiradas"
+        ]
+      },
+      "notesRaw": {
+        "top": [
+          "Mandarina Verde",
+          "Maçã"
+        ],
+        "heart": [
+          "Noz-moscada",
+          "Flor de Laranjeira",
+          "Sementes de Cenoura"
+        ],
+        "base": [
+          "Rum",
+          "Baunilha",
+          "Fava Tonka",
+          "Camurça",
+          "Notas Amadeiradas"
+        ]
+      },
+      "unknownNotes": [],
+      "inspiredName": "Armani Code Absolu",
+      "review": "ok",
+      "fetchedAt": "2026-12-01T01:37:07.872Z"
+    },
+    {
+      "url": "https://intheboxperfumes.com.br/products/angelique-100ml",
+      "name": "Angélique",
+      "size": null,
+      "gender": "Feminino",
+      "family": "Oriental Baunilha",
+      "notes": {
+        "top": [
+          "Pimenta-rosa",
+          "Toranja"
+        ],
+        "heart": [
+          "Pasta de nozes de cacau"
+        ],
+        "base": [
+          "Patchouli",
+          "Vetiver"
+        ]
+      },
+      "notesRaw": {
+        "top": [
+          "Pimenta Rosa",
+          "Toranja"
+        ],
+        "heart": [
+          "Pasta de Nozes de Cacau"
+        ],
+        "base": [
+          "Patchouli",
+          "Vetiver"
+        ]
+      },
+      "unknownNotes": [],
+      "inspiredName": "Angel Muse",
+      "review": "ok",
+      "fetchedAt": "2026-12-01T01:37:18.698Z"
+    },
+    {
+      "url": "https://intheboxperfumes.com.br/products/aurum-parfum-100ml",
+      "name": "Aurum Parfum",
+      "size": null,
+      "gender": "Masculino",
+      "family": "Couro Floral",
+      "notes": {
+        "top": [
+          "Tuberosa",
+          "Madeira de cashmere",
+          "Sal",
+          "Pinho"
+        ],
+        "heart": [
+          "Couro camurça"
+        ],
+        "base": [
+          "Âmbar-gris",
+          "Ládano",
+          "Óleo de monoi"
+        ]
+      },
+      "notesRaw": {
+        "top": [
+          "Tuberosa",
+          "Cashmere",
+          "Sal",
+          "Pinheiro"
+        ],
+        "heart": [
+          "Couro Camurça"
+        ],
+        "base": [
+          "Ambergris",
+          "Ládano",
+          "Óleo de Monoi"
+        ]
+      },
+      "unknownNotes": [],
+      "inspiredName": "1 Million Parfum",
+      "review": "ok",
+      "fetchedAt": "2026-12-01T01:37:29.362Z"
+    },
+    {
+      "url": "https://intheboxperfumes.com.br/products/colonia-aventhis-100ml",
+      "name": "Colônia Aventhis",
+      "size": null,
+      "gender": "Masculino",
+      "family": "Amadeirada Cítrica Frutada",
+      "notes": {
+        "top": [
+          "Pimenta-rosa",
+          "Gengibre",
+          "Tangerina"
+        ],
+        "heart": [
+          "Vetiver",
+          "Patchouli",
+          "Abacaxi"
+        ],
+        "base": [
+          "Bétula",
+          "Estoraque",
+          "Almíscar"
+        ]
+      },
+      "notesRaw": {
+        "top": [
+          "Pimenta Rosa",
+          "Gengibre",
+          "Mandarina"
+        ],
+        "heart": [
+          "Vetiver",
+          "Patchouli",
+          "Abacaxi"
+        ],
+        "base": [
+          "Bétula",
+          "Styrax",
+          "Musk"
+        ]
+      },
+      "unknownNotes": [],
+      "inspiredName": "Aventus Cologne",
+      "review": "ok",
+      "fetchedAt": "2026-12-01T01:37:40.174Z"
+    },
+    {
+      "url": "https://intheboxperfumes.com.br/products/codice-doro-100ml",
+      "name": "Codice D'oro",
+      "size": null,
+      "gender": "Masculino",
+      "family": "Oriental Especiada",
+      "notes": {
+        "top": [
+          "Tangerina",
+          "Maçã verde"
+        ],
+        "heart": [
+          "Íris",
+          "Açafrão"
+        ],
+        "base": [
+          "Fava-tonka",
+          "Benjoim",
+          "Guaiaco",
+          "Cedro"
+        ]
+      },
+      "notesRaw": {
+        "top": [
+          "Mandarina",
+          "Maçã Verde"
+        ],
+        "heart": [
+          "Íris",
+          "Açafrão"
+        ],
+        "base": [
+          "Fava Tonka",
+          "Benjoim",
+          "Madeira Guaiac",
+          "Cedro"
+        ]
+      },
+      "unknownNotes": [],
+      "inspiredName": "Armani Code Absolu Gold",
+      "review": "ok",
+      "fetchedAt": "2026-12-01T01:37:50.981Z"
+    },
+    {
+      "url": "https://intheboxperfumes.com.br/products/aromatik-100ml",
+      "name": "Aromatik",
+      "size": null,
+      "gender": "Masculino",
+      "family": "Aromática Fougère",
+      "notes": {
+        "top": [
+          "Manjericão",
+          "Hortelã",
+          "Toranja"
+        ],
+        "heart": [
+          "Sálvia-esclareia",
+          "Folha de violeta",
+          "Tomilho"
+        ],
+        "base": [
+          "Ambroxan",
+          "Patchouli",
+          "Vetiver"
+        ]
+      },
+      "notesRaw": {
+        "top": [
+          "Manjericão",
+          "Hortelã",
+          "Toranja"
+        ],
+        "heart": [
+          "Sálvia Esclaréia",
+          "Folha de Violeta",
+          "Tomilho"
+        ],
+        "base": [
+          "Ambroxan",
+          "Patchouli",
+          "Vetiver"
+        ]
+      },
+      "unknownNotes": [],
+      "inspiredName": "Polo Cologne Intense Eau de Parfum",
+      "review": "ok",
+      "fetchedAt": "2026-12-01T01:38:01.675Z"
+    },
+    {
+      "url": "https://intheboxperfumes.com.br/products/celestial-fantasy-100ml",
+      "name": "Celestial Fantasy",
+      "size": null,
+      "gender": "Feminino",
+      "family": "Frutada Oriental Gourmand",
+      "notes": {
+        "top": [
+          "Abacaxi",
+          "Bergamota"
+        ],
+        "heart": [
+          "Coco",
+          "Flor de tiaré"
+        ],
+        "base": [
+          "Patchouli",
+          "Baunilha Bourbon",
+          "Âmbar"
+        ]
+      },
+      "notesRaw": {
+        "top": [
+          "Abacaxi",
+          "Bergamota"
+        ],
+        "heart": [
+          "Coco",
+          "Tiaré"
+        ],
+        "base": [
+          "Patchouli",
+          "Baunilha de Bourbon",
+          "Âmbar"
+        ]
+      },
+      "unknownNotes": [],
+      "inspiredName": "Angel Fantasm",
+      "review": "ok",
+      "fetchedAt": "2026-12-01T01:38:12.324Z"
+    },
+    {
+      "url": "https://intheboxperfumes.com.br/products/celestial-stone-100-ml",
+      "name": "Celestial Stone",
+      "size": null,
+      "gender": "Masculino",
+      "family": "Cítrica Aromática",
+      "notes": {
+        "top": [
+          "Tangerina",
+          "Bergamota"
+        ],
+        "heart": [
+          "Neroli",
+          "Pimenta-preta",
+          "Pimenta-rosa",
+          "Pimenta de Sichuan"
+        ],
+        "base": [
+          "Vetiver"
+        ]
+      },
+      "notesRaw": {
+        "top": [
+          "Mandarina",
+          "Bergamota da Itália"
+        ],
+        "heart": [
+          "Néroli da Tunísia",
+          "Pimenta Preta",
+          "Pimenta Rosa de Réunion",
+          "Pimenta Sichuan"
+        ],
+        "base": [
+          "Vetiver de Java"
+        ]
+      },
+      "unknownNotes": [],
+      "inspiredName": "Météore",
+      "review": "ok",
+      "fetchedAt": "2026-12-01T01:38:23.083Z"
+    },
+    {
+      "url": "https://intheboxperfumes.com.br/products/celtic-legacy-100ml",
+      "name": "Celtic Legacy",
+      "size": null,
+      "gender": "Masculino",
+      "family": "Oriental Frutada",
+      "notes": {
+        "top": [
+          "Toranja",
+          "Mel",
+          "Conhaque",
+          "Alcaçuz",
+          "Frutas vermelhas",
+          "Gengibre"
+        ],
+        "heart": [
+          "Mirra",
+          "Flor de laranjeira",
+          "Dama-da-noite",
+          "Feno"
+        ],
+        "base": [
+          "Fava-tonka",
+          "Âmbar vermelho",
+          "Bálsamo-do-peru",
+          "Benjoim",
+          "Couro",
+          "Ládano",
+          "Almíscar"
+        ]
+      },
+      "notesRaw": {
+        "top": [
+          "Toranja",
+          "Mel",
+          "Conhaque",
+          "Alcaçuz",
+          "Frutas Vermelhas",
+          "Gengibre"
+        ],
+        "heart": [
+          "Resina de Mirra",
+          "Flor de Laranjeira",
+          "Dama-da-noite",
+          "Feno"
+        ],
+        "base": [
+          "Fava Tonka",
+          "Âmbar Vermelho",
+          "Bálsamo do Peru",
+          "Benjoim",
+          "Couro",
+          "Ládano",
+          "Musk"
+        ]
+      },
+      "unknownNotes": [],
+      "inspiredName": "Defender Boadicea The Victorious",
+      "review": "ok",
+      "fetchedAt": "2026-12-01T01:38:33.727Z"
+    },
+    {
+      "url": "https://intheboxperfumes.com.br/products/citrus-craving-100-ml",
+      "name": "Citrus Craving",
+      "size": null,
+      "gender": "Masculino",
+      "family": "Cítrica Amadeirada",
+      "notes": {
+        "top": [
+          "Bergamota",
+          "Laranja sanguínea",
+          "Lima",
+          "Limão",
+          "Toranja",
+          "Tangerina"
+        ],
+        "heart": [
+          "Pimenta-rosa",
+          "Cassis",
+          "Âmbar branco"
+        ],
+        "base": [
+          "Almíscar",
+          "Musgo de carvalho",
+          "Patchouli"
+        ]
+      },
+      "notesRaw": {
+        "top": [
+          "Bergamota Siciliana",
+          "Laranja Sanguínea",
+          "Lima",
+          "Limão",
+          "Toranja",
+          "Mandarina"
+        ],
+        "heart": [
+          "Pimenta Rosa",
+          "Groselha Preta",
+          "Âmbar Branco"
+        ],
+        "base": [
+          "Musk",
+          "Musgo de Carvalho",
+          "Patchouli"
+        ]
+      },
+      "unknownNotes": [],
+      "inspiredName": null,
+      "review": "ok",
+      "fetchedAt": "2026-12-01T01:38:44.416Z"
+    },
+    {
+      "url": "https://intheboxperfumes.com.br/products/colossus-100ml",
+      "name": "Colossus",
+      "size": null,
+      "gender": "Masculino",
+      "family": "Oriental Fougère",
+      "notes": {
+        "top": [
+          "Heliotrópio",
+          "Cominho",
+          "Bergamota"
+        ],
+        "heart": [
+          "Amêndoa amarga",
+          "Lavanda",
+          "Jasmim"
+        ],
+        "base": [
+          "Baunilha",
+          "Sândalo",
+          "Âmbar"
+        ]
+      },
+      "notesRaw": {
+        "top": [
+          "Heliotrópio",
+          "Cominho",
+          "Bergamota"
+        ],
+        "heart": [
+          "Amêndoa Amarga",
+          "Lavanda",
+          "Jasmim"
+        ],
+        "base": [
+          "Baunilha",
+          "Sândalo",
+          "Âmbar"
+        ]
+      },
+      "unknownNotes": [],
+      "inspiredName": "Pegasus",
+      "review": "ok",
+      "fetchedAt": "2026-12-01T01:38:55.138Z"
+    },
+    {
+      "url": "https://intheboxperfumes.com.br/products/brise-dadventure-100ml",
+      "name": "Brise D'Aventure",
+      "size": null,
+      "gender": "Masculino",
+      "family": "Aquática Amadeirada",
+      "notes": {
+        "top": [
+          "Tangerina",
+          "Sal"
+        ],
+        "heart": [
+          "Couro",
+          "Jasmim",
+          "Notas marinhas"
+        ],
+        "base": [
+          "Âmbar",
+          "Almíscar",
+          "Patchouli",
+          "Benjoim"
+        ]
+      },
+      "notesRaw": {
+        "top": [
+          "Mandarina",
+          "Sal"
+        ],
+        "heart": [
+          "Couro",
+          "Jasmim",
+          "Notas Marinhas"
+        ],
+        "base": [
+          "Âmbar",
+          "Musk",
+          "Patchouli",
+          "Benjoim"
+        ]
+      },
+      "unknownNotes": [],
+      "inspiredName": "Sea My Love",
+      "review": "ok",
+      "fetchedAt": "2026-12-01T01:39:05.752Z"
+    },
+    {
+      "url": "https://intheboxperfumes.com.br/products/euphoria-sensuale-colecao-match-of-senses-parfum-50ml",
+      "name": "Euphoria Sensuale",
+      "size": null,
+      "gender": null,
+      "family": "Floral Oriental",
+      "notes": {
+        "top": [
+          "Toranja",
+          "Limão-siciliano",
+          "Açaí"
+        ],
+        "heart": [
+          "Jasmim sambac",
+          "Íris",
+          "Maçã",
+          "Rosa"
+        ],
+        "base": [
+          "Almíscar",
+          "Baunilha",
+          "Fava-tonka",
+          "Patchouli",
+          "Cedro"
+        ]
+      },
+      "notesRaw": {
+        "top": [
+          "Toranja",
+          "Limão Siciliano",
+          "Açaí"
+        ],
+        "heart": [
+          "Jasmim Sambac",
+          "Íris",
+          "Maçã",
+          "Rosa"
+        ],
+        "base": [
+          "Musk",
+          "Baunilha",
+          "Fava Tonka",
+          "Patchouli",
+          "Cedro"
+        ]
+      },
+      "unknownNotes": [],
+      "inspiredName": null,
+      "review": "ok",
+      "fetchedAt": "2026-12-01T01:39:16.545Z"
+    },
+    {
+      "url": "https://intheboxperfumes.com.br/products/eau-de-sauvegy-1966-100ml",
+      "name": "Eau de Sauvegy 1966",
+      "size": null,
+      "gender": "Masculino",
+      "family": "Cítrica Aromática",
+      "notes": {
+        "top": [
+          "Limão",
+          "Bergamota",
+          "Manjericão",
+          "Alecrim",
+          "Alcaravia",
+          "Notas frutadas"
+        ],
+        "heart": [
+          "Jasmim",
+          "Coentro",
+          "Cravo-da-índia",
+          "Patchouli",
+          "Íris",
+          "Sândalo",
+          "Rosa",
+          "Lavanda",
+          "Hedione"
+        ],
+        "base": [
+          "Musgo de carvalho",
+          "Vetiver",
+          "Almíscar",
+          "Âmbar"
+        ]
+      },
+      "notesRaw": {
+        "top": [
+          "Limão",
+          "Bergamota",
+          "Manjericão",
+          "Alecrim",
+          "Alcarávia",
+          "Notas Frutadas"
+        ],
+        "heart": [
+          "Jasmim",
+          "Coentro",
+          "Cravo",
+          "Patchouli",
+          "Raiz de Orris",
+          "Sândalo",
+          "Rosa",
+          "Lavanda",
+          "Hedione"
+        ],
+        "base": [
+          "Musgo de Carvalho",
+          "Vetiver",
+          "Musk",
+          "Âmbar"
+        ]
+      },
+      "unknownNotes": [],
+      "inspiredName": "Eau Sauvage Eau de Toilet",
+      "review": "ok",
+      "fetchedAt": "2026-12-01T01:39:27.368Z"
+    },
+    {
+      "url": "https://intheboxperfumes.com.br/products/essenza-nobile-100ml",
+      "name": "Essenza Nobile",
+      "size": null,
+      "gender": "Unissex",
+      "family": "Cítrica Aromática",
+      "notes": {
+        "top": [
+          "Cassis",
+          "Bergamota",
+          "Tangerina",
+          "Gengibre",
+          "Alecrim"
+        ],
+        "heart": [
+          "Magnólia",
+          "Rosa damascena",
+          "Madeira loira"
+        ],
+        "base": [
+          "Vetiver",
+          "Patchouli",
+          "Sândalo",
+          "Almíscar",
+          "Âmbar cristal",
+          "Fava-tonka"
+        ]
+      },
+      "notesRaw": {
+        "top": [
+          "Groselha Preta",
+          "Bergamota",
+          "Mandarina",
+          "Gengibre",
+          "Alecrim"
+        ],
+        "heart": [
+          "Magnólia",
+          "Rosa Damascena",
+          "Madeira Loira"
+        ],
+        "base": [
+          "Vetiver",
+          "Patchouli",
+          "Sândalo Indiano",
+          "Musk",
+          "Âmbar Cristal",
+          "Fava Tonka"
+        ]
+      },
+      "unknownNotes": [],
+      "inspiredName": "Vibrato",
+      "review": "ok",
+      "fetchedAt": "2026-12-01T01:39:38.059Z"
+    },
+    {
+      "url": "https://intheboxperfumes.com.br/products/dolce-mallow-100ml",
+      "name": "Dolce Mallow",
+      "size": null,
+      "gender": "Feminino",
+      "family": "Floral Frutada Gourmand",
+      "notes": {
+        "top": [
+          "Maçã",
+          "Flor de nectarina",
+          "Frésia",
+          "Limão-siciliano"
+        ],
+        "heart": [
+          "Marshmallow",
+          "Morango",
+          "Coco",
+          "Flor de laranjeira"
+        ],
+        "base": [
+          "Chantilly",
+          "Açúcar",
+          "Baunilha",
+          "Almíscar",
+          "Framboesa",
+          "Ambroxan"
+        ]
+      },
+      "notesRaw": {
+        "top": [
+          "Maçã",
+          "Flor de Nectarina",
+          "Frésia",
+          "Limão Italiano"
+        ],
+        "heart": [
+          "Marshmallow",
+          "Morango",
+          "Coco",
+          "Flor de Laranjeira"
+        ],
+        "base": [
+          "Chantilly",
+          "Açúcar",
+          "Baunilha",
+          "Musk",
+          "Framboesa",
+          "Ambroxan"
+        ]
+      },
+      "unknownNotes": [],
+      "inspiredName": "Yum Boujee Marshmallow 81 Kayali",
+      "review": "ok",
+      "fetchedAt": "2026-12-01T01:39:48.732Z"
+    },
+    {
+      "url": "https://intheboxperfumes.com.br/products/earthy-icy-100ml",
+      "name": "Earthy Icy",
+      "size": null,
+      "gender": "Masculino",
+      "family": "Cítrica Aromática",
+      "notes": {
+        "top": [
+          "Cidra"
+        ],
+        "heart": [
+          "Zimbro"
+        ],
+        "base": [
+          "Baga timur"
+        ]
+      },
+      "notesRaw": {
+        "top": [
+          "Cidra"
+        ],
+        "heart": [
+          "Zimbro"
+        ],
+        "base": [
+          "Pimenta Timut"
+        ]
+      },
+      "unknownNotes": [],
+      "inspiredName": "Terre d'Hermes Eau Givree",
+      "review": "ok",
+      "fetchedAt": "2026-12-01T01:39:59.324Z"
+    },
+    {
+      "url": "https://intheboxperfumes.com.br/products/envoy-100ml",
+      "name": "Envoy",
+      "size": null,
+      "gender": "Masculino",
+      "family": "Amadeirada Aromática",
+      "notes": {
+        "top": [
+          "Maçã",
+          "Tangerina",
+          "Cardamomo",
+          "Violeta"
+        ],
+        "heart": [
+          "Manga",
+          "Lavanda",
+          "Pimenta-preta",
+          "Patchouli",
+          "Peônia"
+        ],
+        "base": [
+          "Almíscar",
+          "Baunilha",
+          "Âmbar",
+          "Vetiver",
+          "Notas amadeiradas",
+          "Musgo de carvalho"
+        ]
+      },
+      "notesRaw": {
+        "top": [
+          "Maçã",
+          "Tangerina",
+          "Cardamomo",
+          "Violeta"
+        ],
+        "heart": [
+          "Manga",
+          "Lavanda Inglesa",
+          "Pimenta Preta",
+          "Patchouli",
+          "Peônia"
+        ],
+        "base": [
+          "Musk",
+          "Baunilha",
+          "Âmbar",
+          "Vetiver",
+          "Acorde Amadeirado",
+          "Musgo de Carvalho"
+        ]
+      },
+      "unknownNotes": [],
+      "inspiredName": "Ambassador",
+      "review": "ok",
+      "fetchedAt": "2026-12-01T01:40:09.956Z"
+    },
+    {
+      "url": "https://intheboxperfumes.com.br/products/deep-dark-water-100ml",
+      "name": "Deep Dark Water",
+      "size": null,
+      "gender": "Masculino",
+      "family": "Aquática Amadeirada",
+      "notes": {
+        "top": [
+          "Notas marinhas",
+          "Bergamota"
+        ],
+        "heart": [
+          "Alecrim",
+          "Sálvia-esclareia",
+          "Gerânio"
+        ],
+        "base": [
+          "Olíbano",
+          "Patchouli"
+        ]
+      },
+      "notesRaw": {
+        "top": [
+          "Notas Marinhas",
+          "Bergamota"
+        ],
+        "heart": [
+          "Alecrim",
+          "Sálvia Esclaréia",
+          "Gerânio"
+        ],
+        "base": [
+          "Olíbano",
+          "Patchouli"
+        ]
+      },
+      "unknownNotes": [],
+      "inspiredName": "Acqua di Giò Parfum",
+      "review": "ok",
+      "fetchedAt": "2026-12-01T01:40:20.618Z"
+    },
+    {
+      "url": "https://intheboxperfumes.com.br/products/crazy-poison-100ml",
+      "name": "Crazy Poison",
+      "size": null,
+      "gender": "Feminino",
+      "family": "Oriental Floral Baunilha",
+      "notes": {
+        "top": [
+          "Coco",
+          "Ameixa",
+          "Damasco",
+          "Pimenta-preta"
+        ],
+        "heart": [
+          "Pau-rosa",
+          "Jasmim",
+          "Tuberosa",
+          "Rosa",
+          "Lírio-do-vale"
+        ],
+        "base": [
+          "Baunilha",
+          "Amêndoa",
+          "Sândalo"
+        ]
+      },
+      "notesRaw": {
+        "top": [
+          "Coco",
+          "Ameixa",
+          "Damasco",
+          "Pimenta Preta"
+        ],
+        "heart": [
+          "Pau-Rosa",
+          "Jasmim",
+          "Tuberosa",
+          "Rosa",
+          "Lírio-do-Vale"
+        ],
+        "base": [
+          "Baunilha",
+          "Amêndoa",
+          "Sândalo"
+        ]
+      },
+      "unknownNotes": [],
+      "inspiredName": "Hypnotic Poison",
+      "review": "ok",
+      "fetchedAt": "2026-12-01T01:40:31.398Z"
+    },
+    {
+      "url": "https://intheboxperfumes.com.br/products/enigma-blend-100ml",
+      "name": "Enigma Blend",
+      "size": null,
+      "gender": "Masculino",
+      "family": "Aromática Aquática",
+      "notes": {
+        "top": [
+          "Notas marinhas",
+          "Lavanda",
+          "Pimenta-rosa"
+        ],
+        "heart": [
+          "Sabonete preto",
+          "Folha de violeta",
+          "Murta"
+        ],
+        "base": [
+          "Almíscar",
+          "Cashmeran",
+          "Sândalo"
+        ]
+      },
+      "notesRaw": {
+        "top": [
+          "Notas Marinhas",
+          "Lavanda",
+          "Pimenta Rosa"
+        ],
+        "heart": [
+          "Sabonete Preto",
+          "Folha de Violeta",
+          "Murta"
+        ],
+        "base": [
+          "Musk",
+          "Cashmeran",
+          "Sândalo"
+        ]
+      },
+      "unknownNotes": [],
+      "inspiredName": "Invictus Parfum",
+      "review": "ok",
+      "fetchedAt": "2026-12-01T01:40:42.205Z"
+    },
+    {
+      "url": "https://intheboxperfumes.com.br/products/dark-water-100ml",
+      "name": "Dark Water",
+      "size": null,
+      "gender": "Masculino",
+      "family": "Aromática Aquática",
+      "notes": {
+        "top": [
+          "Notas marinhas",
+          "Bergamota"
+        ],
+        "heart": [
+          "Alecrim",
+          "Sálvia",
+          "Gerânio"
+        ],
+        "base": [
+          "Incenso",
+          "Patchouli"
+        ]
+      },
+      "notesRaw": {
+        "top": [
+          "Notas Oceânicas",
+          "Bergamota"
+        ],
+        "heart": [
+          "Alecrim",
+          "Sálvia",
+          "Gerânio"
+        ],
+        "base": [
+          "Incenso",
+          "Patchouli"
+        ]
+      },
+      "unknownNotes": [],
+      "inspiredName": "Acqua di Giò Profumo",
+      "review": "ok",
+      "fetchedAt": "2026-12-01T01:40:52.818Z"
+    },
+    {
+      "url": "https://intheboxperfumes.com.br/products/devoile-100ml",
+      "name": "Dévoile",
+      "size": null,
+      "gender": "Masculino",
+      "family": "Oriental Amadeirada",
+      "notes": {
+        "top": [
+          "Laranja amarga"
+        ],
+        "heart": [
+          "Especiarias",
+          "Cardamomo",
+          "Cominho"
+        ],
+        "base": [
+          "Couro",
+          "Cedro",
+          "Benjoim",
+          "Bálsamo-de-tolu",
+          "Vetiver",
+          "Amberwood"
+        ]
+      },
+      "notesRaw": {
+        "top": [
+          "Laranja Amarga"
+        ],
+        "heart": [
+          "Especiarias",
+          "Cardamomo",
+          "Cominho"
+        ],
+        "base": [
+          "Couro",
+          "Cedro",
+          "Benjoim",
+          "Bálsamo-de-Tolu",
+          "Vetiver",
+          "Madeira de Âmbar"
+        ]
+      },
+      "unknownNotes": [],
+      "inspiredName": "Déclaration Parfum",
+      "review": "ok",
+      "fetchedAt": "2026-12-01T01:41:03.608Z"
+    },
+    {
+      "url": "https://intheboxperfumes.com.br/products/deau-extreme-100ml",
+      "name": "D'eau Extrême",
+      "size": null,
+      "gender": "Masculino",
+      "family": "Amadeirada Aromática",
+      "notes": {
+        "top": [
+          "Tangerina",
+          "Hortelã",
+          "Cipreste",
+          "Sálvia"
+        ],
+        "heart": [
+          "Pimenta"
+        ],
+        "base": [
+          "Fava-tonka",
+          "Almíscar",
+          "Sândalo",
+          "Cedro"
+        ]
+      },
+      "notesRaw": {
+        "top": [
+          "Mandarina",
+          "Hortelã",
+          "Cipreste",
+          "Sálvia"
+        ],
+        "heart": [
+          "Pimenta"
+        ],
+        "base": [
+          "Fava Tonka",
+          "Musk",
+          "Sândalo",
+          "Cedro"
+        ]
+      },
+      "unknownNotes": [],
+      "inspiredName": "Allure Homme Sport Eau Extreme",
+      "review": "ok",
+      "fetchedAt": "2026-12-01T01:41:14.298Z"
+    },
+    {
+      "url": "https://intheboxperfumes.com.br/products/dominus-elixir-100ml",
+      "name": "Dominus Elixir",
+      "size": null,
+      "gender": null,
+      "family": "Oriental Especiada Aromática",
+      "notes": {
+        "top": [
+          "Ameixa",
+          "Canela",
+          "Cardamomo",
+          "Bergamota"
+        ],
+        "heart": [
+          "Lavanda",
+          "Davana",
+          "Artemísia"
+        ],
+        "base": [
+          "Fava-tonka",
+          "Benjoim",
+          "Ambreta",
+          "Patchouli",
+          "Ládano"
+        ]
+      },
+      "notesRaw": {
+        "top": [
+          "Ameixa",
+          "Canela",
+          "Cardamomo",
+          "Bergamota"
+        ],
+        "heart": [
+          "Lavanda",
+          "Davana",
+          "Artemísia"
+        ],
+        "base": [
+          "Fava Tonka",
+          "Benjoim",
+          "Ambreta",
+          "Patchouli",
+          "Ládano"
+        ]
+      },
+      "unknownNotes": [],
+      "inspiredName": "Le Male Elixir Absolu",
+      "review": "ok",
+      "fetchedAt": "2026-12-01T01:41:24.958Z"
+    },
+    {
+      "url": "https://intheboxperfumes.com.br/products/flow-vibes-100-ml",
+      "name": "Flow Vibes",
+      "size": null,
+      "gender": "Unissex",
+      "family": "Cítrica",
+      "notes": {
+        "top": [
+          "Laranja",
+          "Bergamota",
+          "Tangerina",
+          "Gengibre"
+        ],
+        "heart": [
+          "Ninfeia"
+        ],
+        "base": [
+          "Âmbar-gris"
+        ]
+      },
+      "notesRaw": {
+        "top": [
+          "Laranja Doce",
+          "Bergamota",
+          "Mandarina",
+          "Gengibre"
+        ],
+        "heart": [
+          "Flor de Nymphea"
+        ],
+        "base": [
+          "Ambergris"
+        ]
+      },
+      "unknownNotes": [],
+      "inspiredName": "Afternoon Swim",
+      "review": "ok",
+      "fetchedAt": "2026-12-01T01:41:35.716Z"
+    },
+    {
+      "url": "https://intheboxperfumes.com.br/products/fabulous-secret-100ml",
+      "name": "Fabulous Secret",
+      "size": null,
+      "gender": "Masculino",
+      "family": "Couro",
+      "notes": {
+        "top": [
+          "Sálvia-esclareia",
+          "Lavanda"
+        ],
+        "heart": [
+          "Amêndoa amarga",
+          "Baunilha",
+          "Couro",
+          "Íris"
+        ],
+        "base": [
+          "Fava-tonka",
+          "Couro",
+          "Cashmeran",
+          "Âmbar",
+          "Madeiras brancas"
+        ]
+      },
+      "notesRaw": {
+        "top": [
+          "Sálvia Esclaréia",
+          "Lavanda"
+        ],
+        "heart": [
+          "Amêndoa Amarga",
+          "Baunilha",
+          "Couro",
+          "Raiz de Orris"
+        ],
+        "base": [
+          "Fava Tonka",
+          "Couro",
+          "Cashmeran",
+          "Âmbar",
+          "Madeiras Brancas"
+        ]
+      },
+      "unknownNotes": [],
+      "inspiredName": "Fucking Fabulous",
+      "review": "ok",
+      "fetchedAt": "2026-12-01T01:41:46.481Z"
+    },
+    {
+      "url": "https://intheboxperfumes.com.br/products/idolyzed-100ml",
+      "name": "Idolyzed",
+      "size": null,
+      "gender": "Feminino",
+      "family": "Chipre Floral",
+      "notes": {
+        "top": [
+          "Pera",
+          "Bergamota",
+          "Pimenta-rosa"
+        ],
+        "heart": [
+          "Rosa",
+          "Jasmim"
+        ],
+        "base": [
+          "Almíscar branco",
+          "Baunilha",
+          "Patchouli",
+          "Cedro"
+        ]
+      },
+      "notesRaw": {
+        "top": [
+          "Pera",
+          "Bergamota",
+          "Pimenta Rosa"
+        ],
+        "heart": [
+          "Rosa",
+          "Jasmim"
+        ],
+        "base": [
+          "Musk Branco",
+          "Baunilha",
+          "Patchouli",
+          "Cedro"
+        ]
+      },
+      "unknownNotes": [],
+      "inspiredName": "Idôle Lancôme",
+      "review": "ok",
+      "fetchedAt": "2026-12-01T01:41:56.930Z"
+    },
+    {
+      "url": "https://intheboxperfumes.com.br/products/green-pool-100ml",
+      "name": "Green Pool",
+      "size": null,
+      "gender": "Masculino",
+      "family": "Chipre Amadeirada",
+      "notes": {
+        "top": [
+          "Zimbro",
+          "Manjericão",
+          "Artemísia",
+          "Alcaravia",
+          "Coentro",
+          "Bergamota"
+        ],
+        "heart": [
+          "Pinho",
+          "Couro",
+          "Camomila",
+          "Pimenta",
+          "Cravo-da-índia",
+          "Gerânio",
+          "Jasmim",
+          "Rosa"
+        ],
+        "base": [
+          "Tabaco",
+          "Musgo de carvalho",
+          "Patchouli",
+          "Cedro",
+          "Vetiver",
+          "Almíscar",
+          "Âmbar"
+        ]
+      },
+      "notesRaw": {
+        "top": [
+          "Zimbro",
+          "Manjericão",
+          "Artemísia",
+          "Alcarávia",
+          "Coentro",
+          "Bergamota"
+        ],
+        "heart": [
+          "Agulhas de Pinheiro",
+          "Couro",
+          "Camomila",
+          "Pimenta",
+          "Cravo",
+          "Gerânio",
+          "Jasmim",
+          "Rosa"
+        ],
+        "base": [
+          "Tabaco",
+          "Musgo de Carvalho",
+          "Patchouli",
+          "Cedro",
+          "Vetiver",
+          "Musk",
+          "Âmbar"
+        ]
+      },
+      "unknownNotes": [],
+      "inspiredName": "Polo",
+      "review": "ok",
+      "fetchedAt": "2026-12-01T01:42:07.552Z"
+    },
+    {
+      "url": "https://intheboxperfumes.com.br/products/glamorous-rose-100ml",
+      "name": "Glamorous Rose",
+      "size": null,
+      "gender": "Feminino",
+      "family": "Floral",
+      "notes": {
+        "top": [
+          "Lichia",
+          "Bergamota",
+          "Ruibarbo"
+        ],
+        "heart": [
+          "Rosa damascena",
+          "Peônia",
+          "Lírio",
+          "Baunilha"
+        ],
+        "base": [
+          "Cashmeran",
+          "Almíscar branco",
+          "Vetiver",
+          "Cedro",
+          "Incenso"
+        ]
+      },
+      "notesRaw": {
+        "top": [
+          "Lichia",
+          "Bergamota",
+          "Ruibarbo"
+        ],
+        "heart": [
+          "Rosa Damascena",
+          "Peônia",
+          "Lírio",
+          "Baunilha"
+        ],
+        "base": [
+          "Cashmeran",
+          "Musk Branco",
+          "Vetiver",
+          "Cedro",
+          "Incenso"
+        ]
+      },
+      "unknownNotes": [],
+      "inspiredName": "Delina",
+      "review": "ok",
+      "fetchedAt": "2026-12-01T01:42:18.233Z"
+    },
+    {
+      "url": "https://intheboxperfumes.com.br/products/intensity-100ml",
+      "name": "Intensity",
+      "size": null,
+      "gender": "Masculino",
+      "family": "Floral Amadeirada Musk",
+      "notes": {
+        "top": [
+          "Lavanda"
+        ],
+        "heart": [
+          "Íris",
+          "Ambreta",
+          "Pera"
+        ],
+        "base": [
+          "Cedro",
+          "Vetiver"
+        ]
+      },
+      "notesRaw": {
+        "top": [
+          "Lavanda"
+        ],
+        "heart": [
+          "Íris",
+          "Ambreta",
+          "Pera"
+        ],
+        "base": [
+          "Cedro da Virgínia",
+          "Vetiver"
+        ]
+      },
+      "unknownNotes": [],
+      "inspiredName": "Dior Homme Intense",
+      "review": "ok",
+      "fetchedAt": "2026-12-01T01:42:28.936Z"
+    },
+    {
+      "url": "https://intheboxperfumes.com.br/products/fresh-and-senses-100ml",
+      "name": "Fresh and Senses",
+      "size": null,
+      "gender": "Unissex",
+      "family": "Aromática Frutada",
+      "notes": {
+        "top": [
+          "Cidra",
+          "Hortelã",
+          "Laranja",
+          "Limão",
+          "Cassis",
+          "Coentro"
+        ],
+        "heart": [
+          "Damasco",
+          "Manjericão",
+          "Rosa centifólia",
+          "Sementes de cenoura"
+        ],
+        "base": [
+          "Figo",
+          "Tâmara",
+          "Ambreta"
+        ]
+      },
+      "notesRaw": {
+        "top": [
+          "Cidra",
+          "Hortelã",
+          "Laranja",
+          "Limão",
+          "Groselha Preta",
+          "Coentro"
+        ],
+        "heart": [
+          "Damasco",
+          "Manjericão",
+          "Rosa de Maio",
+          "Sementes de Cenoura"
+        ],
+        "base": [
+          "Figo",
+          "Tâmara",
+          "Ambreta"
+        ]
+      },
+      "unknownNotes": [],
+      "inspiredName": "Pacific Chill",
+      "review": "ok",
+      "fetchedAt": "2026-12-01T01:42:39.579Z"
+    },
+    {
+      "url": "https://intheboxperfumes.com.br/products/kind-sweetness-100ml",
+      "name": "Kind Sweetness",
+      "size": null,
+      "gender": "Feminino",
+      "family": "Floral",
+      "notes": {
+        "top": [
+          "Bergamota"
+        ],
+        "heart": [
+          "Rosa"
+        ],
+        "base": [
+          "Baunilha",
+          "Coco"
+        ]
+      },
+      "notesRaw": {
+        "top": [
+          "Bergamota"
+        ],
+        "heart": [
+          "Rosa"
+        ],
+        "base": [
+          "Baunilha",
+          "Coco"
+        ]
+      },
+      "unknownNotes": [],
+      "inspiredName": null,
+      "review": "ok",
+      "fetchedAt": "2026-12-01T01:42:50.190Z"
+    },
+    {
+      "url": "https://intheboxperfumes.com.br/products/fruttato-oud-100-ml",
+      "name": "Fruttato Oud",
+      "size": null,
+      "gender": "Masculino",
+      "family": "Amadeirada Frutada",
+      "notes": {
+        "top": [
+          "Maracujá",
+          "Notas frutadas",
+          "Rosa turca",
+          "Açafrão"
+        ],
+        "heart": [
+          "Oud",
+          "Benjoim",
+          "Patchouli"
+        ],
+        "base": [
+          "Couro",
+          "Akigalawood",
+          "Âmbar",
+          "Baunilha",
+          "Ládano"
+        ]
+      },
+      "notesRaw": {
+        "top": [
+          "Maracujá",
+          "Notas Frutadas",
+          "Rosa Turca",
+          "Açafrão"
+        ],
+        "heart": [
+          "Oud",
+          "Benjoim",
+          "Patchouli"
+        ],
+        "base": [
+          "Couro",
+          "Akigalawood",
+          "Âmbar",
+          "Baunilha",
+          "Ládano"
+        ]
+      },
+      "unknownNotes": [],
+      "inspiredName": "Oud MaracuJá de Maison Crivelli",
+      "review": "ok",
+      "fetchedAt": "2026-12-01T01:43:01.023Z"
+    },
+    {
+      "url": "https://intheboxperfumes.com.br/products/fusion-enigmatique-colecao-match-of-senses-parfum-50ml",
+      "name": "Fusion Énigmatique",
+      "size": null,
+      "gender": null,
+      "family": "Floral Frutada",
+      "notes": {
+        "top": [
+          "Bergamota",
+          "Flor de laranjeira",
+          "Mel",
+          "Gerânio"
+        ],
+        "heart": [
+          "Rosa",
+          "Tuberosa",
+          "Mimosa",
+          "Patchouli",
+          "Íris"
+        ],
+        "base": [
+          "Almíscar",
+          "Baunilha",
+          "Vetiver",
+          "Âmbar-gris"
+        ]
+      },
+      "notesRaw": {
+        "top": [
+          "Bergamota",
+          "Flor de Laranjeira",
+          "Mel",
+          "Gerânio"
+        ],
+        "heart": [
+          "Rosa",
+          "Tuberosa",
+          "Mimosa",
+          "Patchouli",
+          "Íris"
+        ],
+        "base": [
+          "Musk",
+          "Baunilha",
+          "Vetiver",
+          "Ambergris"
+        ]
+      },
+      "unknownNotes": [],
+      "inspiredName": null,
+      "review": "ok",
+      "fetchedAt": "2026-12-01T01:43:11.722Z"
+    },
+    {
+      "url": "https://intheboxperfumes.com.br/products/fatal-innocence-100ml",
+      "name": "Fatal Innocence",
+      "size": null,
+      "gender": "Feminino",
+      "family": "Floral",
+      "notes": {
+        "top": [
+          "Osmanto",
+          "Pêssego",
+          "Neroli",
+          "Bergamota",
+          "Tangerina",
+          "Canela"
+        ],
+        "heart": [
+          "Tuberosa",
+          "Jasmim",
+          "Narciso",
+          "Rosa centifólia"
+        ],
+        "base": [
+          "Âmbar",
+          "Cedro",
+          "Sândalo",
+          "Patchouli",
+          "Vetiver"
+        ]
+      },
+      "notesRaw": {
+        "top": [
+          "Osmanthus",
+          "Pêssego",
+          "Néroli",
+          "Bergamota",
+          "Mandarina",
+          "Canela"
+        ],
+        "heart": [
+          "Tuberosa Indiana",
+          "Jasmim",
+          "Narciso",
+          "Rosa de Maio"
+        ],
+        "base": [
+          "Âmbar",
+          "Cedro",
+          "Sândalo",
+          "Patchouli",
+          "Vetiver"
+        ]
+      },
+      "unknownNotes": [],
+      "inspiredName": "Good Girl Gone Bad By Kilian",
+      "review": "ok",
+      "fetchedAt": "2026-12-01T01:43:22.391Z"
+    },
+    {
+      "url": "https://intheboxperfumes.com.br/products/hall-ury-sport-100ml",
+      "name": "Hall Ury Sport",
+      "size": null,
+      "gender": "Masculino",
+      "family": "Amadeirada Especiada",
+      "notes": {
+        "top": [
+          "Laranja",
+          "Notas marinhas",
+          "Aldeídos",
+          "Tangerina"
+        ],
+        "heart": [
+          "Pimenta",
+          "Neroli",
+          "Cedro"
+        ],
+        "base": [
+          "Fava-tonka",
+          "Baunilha",
+          "Almíscar branco",
+          "Âmbar",
+          "Vetiver",
+          "Elemi"
+        ]
+      },
+      "notesRaw": {
+        "top": [
+          "Laranja",
+          "Notas Oceânicas",
+          "Aldeídos",
+          "Mandarina Sanguínea"
+        ],
+        "heart": [
+          "Pimenta",
+          "Néroli",
+          "Cedro"
+        ],
+        "base": [
+          "Fava Tonka",
+          "Baunilha",
+          "Musk Branco",
+          "Âmbar",
+          "Vetiver",
+          "Elemi"
+        ]
+      },
+      "unknownNotes": [],
+      "inspiredName": "Allure Homme Sport",
+      "review": "ok",
+      "fetchedAt": "2026-12-01T01:43:33.084Z"
+    },
+    {
+      "url": "https://intheboxperfumes.com.br/products/homine-elixir-100ml",
+      "name": "Homine Elixir",
+      "size": null,
+      "gender": "Masculino",
+      "family": "Oriental Fougère",
+      "notes": {
+        "top": [
+          "Lavanda",
+          "Hortelã"
+        ],
+        "heart": [
+          "Baunilha",
+          "Benjoim"
+        ],
+        "base": [
+          "Mel",
+          "Fava-tonka",
+          "Tabaco"
+        ]
+      },
+      "notesRaw": {
+        "top": [
+          "Lavanda",
+          "Hortelã"
+        ],
+        "heart": [
+          "Baunilha",
+          "Benjoim"
+        ],
+        "base": [
+          "Mel",
+          "Fava Tonka",
+          "Tabaco"
+        ]
+      },
+      "unknownNotes": [],
+      "inspiredName": "Le Male Elixir",
+      "review": "ok",
+      "fetchedAt": "2026-12-01T01:43:43.782Z"
+    },
+    {
+      "url": "https://intheboxperfumes.com.br/products/glam-celebration-100ml",
+      "name": "Glam Celebration",
+      "size": null,
+      "gender": null,
+      "family": "Floral Amadeirada Musk",
+      "notes": {
+        "top": [
+          "Manga",
+          "Bergamota"
+        ],
+        "heart": [
+          "Jasmim",
+          "Olíbano"
+        ],
+        "base": [
+          "Baunilha",
+          "Sândalo"
+        ]
+      },
+      "notesRaw": {
+        "top": [
+          "Manga",
+          "Bergamota"
+        ],
+        "heart": [
+          "Jasmim",
+          "Olíbano"
+        ],
+        "base": [
+          "Baunilha",
+          "Sândalo"
+        ]
+      },
+      "unknownNotes": [],
+      "inspiredName": null,
+      "review": "ok",
+      "fetchedAt": "2026-12-01T01:43:54.413Z"
+    },
+    {
+      "url": "https://intheboxperfumes.com.br/products/litchi-fiorito-100ml",
+      "name": "Litchi Fiorito",
+      "size": null,
+      "gender": "Feminino",
+      "family": "Floral Frutada",
+      "notes": {
+        "top": [
+          "Lichia",
+          "Cassis",
+          "Maçã",
+          "Limão-siciliano"
+        ],
+        "heart": [
+          "Violeta",
+          "Rosa",
+          "Jasmim sambac"
+        ],
+        "base": [
+          "Açúcar",
+          "Baunilha",
+          "Almíscar",
+          "Âmbar",
+          "Sândalo",
+          "Cedro"
+        ]
+      },
+      "notesRaw": {
+        "top": [
+          "Lichia",
+          "Groselha Preta",
+          "Maçã Vermelha",
+          "Limão Italiano"
+        ],
+        "heart": [
+          "Violeta",
+          "Rosa",
+          "Jasmim Sambac"
+        ],
+        "base": [
+          "Açúcar",
+          "Absoluto de Baunilha",
+          "Musk",
+          "Âmbar",
+          "Sândalo",
+          "Cedro"
+        ]
+      },
+      "unknownNotes": [],
+      "inspiredName": "Eden Sparkling Lychee 39 Eau de Parfum",
+      "review": "ok",
+      "fetchedAt": "2026-12-01T01:44:05.027Z"
+    },
+    {
+      "url": "https://intheboxperfumes.com.br/products/fine-silk-100ml",
+      "name": "Fine Silk",
+      "size": null,
+      "gender": "Feminino",
+      "family": "Oriental Floral",
+      "notes": {
+        "top": [
+          "Açafrão",
+          "Osmanto",
+          "Magnólia"
+        ],
+        "heart": [
+          "Tuberosa",
+          "Patchouli",
+          "Maracujá",
+          "Oud"
+        ],
+        "base": [
+          "Baunilha",
+          "Ambroxan",
+          "Mirra",
+          "Almíscar",
+          "Incenso",
+          "Cedro"
+        ]
+      },
+      "notesRaw": {
+        "top": [
+          "Açafrão",
+          "Osmanthus",
+          "Magnólia"
+        ],
+        "heart": [
+          "Tuberosa",
+          "Patchouli",
+          "Maracujá",
+          "Oud"
+        ],
+        "base": [
+          "Baunilha",
+          "Ambroxan",
+          "Mirra",
+          "Musk",
+          "Incenso",
+          "Cedro"
+        ]
+      },
+      "unknownNotes": [],
+      "inspiredName": "Queen of Silk",
+      "review": "ok",
+      "fetchedAt": "2026-12-01T01:44:15.652Z"
+    },
+    {
+      "url": "https://intheboxperfumes.com.br/products/kate-parfum-100ml",
+      "name": "Kate Parfum",
+      "size": null,
+      "gender": "Feminino",
+      "family": "Chipre Frutada",
+      "notes": {
+        "top": [
+          "Pera",
+          "Melão"
+        ],
+        "heart": [
+          "Frésia",
+          "Rosa"
+        ],
+        "base": [
+          "Almíscar",
+          "Patchouli",
+          "Ruibarbo",
+          "Âmbar"
+        ]
+      },
+      "notesRaw": {
+        "top": [
+          "Pera",
+          "Melão"
+        ],
+        "heart": [
+          "Frésia",
+          "Rosa"
+        ],
+        "base": [
+          "Musk",
+          "Patchouli",
+          "Ruibarbo",
+          "Âmbar"
+        ]
+      },
+      "unknownNotes": [],
+      "inspiredName": "English Pear & Freesia",
+      "review": "ok",
+      "fetchedAt": "2026-12-01T01:44:26.337Z"
+    },
+    {
+      "url": "https://intheboxperfumes.com.br/products/jaddy-100ml",
+      "name": "Jaddy",
+      "size": null,
+      "gender": "Feminino",
+      "family": "Floral Frutada",
+      "notes": {
+        "top": [
+          "Pera",
+          "Melão",
+          "Magnólia",
+          "Pêssego",
+          "Tangerina",
+          "Bergamota"
+        ],
+        "heart": [
+          "Jasmim",
+          "Lírio-do-vale",
+          "Tuberosa",
+          "Frésia",
+          "Rosa",
+          "Orquídea",
+          "Ameixa",
+          "Violeta"
+        ],
+        "base": [
+          "Almíscar",
+          "Baunilha",
+          "Amora",
+          "Cedro"
+        ]
+      },
+      "notesRaw": {
+        "top": [
+          "Pera",
+          "Melão",
+          "Magnólia",
+          "Pêssego",
+          "Mandarina",
+          "Bergamota"
+        ],
+        "heart": [
+          "Jasmim",
+          "Lírio-do-Vale",
+          "Tuberosa",
+          "Frésia",
+          "Rosa",
+          "Orquídea",
+          "Ameixa",
+          "Violeta"
+        ],
+        "base": [
+          "Musk",
+          "Baunilha",
+          "Amora",
+          "Cedro"
+        ]
+      },
+      "unknownNotes": [],
+      "inspiredName": "J'adore",
+      "review": "ok",
+      "fetchedAt": "2026-12-01T01:44:37.013Z"
+    },
+    {
+      "url": "https://intheboxperfumes.com.br/products/fleur-imperiale-100ml",
+      "name": "Fleur Impériale",
+      "size": null,
+      "gender": "Feminino",
+      "family": "Floral Aquática",
+      "notes": {
+        "top": [
+          "Lótus",
+          "Melão",
+          "Frésia",
+          "Água de rosas",
+          "Rosa",
+          "Calone",
+          "Cíclame"
+        ],
+        "heart": [
+          "Lírio-do-vale",
+          "Lírio",
+          "Peônia aquática",
+          "Cravo-da-índia"
+        ],
+        "base": [
+          "Almíscar",
+          "Tuberosa",
+          "Madeiras exóticas",
+          "Osmanto",
+          "Cedro",
+          "Sândalo",
+          "Âmbar"
+        ]
+      },
+      "notesRaw": {
+        "top": [
+          "Lótus",
+          "Melão",
+          "Frésia",
+          "Água de Rosas",
+          "Rosa",
+          "Calone",
+          "Cyclamen"
+        ],
+        "heart": [
+          "Lírio-do-Vale",
+          "Lírio",
+          "Peônia Aquática",
+          "Cravo"
+        ],
+        "base": [
+          "Musk",
+          "Tuberosa",
+          "Madeiras Exóticas",
+          "Osmanthus",
+          "Cedro",
+          "Sândalo",
+          "Âmbar"
+        ]
+      },
+      "unknownNotes": [],
+      "inspiredName": "L'eau d'Issey",
+      "review": "ok",
+      "fetchedAt": "2026-12-01T01:44:47.640Z"
+    },
+    {
+      "url": "https://intheboxperfumes.com.br/products/giocattolo-100ml",
+      "name": "Giocattolo",
+      "size": null,
+      "gender": "Masculino",
+      "family": "Amadeirada Especiada",
+      "notes": {
+        "top": [
+          "Pimenta-rosa",
+          "Pera",
+          "Noz-moscada",
+          "Elemi",
+          "Bergamota"
+        ],
+        "heart": [
+          "Rosa",
+          "Cravo-da-índia",
+          "Magnólia",
+          "Linho"
+        ],
+        "base": [
+          "Cashmeran",
+          "Vetiver",
+          "Sândalo",
+          "Âmbar"
+        ]
+      },
+      "notesRaw": {
+        "top": [
+          "Pimenta Rosa",
+          "Pera",
+          "Noz-moscada",
+          "Elemi",
+          "Bergamota"
+        ],
+        "heart": [
+          "Rosa",
+          "Cravo-da-Índia",
+          "Magnólia",
+          "Linho"
+        ],
+        "base": [
+          "Cashmeran",
+          "Vetiver",
+          "Sândalo",
+          "Âmbar"
+        ]
+      },
+      "unknownNotes": [],
+      "inspiredName": null,
+      "review": "ok",
+      "fetchedAt": "2026-12-01T01:44:58.322Z"
+    },
+    {
+      "url": "https://intheboxperfumes.com.br/products/helix-man-100ml",
+      "name": "Helix Man",
+      "size": null,
+      "gender": "Masculino",
+      "family": "Amadeirada Especiada",
+      "notes": {
+        "top": [
+          "Canela",
+          "Noz-moscada",
+          "Cardamomo",
+          "Toranja"
+        ],
+        "heart": [
+          "Lavanda"
+        ],
+        "base": [
+          "Alcaçuz",
+          "Sândalo",
+          "Ambroxan",
+          "Patchouli",
+          "Vetiver"
+        ]
+      },
+      "notesRaw": {
+        "top": [
+          "Canela",
+          "Noz-moscada",
+          "Cardamomo",
+          "Toranja"
+        ],
+        "heart": [
+          "Lavanda Provence"
+        ],
+        "base": [
+          "Alcaçuz",
+          "Sândalo",
+          "Ambroxan",
+          "Patchouli",
+          "Vetiver do Haiti"
+        ]
+      },
+      "unknownNotes": [],
+      "inspiredName": null,
+      "review": "ok",
+      "fetchedAt": "2026-12-01T01:45:08.933Z"
+    },
+    {
+      "url": "https://intheboxperfumes.com.br/products/lemon-luxs-100-ml",
+      "name": "Lemon Luxs",
+      "size": null,
+      "gender": "Masculino",
+      "family": "Cítrica Aromática",
+      "notes": {
+        "top": [
+          "Bergamota"
+        ],
+        "heart": [
+          "Flor de toranja"
+        ],
+        "base": [
+          "Almíscar branco"
+        ]
+      },
+      "notesRaw": {
+        "top": [
+          "Bergamota da Calábria"
+        ],
+        "heart": [
+          "Flor de Toranja"
+        ],
+        "base": [
+          "Musk Branco"
+        ]
+      },
+      "unknownNotes": [],
+      "inspiredName": "Dior Homme Cologne 2013",
+      "review": "ok",
+      "fetchedAt": "2026-12-01T01:45:19.620Z"
+    },
+    {
+      "url": "https://intheboxperfumes.com.br/products/fire-snake-100ml",
+      "name": "Fire Snake",
+      "size": null,
+      "gender": "Masculino",
+      "family": "Oriental Amadeirada",
+      "notes": {
+        "top": [
+          "Gengibre",
+          "Limão",
+          "Manga",
+          "Frutas vermelhas"
+        ],
+        "heart": [
+          "Notas amadeiradas",
+          "Jasmim",
+          "Cumarina"
+        ],
+        "base": [
+          "Âmbar",
+          "Almíscar",
+          "Cypriol",
+          "Oud",
+          "Cypriol"
+        ]
+      },
+      "notesRaw": {
+        "top": [
+          "Gengibre",
+          "Limão",
+          "Manga",
+          "Bagas Vermelhas"
+        ],
+        "heart": [
+          "Notas Amadeiradas",
+          "Jasmim",
+          "Cumarina"
+        ],
+        "base": [
+          "Âmbar",
+          "Musk",
+          "Óleo de Cipriol",
+          "Oud",
+          "Nagarmota"
+        ]
+      },
+      "unknownNotes": [],
+      "inspiredName": "God Of Fire",
+      "review": "ok",
+      "fetchedAt": "2026-12-01T01:45:30.254Z"
+    },
+    {
+      "url": "https://intheboxperfumes.com.br/products/liberte-absolu-100ml",
+      "name": "Liberté Absolu",
+      "size": null,
+      "gender": "Feminino",
+      "family": "Oriental Fougère",
+      "notes": {
+        "top": [
+          "Lavanda",
+          "Tangerina",
+          "Cassis",
+          "Petitgrain"
+        ],
+        "heart": [
+          "Lavanda",
+          "Flor de laranjeira",
+          "Jasmim"
+        ],
+        "base": [
+          "Baunilha de Madagascar",
+          "Almíscar",
+          "Cedro",
+          "Âmbar-gris"
+        ]
+      },
+      "notesRaw": {
+        "top": [
+          "Lavanda",
+          "Mandarina",
+          "Groselha Preta",
+          "Petitgrain"
+        ],
+        "heart": [
+          "Lavanda",
+          "Flor de Laranjeira",
+          "Jasmim"
+        ],
+        "base": [
+          "Baunilha de Madagascar",
+          "Musk",
+          "Cedro",
+          "Ambergris"
+        ]
+      },
+      "unknownNotes": [],
+      "inspiredName": "Libre Eau de Parfum",
+      "review": "ok",
+      "fetchedAt": "2026-12-01T01:45:40.855Z"
+    },
+    {
+      "url": "https://intheboxperfumes.com.br/products/omnia-iv-colecao-match-of-senses-parfum-50ml",
+      "name": "Omnia IV",
+      "size": null,
+      "gender": null,
+      "family": "Amadeirada Aromática",
+      "notes": {
+        "top": [
+          "Bergamota",
+          "Cardamomo",
+          "Pimenta",
+          "Toranja",
+          "Noz-moscada",
+          "Elemi"
+        ],
+        "heart": [
+          "Lavanda",
+          "Uísque",
+          "Folha de violeta"
+        ],
+        "base": [
+          "Cedro",
+          "Patchouli",
+          "Sândalo",
+          "Vetiver",
+          "Almíscar",
+          "Âmbar-gris"
+        ]
+      },
+      "notesRaw": {
+        "top": [
+          "Bergamota",
+          "Cardamomo",
+          "Pimenta",
+          "Toranja",
+          "Noz-moscada",
+          "Elemi"
+        ],
+        "heart": [
+          "Lavanda",
+          "Whisky",
+          "Folha de Violeta"
+        ],
+        "base": [
+          "Cedro",
+          "Patchouli",
+          "Sândalo",
+          "Vetiver",
+          "Musk",
+          "Ambergris"
+        ]
+      },
+      "unknownNotes": [],
+      "inspiredName": null,
+      "review": "ok",
+      "fetchedAt": "2026-12-01T01:45:51.583Z"
+    },
+    {
+      "url": "https://intheboxperfumes.com.br/products/me-and-i-100ml",
+      "name": "Me And I",
+      "size": null,
+      "gender": "Masculino",
+      "family": "Floral Amadeirada",
+      "notes": {
+        "top": [
+          "Bergamota",
+          "Bergamota"
+        ],
+        "heart": [
+          "Flor de laranjeira"
+        ],
+        "base": [
+          "Ambrofix™",
+          "Patchouli"
+        ]
+      },
+      "notesRaw": {
+        "top": [
+          "Bergamota da Calábria",
+          "Bergamota"
+        ],
+        "heart": [
+          "Flor de Laranjeira Tunisiana"
+        ],
+        "base": [
+          "Ambrofix",
+          "Patchouli"
+        ]
+      },
+      "unknownNotes": [],
+      "inspiredName": "MYSLF Eau de Parfum",
+      "review": "ok",
+      "fetchedAt": "2026-12-01T01:46:02.166Z"
+    },
+    {
+      "url": "https://intheboxperfumes.com.br/products/opus-ignis-100ml",
+      "name": "Opus Ignis",
+      "size": null,
+      "gender": "Unissex",
+      "family": "Amadeirada Aromática",
+      "notes": {
+        "top": [
+          "Abacaxi",
+          "Bergamota"
+        ],
+        "heart": [
+          "Gerânio",
+          "Magnólia"
+        ],
+        "base": [
+          "Praliné",
+          "Patchouli",
+          "Cedro",
+          "Vetiver"
+        ]
+      },
+      "notesRaw": {
+        "top": [
+          "Abacaxi",
+          "Bergamota"
+        ],
+        "heart": [
+          "Gerânio",
+          "Magnólia"
+        ],
+        "base": [
+          "Pralinê",
+          "Patchouli",
+          "Cedro",
+          "Vetiver"
+        ]
+      },
+      "unknownNotes": [],
+      "inspiredName": null,
+      "review": "ok",
+      "fetchedAt": "2026-12-01T01:46:12.990Z"
+    },
+    {
+      "url": "https://intheboxperfumes.com.br/products/new-aventhis-100ml",
+      "name": "New Aventhis",
+      "size": null,
+      "gender": "Masculino",
+      "family": "Chipre Frutada",
+      "notes": {
+        "top": [
+          "Bergamota",
+          "Cassis",
+          "Abacaxi",
+          "Maçã"
+        ],
+        "heart": [
+          "Bétula",
+          "Patchouli",
+          "Rosa",
+          "Jasmim marroquino"
+        ],
+        "base": [
+          "Almíscar",
+          "Musgo de carvalho",
+          "Baunilha",
+          "Âmbar-gris"
+        ]
+      },
+      "notesRaw": {
+        "top": [
+          "Bergamota",
+          "Groselha Preta",
+          "Abacaxi",
+          "Maçã"
+        ],
+        "heart": [
+          "Vidoeiro",
+          "Patchouli",
+          "Rosa",
+          "Jasmim Marroquino"
+        ],
+        "base": [
+          "Musk",
+          "Musgo de Carvalho",
+          "Baunilha",
+          "Ambergris"
+        ]
+      },
+      "unknownNotes": [],
+      "inspiredName": "Aventus",
+      "review": "ok",
+      "fetchedAt": "2026-12-01T01:46:23.633Z"
+    },
+    {
+      "url": "https://intheboxperfumes.com.br/products/me-and-i-absolu-100-ml",
+      "name": "Me And I Absolu",
+      "size": null,
+      "gender": "Masculino",
+      "family": "Amadeirada Floral Especiada",
+      "notes": {
+        "top": [
+          "Bergamota",
+          "Gengibre",
+          "Cardamomo"
+        ],
+        "heart": [
+          "Notas florais",
+          "Flor de laranjeira"
+        ],
+        "base": [
+          "Patchouli"
+        ]
+      },
+      "notesRaw": {
+        "top": [
+          "Bergamota",
+          "Gengibre",
+          "Cardamomo"
+        ],
+        "heart": [
+          "Notas Florais",
+          "Flor de Laranjeira"
+        ],
+        "base": [
+          "Patchouli"
+        ]
+      },
+      "unknownNotes": [],
+      "inspiredName": "MYSLF LAbsolu",
+      "review": "ok",
+      "fetchedAt": "2026-12-01T01:46:34.274Z"
+    },
+    {
+      "url": "https://intheboxperfumes.com.br/products/my-chance-100ml",
+      "name": "My Chance",
+      "size": null,
+      "gender": "Feminino",
+      "family": "Chipre Floral",
+      "notes": {
+        "top": [
+          "Notas cítricas",
+          "Cedro"
+        ],
+        "heart": [
+          "Jacinto d'água",
+          "Pimenta-rosa",
+          "Jasmim"
+        ],
+        "base": [
+          "Almíscar branco",
+          "Patchouli",
+          "Vetiver",
+          "Madeira de teca",
+          "Íris",
+          "Âmbar"
+        ]
+      },
+      "notesRaw": {
+        "top": [
+          "Notas Cítricas",
+          "Cedro"
+        ],
+        "heart": [
+          "Jacinto d'água",
+          "Pimenta Rosa",
+          "Jasmim"
+        ],
+        "base": [
+          "Musk Branco",
+          "Patchouli",
+          "Vetiver",
+          "Madeira de Teca",
+          "Íris",
+          "Âmbar"
+        ]
+      },
+      "unknownNotes": [],
+      "inspiredName": "Chance Eau Fraiche",
+      "review": "ok",
+      "fetchedAt": "2026-12-01T01:46:44.886Z"
+    },
+    {
+      "url": "https://intheboxperfumes.com.br/products/nero-del-porto-100ml",
+      "name": "Nero Del Porto",
+      "size": null,
+      "gender": "Unissex",
+      "family": "Cítrica Aromática",
+      "notes": {
+        "top": [
+          "Bergamota",
+          "Tangerina",
+          "Limão",
+          "Laranja amarga",
+          "Lavanda",
+          "Alecrim",
+          "Murta"
+        ],
+        "heart": [
+          "Flor de laranjeira",
+          "Neroli",
+          "Jasmim",
+          "Pitosporo"
+        ],
+        "base": [
+          "Âmbar",
+          "Ambreta",
+          "Angélica"
+        ]
+      },
+      "notesRaw": {
+        "top": [
+          "Bergamota",
+          "Mandarina",
+          "Limão",
+          "Laranja Amarga",
+          "Lavanda",
+          "Alecrim",
+          "Murta"
+        ],
+        "heart": [
+          "Flor de Laranjeira Africana",
+          "Néroli",
+          "Jasmim",
+          "Pitosporo"
+        ],
+        "base": [
+          "Âmbar",
+          "Ambreta",
+          "Angélica"
+        ]
+      },
+      "unknownNotes": [],
+      "inspiredName": "Neroli Portofino",
+      "review": "ok",
+      "fetchedAt": "2026-12-01T01:46:55.503Z"
+    },
+    {
+      "url": "https://intheboxperfumes.com.br/products/looking-for-something-100-ml",
+      "name": "Looking For Something",
+      "size": null,
+      "gender": null,
+      "family": "Cítrica Aromática Amadeirada",
+      "notes": {
+        "top": [
+          "Lima",
+          "Limão",
+          "Tangerina"
+        ],
+        "heart": [
+          "Pimenta-preta",
+          "Elemi",
+          "Olíbano"
+        ],
+        "base": [
+          "Vetiver",
+          "Guaiaco",
+          "Cade"
+        ]
+      },
+      "notesRaw": {
+        "top": [
+          "Lima",
+          "Limão",
+          "Mandarina"
+        ],
+        "heart": [
+          "Pimenta Preta",
+          "Elemi",
+          "Olíbano"
+        ],
+        "base": [
+          "Vetiver",
+          "Madeira Guaiac",
+          "Cade"
+        ]
+      },
+      "unknownNotes": [],
+      "inspiredName": "Search",
+      "review": "ok",
+      "fetchedAt": "2026-12-01T01:47:06.081Z"
+    },
+    {
+      "url": "https://intheboxperfumes.com.br/products/oud-orientale-100ml",
+      "name": "Oud Orientale",
+      "size": null,
+      "gender": null,
+      "family": "Oriental Amadeirada",
+      "notes": {
+        "top": [
+          "Pimenta de Sichuan",
+          "Cardamomo",
+          "Pau-rosa"
+        ],
+        "heart": [
+          "Vetiver",
+          "Sândalo"
+        ],
+        "base": [
+          "Oud",
+          "Âmbar",
+          "Baunilha",
+          "Fava-tonka"
+        ]
+      },
+      "notesRaw": {
+        "top": [
+          "Pimenta Sichuan",
+          "Cardamomo",
+          "Madeira Rosa"
+        ],
+        "heart": [
+          "Vetiver",
+          "Sândalo"
+        ],
+        "base": [
+          "Oud",
+          "Âmbar",
+          "Baunilha",
+          "Fava Tonka"
+        ]
+      },
+      "unknownNotes": [],
+      "inspiredName": "Oud Wood",
+      "review": "ok",
+      "fetchedAt": "2026-12-01T01:47:16.787Z"
+    },
+    {
+      "url": "https://intheboxperfumes.com.br/products/miss-flowers-100ml",
+      "name": "Miss Flowers",
+      "size": null,
+      "gender": "Feminino",
+      "family": "Floral",
+      "notes": {
+        "top": [
+          "Tangerina"
+        ],
+        "heart": [
+          "Peônia",
+          "Rosa damascena",
+          "Damasco",
+          "Pêssego"
+        ],
+        "base": [
+          "Almíscar branco"
+        ]
+      },
+      "notesRaw": {
+        "top": [
+          "Mandarina Siciliana"
+        ],
+        "heart": [
+          "Peônia Rosa",
+          "Rosa Damascena",
+          "Damasco",
+          "Pêssego"
+        ],
+        "base": [
+          "Musk Branco"
+        ]
+      },
+      "unknownNotes": [],
+      "inspiredName": "Miss Dior Blooming Bouquet Dior (2014)",
+      "review": "ok",
+      "fetchedAt": "2026-12-01T01:47:27.499Z"
+    },
+    {
+      "url": "https://intheboxperfumes.com.br/products/nouvelle-angelique-100ml",
+      "name": "Nouvelle Angélique",
+      "size": null,
+      "gender": "Feminino",
+      "family": "Oriental Floral",
+      "notes": {
+        "top": [
+          "Framboesa",
+          "Lichia"
+        ],
+        "heart": [
+          "Rosa damascena"
+        ],
+        "base": [
+          "Akigalawood",
+          "Benjoim"
+        ]
+      },
+      "notesRaw": {
+        "top": [
+          "Framboesa",
+          "Lichia"
+        ],
+        "heart": [
+          "Rosa Damascena"
+        ],
+        "base": [
+          "Akigalawood",
+          "Benjoim"
+        ]
+      },
+      "unknownNotes": [],
+      "inspiredName": "Angel Nova Eau de Parfum",
+      "review": "ok",
+      "fetchedAt": "2026-12-01T01:47:38.120Z"
+    },
+    {
+      "url": "https://intheboxperfumes.com.br/products/lumiere-enchantee-colecao-match-of-senses-parfum-50ml",
+      "name": "Lumière Enchantée",
+      "size": null,
+      "gender": null,
+      "family": "Floral Frutada Almiscarada",
+      "notes": {
+        "top": [
+          "Mirtilo",
+          "Bergamota",
+          "Toranja"
+        ],
+        "heart": [
+          "Ylang-ylang",
+          "Rosa",
+          "Jasmim",
+          "Magnólia",
+          "Fava-tonka"
+        ],
+        "base": [
+          "Baunilha",
+          "Cedro",
+          "Almíscar",
+          "Patchouli",
+          "Âmbar"
+        ]
+      },
+      "notesRaw": {
+        "top": [
+          "Mirtilo",
+          "Bergamota",
+          "Toranja"
+        ],
+        "heart": [
+          "Ylang-Ylang",
+          "Rosa",
+          "Jasmim",
+          "Magnólia",
+          "Fava Tonka"
+        ],
+        "base": [
+          "Baunilha",
+          "Cedro",
+          "Musk",
+          "Patchouli",
+          "Âmbar"
+        ]
+      },
+      "unknownNotes": [],
+      "inspiredName": null,
+      "review": "ok",
+      "fetchedAt": "2026-12-01T01:47:48.858Z"
+    },
+    {
+      "url": "https://intheboxperfumes.com.br/products/origine-un-colecao-match-of-senses-parfum-50ml",
+      "name": "Origine Un",
+      "size": null,
+      "gender": null,
+      "family": "Oriental Especiada",
+      "notes": {
+        "top": [
+          "Lavanda",
+          "Limão-siciliano",
+          "Pimenta-rosa",
+          "Gengibre",
+          "Pera"
+        ],
+        "heart": [
+          "Patchouli",
+          "Canela",
+          "Cedro",
+          "Madeira de cashmere",
+          "Couro"
+        ],
+        "base": [
+          "Incenso",
+          "Fava-tonka",
+          "Almíscar",
+          "Âmbar",
+          "Tabaco"
+        ]
+      },
+      "notesRaw": {
+        "top": [
+          "Lavanda",
+          "Limão Siciliano",
+          "Pimenta Rosa",
+          "Gengibre",
+          "Pera"
+        ],
+        "heart": [
+          "Patchouli",
+          "Canela",
+          "Cedro",
+          "Madeira de Cashmere",
+          "Couro"
+        ],
+        "base": [
+          "Incenso",
+          "Fava Tonka",
+          "Musk",
+          "Âmbar",
+          "Tabaco"
+        ]
+      },
+      "unknownNotes": [],
+      "inspiredName": null,
+      "review": "ok",
+      "fetchedAt": "2026-12-01T01:47:59.450Z"
+    },
+    {
+      "url": "https://intheboxperfumes.com.br/products/my-duality-100ml",
+      "name": "My Duality",
+      "size": null,
+      "gender": "Feminino",
+      "family": "Oriental Floral",
+      "notes": {
+        "top": [
+          "Pera",
+          "Tangerina",
+          "Bergamota"
+        ],
+        "heart": [
+          "Flor de laranjeira",
+          "Essência de neroli",
+          "Neroli",
+          "Jasmim sambac"
+        ],
+        "base": [
+          "Baunilha Bourbon",
+          "Âmbar",
+          "Almíscar branco",
+          "Benjoim"
+        ]
+      },
+      "notesRaw": {
+        "top": [
+          "Pera",
+          "Tangerina",
+          "Bergamota"
+        ],
+        "heart": [
+          "Flor de Laranjeira",
+          "Essência de Néroli",
+          "Néroli",
+          "Jasmim Sambac"
+        ],
+        "base": [
+          "Baunilha de Bourbon",
+          "Âmbar",
+          "Musk Branco",
+          "Benjoim"
+        ]
+      },
+      "unknownNotes": [],
+      "inspiredName": null,
+      "review": "ok",
+      "fetchedAt": "2026-12-01T01:48:10.286Z"
+    },
+    {
+      "url": "https://intheboxperfumes.com.br/products/maxximus-ix-colecao-match-of-senses-parfum-50ml",
+      "name": "Maxximus IX",
+      "size": null,
+      "gender": null,
+      "family": "Fougère Âmbar Amadeirada",
+      "notes": {
+        "top": [
+          "Lavanda",
+          "Hortelã",
+          "Artemísia",
+          "Tangerina"
+        ],
+        "heart": [
+          "Cipreste",
+          "Patchouli",
+          "Gerânio",
+          "Fava-tonka",
+          "Cacau",
+          "Caramelo"
+        ],
+        "base": [
+          "Sândalo",
+          "Cedro",
+          "Vetiver",
+          "Amberwood",
+          "Almíscar"
+        ]
+      },
+      "notesRaw": {
+        "top": [
+          "Lavanda",
+          "Hortelã",
+          "Artemísia",
+          "Tangerina"
+        ],
+        "heart": [
+          "Cipreste",
+          "Patchouli",
+          "Gerânio",
+          "Fava Tonka",
+          "Cacau",
+          "Caramelo"
+        ],
+        "base": [
+          "Sândalo",
+          "Cedro",
+          "Vetiver",
+          "Madeira de Âmbar",
+          "Musk"
+        ]
+      },
+      "unknownNotes": [],
+      "inspiredName": null,
+      "review": "ok",
+      "fetchedAt": "2026-12-01T01:48:20.962Z"
+    },
+    {
+      "url": "https://intheboxperfumes.com.br/products/lumen-blue-100ml",
+      "name": "Lumen Blue",
+      "size": null,
+      "gender": "Masculino",
+      "family": "Amadeirada Floral",
+      "notes": {
+        "top": [
+          "Pera",
+          "Bergamota",
+          "Tangerina",
+          "Gengibre"
+        ],
+        "heart": [
+          "Flor de laranjeira",
+          "Madeira"
+        ],
+        "base": [
+          "Ambroxan",
+          "Cedro",
+          "Almíscar"
+        ]
+      },
+      "notesRaw": {
+        "top": [
+          "Pera",
+          "Bergamota",
+          "Mandarina",
+          "Gengibre"
+        ],
+        "heart": [
+          "Flor de Laranjeira",
+          "Madeira"
+        ],
+        "base": [
+          "Ambroxan",
+          "Cedro",
+          "Musk"
+        ]
+      },
+      "unknownNotes": [],
+      "inspiredName": "Blue Talisman Eau de Parfum Ex Nihilo",
+      "review": "ok",
+      "fetchedAt": "2026-12-01T01:48:31.563Z"
+    },
+    {
+      "url": "https://intheboxperfumes.com.br/products/magic-blue-blend-100ml",
+      "name": "Magic Blue Blend",
+      "size": null,
+      "gender": "Masculino",
+      "family": "Amadeirada Aromática Especiada",
+      "notes": {
+        "top": [
+          "Toranja",
+          "Lavanda",
+          "Gengibre",
+          "Pimenta"
+        ],
+        "heart": [
+          "Melão",
+          "Maçã verde",
+          "Sálvia",
+          "Cardamomo"
+        ],
+        "base": [
+          "Vetiver",
+          "Patchouli",
+          "Âmbar",
+          "Incenso"
+        ]
+      },
+      "notesRaw": {
+        "top": [
+          "Toranja",
+          "Lavanda",
+          "Gengibre",
+          "Pimenta"
+        ],
+        "heart": [
+          "Melão",
+          "Maçã Verde",
+          "Sálvia",
+          "Cardamomo"
+        ],
+        "base": [
+          "Vetiver",
+          "Patchouli",
+          "Âmbar",
+          "Incenso"
+        ]
+      },
+      "unknownNotes": [],
+      "inspiredName": "Polo Blue Gold Blend",
+      "review": "ok",
+      "fetchedAt": "2026-12-01T01:48:42.163Z"
+    },
+    {
+      "url": "https://intheboxperfumes.com.br/products/mans-illusion-100ml",
+      "name": "Man's Illusion",
+      "size": null,
+      "gender": "Masculino",
+      "family": "Oriental Gourmand",
+      "notes": {
+        "top": [
+          "Notas cítricas",
+          "Bergamota",
+          "Pimenta-rosa"
+        ],
+        "heart": [
+          "Chocolate",
+          "Sálvia-esclareia"
+        ],
+        "base": [
+          "Patchouli"
+        ]
+      },
+      "notesRaw": {
+        "top": [
+          "Notas Cítricas",
+          "Bergamota",
+          "Pimenta Rosa"
+        ],
+        "heart": [
+          "Chocolate Amargo",
+          "Sálvia Esclaréia"
+        ],
+        "base": [
+          "Patchouli"
+        ]
+      },
+      "unknownNotes": [],
+      "inspiredName": "A Men Fantasm",
+      "review": "ok",
+      "fetchedAt": "2026-12-01T01:48:52.777Z"
+    },
+    {
+      "url": "https://intheboxperfumes.com.br/products/mystic-newlands-100ml",
+      "name": "Mystic Newlands",
+      "size": null,
+      "gender": "Masculino",
+      "family": "Oriental Amadeirada",
+      "notes": {
+        "top": [
+          "Cardamomo",
+          "Bergamota",
+          "Limão",
+          "Pimenta de Sichuan",
+          "Elemi",
+          "Olíbano"
+        ],
+        "heart": [
+          "Patchouli",
+          "Rosa",
+          "Flor de laranjeira",
+          "Gerânio",
+          "Açafrão",
+          "Coentro",
+          "Cominho",
+          "Anis",
+          "Absinto"
+        ],
+        "base": [
+          "Olíbano",
+          "Benjoim",
+          "Ládano",
+          "Âmbar",
+          "Âmbar-gris",
+          "Opoponax",
+          "Baunilha",
+          "Almíscar",
+          "Oud",
+          "Bétula",
+          "Algodão-doce"
+        ]
+      },
+      "notesRaw": {
+        "top": [
+          "Cardamomo",
+          "Bergamota",
+          "Limão",
+          "Pimenta Sichuan",
+          "Elemi",
+          "Olíbano"
+        ],
+        "heart": [
+          "Patchouli",
+          "Rosa",
+          "Flor de Laranjeira",
+          "Gerânio",
+          "Açafrão",
+          "Coentro",
+          "Cominho",
+          "Anis",
+          "Absinto"
+        ],
+        "base": [
+          "Olíbano",
+          "Benjoim",
+          "Ládano",
+          "Âmbar",
+          "Ambergris",
+          "Opoponax",
+          "Baunilha",
+          "Musk",
+          "Oud",
+          "Bétula",
+          "Maltol"
+        ]
+      },
+      "unknownNotes": [],
+      "inspiredName": "Outlands",
+      "review": "ok",
+      "fetchedAt": "2026-12-01T01:49:03.537Z"
+    },
+    {
+      "url": "https://intheboxperfumes.com.br/products/malt-bottle-100ml",
+      "name": "Malt Bottle",
+      "size": null,
+      "gender": null,
+      "family": "Oriental Amadeirada",
+      "notes": {
+        "top": [
+          "Notas frutadas",
+          "Laranja",
+          "Bergamota"
+        ],
+        "heart": [
+          "Malte",
+          "Uísque",
+          "Patchouli",
+          "Café",
+          "Cedro"
+        ],
+        "base": [
+          "Turfa",
+          "Baunilha",
+          "Âmbar",
+          "Almíscar"
+        ]
+      },
+      "notesRaw": {
+        "top": [
+          "Notas Frutadas",
+          "Laranja",
+          "Bergamota"
+        ],
+        "heart": [
+          "Malte",
+          "Whisky",
+          "Patchouli",
+          "Café",
+          "Cedro"
+        ],
+        "base": [
+          "Turfa",
+          "Baunilha",
+          "Âmbar",
+          "Musk"
+        ]
+      },
+      "unknownNotes": [],
+      "inspiredName": "A*Men Pure Malt",
+      "review": "ok",
+      "fetchedAt": "2026-12-01T01:49:14.189Z"
+    },
+    {
+      "url": "https://intheboxperfumes.com.br/products/passion-diris-100ml",
+      "name": "Passion D'iris",
+      "size": null,
+      "gender": "Feminino",
+      "family": "Floral Amadeirada",
+      "notes": {
+        "top": [
+          "Íris"
+        ],
+        "heart": [
+          "Neroli",
+          "Tangerina"
+        ],
+        "base": [
+          "Benjoim"
+        ]
+      },
+      "notesRaw": {
+        "top": [
+          "Iris Pallida"
+        ],
+        "heart": [
+          "Néroli",
+          "Tangerina"
+        ],
+        "base": [
+          "Benjoim"
+        ]
+      },
+      "unknownNotes": [],
+      "inspiredName": null,
+      "review": "ok",
+      "fetchedAt": "2026-12-01T01:49:24.842Z"
+    },
+    {
+      "url": "https://intheboxperfumes.com.br/products/lynternuit-100ml",
+      "name": "Lynternuit",
+      "size": null,
+      "gender": null,
+      "family": "Floral Amadeirada",
+      "notes": {
+        "top": [
+          "Pera",
+          "Bergamota"
+        ],
+        "heart": [
+          "Tuberosa",
+          "Flor de laranjeira",
+          "Jasmim sambac"
+        ],
+        "base": [
+          "Patchouli",
+          "Baunilha",
+          "Ambroxan",
+          "Vetiver"
+        ]
+      },
+      "notesRaw": {
+        "top": [
+          "Pera",
+          "Bergamota"
+        ],
+        "heart": [
+          "Tuberosa",
+          "Flor de Laranjeira",
+          "Jasmim Sambac"
+        ],
+        "base": [
+          "Patchouli",
+          "Baunilha",
+          "Ambroxan",
+          "Vetiver"
+        ]
+      },
+      "unknownNotes": [],
+      "inspiredName": "L'Interdit Eau de Parfum",
+      "review": "ok",
+      "fetchedAt": "2026-12-01T01:49:35.549Z"
+    },
+    {
+      "url": "https://intheboxperfumes.com.br/products/mademoiselle-100ml",
+      "name": "Mademoiselle",
+      "size": null,
+      "gender": null,
+      "family": "Âmbar Floral",
+      "notes": {
+        "top": [
+          "Laranja",
+          "Tangerina",
+          "Bergamota",
+          "Flor de laranjeira"
+        ],
+        "heart": [
+          "Rosa turca",
+          "Jasmim",
+          "Mimosa",
+          "Ylang-ylang"
+        ],
+        "base": [
+          "Patchouli",
+          "Almíscar branco",
+          "Baunilha",
+          "Vetiver",
+          "Fava-tonka",
+          "Opoponax"
+        ]
+      },
+      "notesRaw": {
+        "top": [
+          "Laranja",
+          "Mandarina",
+          "Bergamota",
+          "Flor de Laranjeira"
+        ],
+        "heart": [
+          "Rosa Turca",
+          "Jasmim",
+          "Mimosa",
+          "Ylang-Ylang"
+        ],
+        "base": [
+          "Patchouli",
+          "Musk Branco",
+          "Baunilha",
+          "Vetiver",
+          "Fava Tonka",
+          "Opoponax"
+        ]
+      },
+      "unknownNotes": [],
+      "inspiredName": "Coco Mademoiselle",
+      "review": "ok",
+      "fetchedAt": "2026-12-01T01:49:46.183Z"
+    },
+    {
+      "url": "https://intheboxperfumes.com.br/products/my-party-up-100ml",
+      "name": "My Party Up",
+      "size": null,
+      "gender": "Masculino",
+      "family": "Oriental Amadeirada",
+      "notes": {
+        "top": [
+          "Maracujá",
+          "Lima",
+          "Pimenta",
+          "Gengibre"
+        ],
+        "heart": [
+          "Vodka",
+          "Gin",
+          "Hortelã",
+          "Especiarias"
+        ],
+        "base": [
+          "Âmbar",
+          "Couro",
+          "Notas amadeiradas"
+        ]
+      },
+      "notesRaw": {
+        "top": [
+          "Maracujá",
+          "Lima",
+          "Pimenta",
+          "Gengibre"
+        ],
+        "heart": [
+          "Vodka",
+          "Gin",
+          "Hortelã",
+          "Especiarias"
+        ],
+        "base": [
+          "Âmbar",
+          "Couro",
+          "Notas Amadeiradas"
+        ]
+      },
+      "unknownNotes": [],
+      "inspiredName": null,
+      "review": "ok",
+      "fetchedAt": "2026-12-01T01:49:56.767Z"
+    },
+    {
+      "url": "https://intheboxperfumes.com.br/products/miss-dnoir-100ml",
+      "name": "Miss D'Noir",
+      "size": null,
+      "gender": "Feminino",
+      "family": "Chipre Floral",
+      "notes": {
+        "top": [
+          "Tangerina",
+          "Laranja sanguínea"
+        ],
+        "heart": [
+          "Rosa",
+          "Jasmim",
+          "Lírio-do-vale"
+        ],
+        "base": [
+          "Patchouli",
+          "Almíscar"
+        ]
+      },
+      "notesRaw": {
+        "top": [
+          "Mandarina",
+          "Laranja Sanguínea"
+        ],
+        "heart": [
+          "Rosa de Grasse",
+          "Jasmim",
+          "Lírio-do-Vale"
+        ],
+        "base": [
+          "Patchouli",
+          "Musk"
+        ]
+      },
+      "unknownNotes": [],
+      "inspiredName": "Miss Dior (2012)",
+      "review": "ok",
+      "fetchedAt": "2026-12-01T01:50:07.405Z"
+    },
+    {
+      "url": "https://intheboxperfumes.com.br/products/the-blue-100ml",
+      "name": "The Blue",
+      "size": null,
+      "gender": "Masculino",
+      "family": "Amadeirada Aromática",
+      "notes": {
+        "top": [
+          "Toranja",
+          "Limão",
+          "Hortelã",
+          "Pimenta-rosa"
+        ],
+        "heart": [
+          "Gengibre",
+          "Noz-moscada",
+          "Jasmim",
+          "Iso E Super"
+        ],
+        "base": [
+          "Incenso",
+          "Vetiver",
+          "Cedro",
+          "Sândalo",
+          "Patchouli",
+          "Ládano",
+          "Almíscar branco"
+        ]
+      },
+      "notesRaw": {
+        "top": [
+          "Toranja",
+          "Limão",
+          "Hortelã",
+          "Pimenta Rosa"
+        ],
+        "heart": [
+          "Gengibre",
+          "Noz-moscada",
+          "Jasmim",
+          "Iso E Super"
+        ],
+        "base": [
+          "Incenso",
+          "Vetiver",
+          "Cedro",
+          "Sândalo",
+          "Patchouli",
+          "Ládano",
+          "Musk Branco"
+        ]
+      },
+      "unknownNotes": [],
+      "inspiredName": "Bleu",
+      "review": "ok",
+      "fetchedAt": "2026-12-01T01:50:18.050Z"
+    },
+    {
+      "url": "https://intheboxperfumes.com.br/products/sweetobacco-100ml",
+      "name": "Sweetobacco",
+      "size": null,
+      "gender": "Unissex",
+      "family": "Oriental Especiada",
+      "notes": {
+        "top": [
+          "Folha de tabaco",
+          "Notas especiadas"
+        ],
+        "heart": [
+          "Baunilha",
+          "Cacau",
+          "Fava-tonka",
+          "Flor de tabaco"
+        ],
+        "base": [
+          "Frutas secas",
+          "Notas amadeiradas"
+        ]
+      },
+      "notesRaw": {
+        "top": [
+          "Folha de Tabaco",
+          "Notas Especiadas"
+        ],
+        "heart": [
+          "Baunilha",
+          "Cacau",
+          "Fava Tonka",
+          "Flor de Tabaco"
+        ],
+        "base": [
+          "Frutas Secas",
+          "Notas Amadeiradas"
+        ]
+      },
+      "unknownNotes": [],
+      "inspiredName": "Tobacco Vanille",
+      "review": "ok",
+      "fetchedAt": "2026-12-01T01:50:28.826Z"
+    },
+    {
+      "url": "https://intheboxperfumes.com.br/products/sauvegy-100ml",
+      "name": "Sauvegy",
+      "size": null,
+      "gender": "Masculino",
+      "family": "Aromática Fougère",
+      "notes": {
+        "top": [
+          "Bergamota",
+          "Pimenta"
+        ],
+        "heart": [
+          "Pimenta de Sichuan",
+          "Lavanda",
+          "Pimenta-rosa",
+          "Vetiver",
+          "Patchouli",
+          "Gerânio",
+          "Elemi"
+        ],
+        "base": [
+          "Ambroxan",
+          "Cedro",
+          "Ládano"
+        ]
+      },
+      "notesRaw": {
+        "top": [
+          "Bergamota da Calábria",
+          "Pimenta"
+        ],
+        "heart": [
+          "Pimenta Sichuan",
+          "Lavanda",
+          "Pimenta Rosa",
+          "Vetiver",
+          "Patchouli",
+          "Gerânio",
+          "Elemi"
+        ],
+        "base": [
+          "Ambroxan",
+          "Cedro",
+          "Ládano"
+        ]
+      },
+      "unknownNotes": [],
+      "inspiredName": "Sauvage Eau de Toilet",
+      "review": "ok",
+      "fetchedAt": "2026-12-01T01:50:39.469Z"
+    },
+    {
+      "url": "https://intheboxperfumes.com.br/products/the-queen-100ml",
+      "name": "The Queen",
+      "size": null,
+      "gender": "Feminino",
+      "family": "Chipre Frutada",
+      "notes": {
+        "top": [
+          "Maçã verde",
+          "Bergamota",
+          "Pimenta-rosa",
+          "Limão"
+        ],
+        "heart": [
+          "Rosa",
+          "Lilás",
+          "Ylang-ylang",
+          "Cassis",
+          "Abacaxi",
+          "Pêssego"
+        ],
+        "base": [
+          "Sândalo",
+          "Cedro",
+          "Patchouli",
+          "Almíscar",
+          "Âmbar-gris"
+        ]
+      },
+      "notesRaw": {
+        "top": [
+          "Maçã Verde",
+          "Bergamota",
+          "Pimenta Rosa",
+          "Limão"
+        ],
+        "heart": [
+          "Rosa",
+          "Lilás",
+          "Ylang-Ylang",
+          "Groselha Preta",
+          "Abacaxi",
+          "Pêssego"
+        ],
+        "base": [
+          "Sândalo",
+          "Cedro",
+          "Patchouli",
+          "Musk",
+          "Ambergris"
+        ]
+      },
+      "unknownNotes": [],
+      "inspiredName": "Aventus for Her",
+      "review": "ok",
+      "fetchedAt": "2026-12-01T01:50:50.053Z"
+    },
+    {
+      "url": "https://intheboxperfumes.com.br/products/scandalous-100ml",
+      "name": "Scandalous",
+      "size": null,
+      "gender": "Feminino",
+      "family": "Gourmand Chipre",
+      "notes": {
+        "top": [
+          "Laranja sanguínea",
+          "Tangerina"
+        ],
+        "heart": [
+          "Mel",
+          "Gardênia",
+          "Flor de laranjeira",
+          "Jasmim",
+          "Pêssego"
+        ],
+        "base": [
+          "Cera de abelha",
+          "Caramelo",
+          "Patchouli",
+          "Alcaçuz"
+        ]
+      },
+      "notesRaw": {
+        "top": [
+          "Laranja Sanguínea",
+          "Mandarina"
+        ],
+        "heart": [
+          "Mel",
+          "Gardênia",
+          "Flor de Laranjeira",
+          "Jasmim",
+          "Pêssego"
+        ],
+        "base": [
+          "Cera de Abelha",
+          "Caramelo",
+          "Patchouli",
+          "Alcaçuz"
+        ]
+      },
+      "unknownNotes": [],
+      "inspiredName": "Scandal",
+      "review": "ok",
+      "fetchedAt": "2026-12-01T01:51:00.712Z"
+    },
+    {
+      "url": "https://intheboxperfumes.com.br/products/tersus-parfum-100ml",
+      "name": "Tersus Parfum",
+      "size": null,
+      "gender": "Masculino",
+      "family": "Aromática Fougère",
+      "notes": {
+        "top": [
+          "Maçã",
+          "Gengibre",
+          "Bergamota"
+        ],
+        "heart": [
+          "Sálvia",
+          "Zimbro",
+          "Gerânio"
+        ],
+        "base": [
+          "Amberwood",
+          "Fava-tonka",
+          "Cedro",
+          "Vetiver",
+          "Olíbano"
+        ]
+      },
+      "notesRaw": {
+        "top": [
+          "Maçã",
+          "Gengibre",
+          "Bergamota"
+        ],
+        "heart": [
+          "Sálvia",
+          "Zimbro",
+          "Gerânio"
+        ],
+        "base": [
+          "Madeira de Âmbar",
+          "Fava Tonka",
+          "Cedro",
+          "Vetiver",
+          "Olíbano"
+        ]
+      },
+      "unknownNotes": [],
+      "inspiredName": "Y Eau de Parfum",
+      "review": "ok",
+      "fetchedAt": "2026-12-01T01:51:11.304Z"
+    },
+    {
+      "url": "https://intheboxperfumes.com.br/products/thamus-100ml",
+      "name": "Thamus",
+      "size": null,
+      "gender": "Masculino",
+      "family": "Amadeirada Especiada",
+      "notes": {
+        "top": [
+          "Canela",
+          "Pimenta"
+        ],
+        "heart": [
+          "Folha de tabaco",
+          "Incenso",
+          "Ládano",
+          "Osmanto"
+        ],
+        "base": [
+          "Baunilha",
+          "Almíscar",
+          "Notas amadeiradas",
+          "Patchouli"
+        ]
+      },
+      "notesRaw": {
+        "top": [
+          "Canela",
+          "Pimenta"
+        ],
+        "heart": [
+          "Folha de Tabaco",
+          "Incenso",
+          "Cistus",
+          "Osmanthus"
+        ],
+        "base": [
+          "Baunilha",
+          "Musk",
+          "Acorde Amadeirado",
+          "Patchouli"
+        ]
+      },
+      "unknownNotes": [],
+      "inspiredName": "Herod",
+      "review": "ok",
+      "fetchedAt": "2026-12-01T01:51:21.986Z"
+    },
+    {
+      "url": "https://intheboxperfumes.com.br/products/regnum-opus-100ml",
+      "name": "Regnum Opus",
+      "size": null,
+      "gender": "Masculino",
+      "family": "Oriental Amadeirada",
+      "notes": {
+        "top": [
+          "Amêndoa",
+          "Tangerina",
+          "Bergamota",
+          "Notas aquáticas"
+        ],
+        "heart": [
+          "Civeta",
+          "Gerânio",
+          "Rosa",
+          "Gardênia",
+          "Vitória-régia"
+        ],
+        "base": [
+          "Guaiaco",
+          "Oud",
+          "Baunilha",
+          "Café",
+          "Sândalo",
+          "Patchouli",
+          "Âmbar",
+          "Musgo de carvalho",
+          "Pimenta-rosa"
+        ]
+      },
+      "notesRaw": {
+        "top": [
+          "Amêndoa",
+          "Mandarina",
+          "Bergamota",
+          "Notas Aquosas"
+        ],
+        "heart": [
+          "Civet",
+          "Gerânio",
+          "Rosa",
+          "Gardênia",
+          "Vitória Régia"
+        ],
+        "base": [
+          "Madeira Guaiac",
+          "Oud de Laos",
+          "Baunilha",
+          "Café",
+          "Sândalo",
+          "Patchouli da Indonésia",
+          "Âmbar",
+          "Musgo de Carvalho",
+          "Pimenta Rosa"
+        ]
+      },
+      "unknownNotes": [],
+      "inspiredName": "Layton Exclusif",
+      "review": "ok",
+      "fetchedAt": "2026-12-01T01:51:32.606Z"
+    },
+    {
+      "url": "https://intheboxperfumes.com.br/products/si-vitta-100ml",
+      "name": "Si Vitta",
+      "size": null,
+      "gender": "Feminino",
+      "family": "Chipre Frutada",
+      "notes": {
+        "top": [
+          "Cassis"
+        ],
+        "heart": [
+          "Frésia",
+          "Rosa centifólia"
+        ],
+        "base": [
+          "Baunilha",
+          "Patchouli",
+          "Ambroxan",
+          "Notas amadeiradas"
+        ]
+      },
+      "notesRaw": {
+        "top": [
+          "Groselha Preta"
+        ],
+        "heart": [
+          "Frésia",
+          "Rosa de Maio"
+        ],
+        "base": [
+          "Baunilha",
+          "Patchouli",
+          "Ambroxan",
+          "Notas Amadeiradas"
+        ]
+      },
+      "unknownNotes": [],
+      "inspiredName": "Si",
+      "review": "ok",
+      "fetchedAt": "2026-12-01T01:51:43.387Z"
+    },
+    {
+      "url": "https://intheboxperfumes.com.br/products/so-screamy-100ml",
+      "name": "So Screamy",
+      "size": null,
+      "gender": null,
+      "family": "Floral Frutada",
+      "notes": {
+        "top": [
+          "Framboesa"
+        ],
+        "heart": [
+          "Tuberosa",
+          "Flor de laranjeira",
+          "Jasmim"
+        ],
+        "base": [
+          "Notas lactônicas"
+        ]
+      },
+      "notesRaw": {
+        "top": [
+          "Framboesa"
+        ],
+        "heart": [
+          "Tuberosa",
+          "Flor de Laranjeira",
+          "Jasmim"
+        ],
+        "base": [
+          "Notas Lactônicas"
+        ]
+      },
+      "unknownNotes": [],
+      "inspiredName": "So Scandal",
+      "review": "ok",
+      "fetchedAt": "2026-12-01T01:51:54.014Z"
+    },
+    {
+      "url": "https://intheboxperfumes.com.br/products/the-desire-man-parfum-100ml",
+      "name": "The Desire Man Parfum",
+      "size": null,
+      "gender": "Masculino",
+      "family": "Amadeirada Especiada",
+      "notes": {
+        "top": [
+          "Gengibre"
+        ],
+        "heart": [
+          "Notas amadeiradas"
+        ],
+        "base": [
+          "Baunilha Bourbon"
+        ]
+      },
+      "notesRaw": {
+        "top": [
+          "Gengibre"
+        ],
+        "heart": [
+          "Notas Amadeiradas"
+        ],
+        "base": [
+          "Baunilha de Bourbon"
+        ]
+      },
+      "unknownNotes": [],
+      "inspiredName": null,
+      "review": "ok",
+      "fetchedAt": "2026-12-01T01:52:05.096Z"
+    },
+    {
+      "url": "https://intheboxperfumes.com.br/products/sucre-juteux-colecao-match-of-senses-parfum-50ml",
+      "name": "Sucré Juteux",
+      "size": null,
+      "gender": null,
+      "family": "Âmbar Baunilha",
+      "notes": {
+        "top": [
+          "Íris",
+          "Cassis",
+          "Tangerina",
+          "Laranja",
+          "Framboesa"
+        ],
+        "heart": [
+          "Flor de laranjeira",
+          "Caramelo",
+          "Rosa",
+          "Patchouli",
+          "Benjoim"
+        ],
+        "base": [
+          "Fava-tonka",
+          "Baunilha",
+          "Cedro",
+          "Sândalo",
+          "Almíscar branco",
+          "Amberwood"
+        ]
+      },
+      "notesRaw": {
+        "top": [
+          "Íris",
+          "Groselha Preta",
+          "Tangerina",
+          "Laranja",
+          "Framboesa"
+        ],
+        "heart": [
+          "Flor de Laranjeira",
+          "Caramelo",
+          "Rosa",
+          "Patchouli",
+          "Benjoim"
+        ],
+        "base": [
+          "Fava Tonka",
+          "Baunilha",
+          "Cedro",
+          "Sândalo",
+          "Musk Branco",
+          "Madeira de Âmbar"
+        ]
+      },
+      "unknownNotes": [],
+      "inspiredName": null,
+      "review": "ok",
+      "fetchedAt": "2026-12-01T01:52:15.733Z"
+    },
+    {
+      "url": "https://intheboxperfumes.com.br/products/pride-lhomme-100ml",
+      "name": "Pride L'Homme",
+      "size": null,
+      "gender": null,
+      "family": "Chipre Amadeirada",
+      "notes": {
+        "top": [
+          "Neroli",
+          "Pimenta-preta"
+        ],
+        "heart": [
+          "Íris",
+          "Âmbar",
+          "Violeta",
+          "Gerânio"
+        ],
+        "base": [
+          "Patchouli",
+          "Cedro"
+        ]
+      },
+      "notesRaw": {
+        "top": [
+          "Néroli",
+          "Pimenta Preta"
+        ],
+        "heart": [
+          "Íris",
+          "Âmbar",
+          "Violeta",
+          "Gerânio"
+        ],
+        "base": [
+          "Patchouli",
+          "Cedro"
+        ]
+      },
+      "unknownNotes": [],
+      "inspiredName": null,
+      "review": "ok",
+      "fetchedAt": "2026-12-01T01:52:26.385Z"
+    },
+    {
+      "url": "https://intheboxperfumes.com.br/products/the-great-master-100ml",
+      "name": "The Great Master",
+      "size": null,
+      "gender": "Masculino",
+      "family": "Oriental Especiada",
+      "notes": {
+        "top": [
+          "Olíbano",
+          "Cardamomo"
+        ],
+        "heart": [
+          "Patchouli",
+          "Vetiver"
+        ],
+        "base": [
+          "Ládano",
+          "Cedro"
+        ]
+      },
+      "notesRaw": {
+        "top": [
+          "Olíbano",
+          "Cardamomo"
+        ],
+        "heart": [
+          "Patchouli",
+          "Vetiver"
+        ],
+        "base": [
+          "Ládano",
+          "Cedro"
+        ]
+      },
+      "unknownNotes": [],
+      "inspiredName": "Boss Bottled Elixir",
+      "review": "ok",
+      "fetchedAt": "2026-12-01T01:52:37.073Z"
+    },
+    {
+      "url": "https://intheboxperfumes.com.br/products/sweet-from-heaven-100ml",
+      "name": "Sweet From Heaven",
+      "size": null,
+      "gender": "Unissex",
+      "family": "Oriental Baunilha",
+      "notes": {
+        "top": [
+          "Conhaque"
+        ],
+        "heart": [
+          "Canela",
+          "Fava-tonka",
+          "Carvalho"
+        ],
+        "base": [
+          "Praliné",
+          "Baunilha",
+          "Sândalo"
+        ]
+      },
+      "notesRaw": {
+        "top": [
+          "Conhaque"
+        ],
+        "heart": [
+          "Canela",
+          "Fava Tonka",
+          "Carvalho"
+        ],
+        "base": [
+          "Pralinê",
+          "Baunilha",
+          "Sândalo"
+        ]
+      },
+      "unknownNotes": [],
+      "inspiredName": "Angels'Share",
+      "review": "ok",
+      "fetchedAt": "2026-12-01T01:52:47.738Z"
+    },
+    {
+      "url": "https://intheboxperfumes.com.br/products/the-power-of-love-100ml",
+      "name": "The Power of Love",
+      "size": null,
+      "gender": "Masculino",
+      "family": "Oriental Amadeirada",
+      "notes": {
+        "top": [
+          "Hortelã",
+          "Maçã do amor",
+          "Limão",
+          "Tangerina"
+        ],
+        "heart": [
+          "Ambroxan",
+          "Gerânio",
+          "Sálvia-esclareia"
+        ],
+        "base": [
+          "Baunilha",
+          "Cedro",
+          "Sândalo",
+          "Laranja amarga",
+          "Patchouli",
+          "Couro"
+        ]
+      },
+      "notesRaw": {
+        "top": [
+          "Hortelã",
+          "Maçã do Amor",
+          "Limão",
+          "Mandarina"
+        ],
+        "heart": [
+          "Ambroxan",
+          "Gerânio",
+          "Sálvia Esclaréia"
+        ],
+        "base": [
+          "Baunilha",
+          "Cedro",
+          "Sândalo",
+          "Laranja Amarga",
+          "Patchouli",
+          "Couro"
+        ]
+      },
+      "unknownNotes": [],
+      "inspiredName": "Eros Eau de Parfum",
+      "review": "ok",
+      "fetchedAt": "2026-12-01T01:52:58.411Z"
+    },
+    {
+      "url": "https://intheboxperfumes.com.br/products/the-desire-man-inspiracao-olfativa-the-most-wanted-eau-de-parfum-intense-100ml",
+      "name": "The Desire Man",
+      "size": null,
+      "gender": null,
+      "family": "Oriental Especiada",
+      "notes": {
+        "top": [
+          "Cardamomo"
+        ],
+        "heart": [
+          "Toffee"
+        ],
+        "base": [
+          "Amberwood"
+        ]
+      },
+      "notesRaw": {
+        "top": [
+          "Cardamomo"
+        ],
+        "heart": [
+          "Toffee"
+        ],
+        "base": [
+          "Madeira de Âmbar"
+        ]
+      },
+      "unknownNotes": [],
+      "inspiredName": "The Most Wanted Eau de Parfum Intense",
+      "review": "ok",
+      "fetchedAt": "2026-12-01T01:53:09.084Z"
+    },
+    {
+      "url": "https://intheboxperfumes.com.br/products/scandalous-night-100ml",
+      "name": "Scandalous Night",
+      "size": null,
+      "gender": "Feminino",
+      "family": "Oriental Floral",
+      "notes": {
+        "top": [
+          "Mel",
+          "Laranja amarga",
+          "Notas cítricas"
+        ],
+        "heart": [
+          "Cereja",
+          "Tuberosa",
+          "Flor de laranjeira",
+          "Pera",
+          "Nardo do Himalaia"
+        ],
+        "base": [
+          "Fava-tonka",
+          "Baunilha",
+          "Patchouli",
+          "Sândalo",
+          "Amberwood",
+          "Almíscar branco"
+        ]
+      },
+      "notesRaw": {
+        "top": [
+          "Mel",
+          "Laranja Amarga",
+          "Notas Cítricas"
+        ],
+        "heart": [
+          "Cereja",
+          "Tuberosa",
+          "Flor de Laranjeira",
+          "Pera",
+          "Nardo do Himalaia"
+        ],
+        "base": [
+          "Fava Tonka",
+          "Baunilha",
+          "Patchouli",
+          "Sândalo",
+          "Madeira de Âmbar",
+          "Musk Branco"
+        ]
+      },
+      "unknownNotes": [],
+      "inspiredName": "Scandal By Night",
+      "review": "ok",
+      "fetchedAt": "2026-12-01T01:53:19.706Z"
+    },
+    {
+      "url": "https://intheboxperfumes.com.br/products/taylor-made-100ml",
+      "name": "Taylor Made",
+      "size": null,
+      "gender": "Masculino",
+      "family": "Chipre Amadeirada Especiada",
+      "notes": {
+        "top": [
+          "Folha de violeta",
+          "Coentro",
+          "Bergamota"
+        ],
+        "heart": [
+          "Rosa",
+          "Pimenta-preta",
+          "Lírio-do-vale"
+        ],
+        "base": [
+          "Patchouli",
+          "Baunilha Bourbon",
+          "Âmbar-gris"
+        ]
+      },
+      "notesRaw": {
+        "top": [
+          "Folha de Violeta",
+          "Coentro",
+          "Bergamota"
+        ],
+        "heart": [
+          "Rosa",
+          "Pimenta Preta",
+          "Lírio-do-Vale"
+        ],
+        "base": [
+          "Patchouli",
+          "Baunilha de Bourbon",
+          "Ambergris"
+        ]
+      },
+      "unknownNotes": [],
+      "inspiredName": "Tuxedo",
+      "review": "ok",
+      "fetchedAt": "2026-12-01T01:53:30.392Z"
+    },
+    {
+      "url": "https://intheboxperfumes.com.br/products/real-lignum-100ml",
+      "name": "Real Lignum",
+      "size": null,
+      "gender": "Unissex",
+      "family": "Âmbar Frutada",
+      "notes": {
+        "top": [
+          "Laranja",
+          "Bergamota",
+          "Limão-siciliano"
+        ],
+        "heart": [
+          "Frutas"
+        ],
+        "base": [
+          "Almíscar branco",
+          "Baunilha de Madagascar",
+          "Âmbar"
+        ]
+      },
+      "notesRaw": {
+        "top": [
+          "Laranja Siciliana",
+          "Bergamota da Calábria",
+          "Limão Siciliano"
+        ],
+        "heart": [
+          "Frutas"
+        ],
+        "base": [
+          "Musk Branco",
+          "Baunilha de Madagascar",
+          "Âmbar"
+        ]
+      },
+      "unknownNotes": [],
+      "inspiredName": null,
+      "review": "ok",
+      "fetchedAt": "2026-12-01T01:53:41.119Z"
+    },
+    {
+      "url": "https://intheboxperfumes.com.br/products/the-red-moon-100ml",
+      "name": "The Red Moon",
+      "size": null,
+      "gender": "Masculino",
+      "family": "Oriental Especiada",
+      "notes": {
+        "top": [
+          "Especiarias",
+          "Laranja sanguínea",
+          "Pimenta-preta"
+        ],
+        "heart": [
+          "Lavanda",
+          "Flor de laranjeira"
+        ],
+        "base": [
+          "Notas amadeiradas",
+          "Musgo",
+          "Sândalo",
+          "Fava-tonka",
+          "Âmbar"
+        ]
+      },
+      "notesRaw": {
+        "top": [
+          "Especiarias",
+          "Laranja Sanguínea",
+          "Pimenta Preta"
+        ],
+        "heart": [
+          "Lavanda",
+          "Flor de Laranjeira"
+        ],
+        "base": [
+          "Notas Amadeiradas",
+          "Musgo",
+          "Sândalo Branco",
+          "Fava Tonka",
+          "Âmbar"
+        ]
+      },
+      "unknownNotes": [],
+      "inspiredName": null,
+      "review": "ok",
+      "fetchedAt": "2026-12-01T01:53:51.807Z"
+    },
+    {
+      "url": "https://intheboxperfumes.com.br/products/the-barbarian-100ml",
+      "name": "The Barbarian",
+      "size": null,
+      "gender": "Masculino",
+      "family": "Aromática Aquática",
+      "notes": {
+        "top": [
+          "Bergamota",
+          "Limão",
+          "Laranja",
+          "Hortelã",
+          "Pimenta-rosa"
+        ],
+        "heart": [
+          "Absinto",
+          "Cravo-da-índia",
+          "Jasmim",
+          "Lavanda",
+          "Íris"
+        ],
+        "base": [
+          "Rosa búlgara",
+          "Cedro",
+          "Fava-tonka",
+          "Vetiver",
+          "Almíscar branco"
+        ]
+      },
+      "notesRaw": {
+        "top": [
+          "Bergamota",
+          "Limão",
+          "Laranja",
+          "Hortelã",
+          "Pimenta Rosa"
+        ],
+        "heart": [
+          "Absinto",
+          "Cravo",
+          "Jasmim",
+          "Lavanda",
+          "Raiz de Orris"
+        ],
+        "base": [
+          "Rosa da Bulgária",
+          "Cedro",
+          "Fava Tonka",
+          "Vetiver",
+          "Musk Branco"
+        ]
+      },
+      "unknownNotes": [],
+      "inspiredName": "Viking",
+      "review": "ok",
+      "fetchedAt": "2026-12-01T01:54:02.477Z"
+    },
+    {
+      "url": "https://intheboxperfumes.com.br/products/stant-aquae-100ml",
+      "name": "Stant Aquae",
+      "size": null,
+      "gender": "Masculino",
+      "family": "Cítrica",
+      "notes": {
+        "top": [
+          "Bergamota",
+          "Limão",
+          "Frutas tropicais"
+        ],
+        "heart": [
+          "Coco",
+          "Água de coco",
+          "Jasmim",
+          "Flores brancas"
+        ],
+        "base": [
+          "Fava-tonka",
+          "Almíscar branco"
+        ]
+      },
+      "notesRaw": {
+        "top": [
+          "Bergamota",
+          "Limão",
+          "Frutas Tropicais"
+        ],
+        "heart": [
+          "Leite de Coco",
+          "Água de Coco",
+          "Jasmim",
+          "Flores Brancas"
+        ],
+        "base": [
+          "Fava Tonka",
+          "Musk Branco"
+        ]
+      },
+      "unknownNotes": [],
+      "inspiredName": "Virgin Island Water",
+      "review": "ok",
+      "fetchedAt": "2026-12-01T01:54:13.117Z"
+    },
+    {
+      "url": "https://intheboxperfumes.com.br/products/sugarmellow-100ml",
+      "name": "Sugarmellow",
+      "size": null,
+      "gender": "Feminino",
+      "family": "Floral Frutada Gourmand",
+      "notes": {
+        "top": [
+          "Tangerina",
+          "Bergamota",
+          "Toranja"
+        ],
+        "heart": [
+          "Flor de laranjeira",
+          "Framboesa",
+          "Cassis"
+        ],
+        "base": [
+          "Chantilly",
+          "Marshmallow",
+          "Almíscar",
+          "Ambreta"
+        ]
+      },
+      "notesRaw": {
+        "top": [
+          "Mandarina",
+          "Bergamota",
+          "Toranja"
+        ],
+        "heart": [
+          "Flor de Laranjeira",
+          "Framboesa",
+          "Groselha Preta"
+        ],
+        "base": [
+          "Chantilly",
+          "Marshmallow",
+          "Musk",
+          "Ambreta"
+        ]
+      },
+      "unknownNotes": [],
+      "inspiredName": null,
+      "review": "ok",
+      "fetchedAt": "2026-12-01T01:54:23.811Z"
+    },
+    {
+      "url": "https://intheboxperfumes.com.br/products/precious-dame-100-ml",
+      "name": "Precious Dame",
+      "size": null,
+      "gender": "Feminino",
+      "family": "Floral Frutada",
+      "notes": {
+        "top": [
+          "Framboesa",
+          "Neroli",
+          "Laranja amarga"
+        ],
+        "heart": [
+          "Jasmim sambac",
+          "Flor de laranjeira",
+          "Gardênia"
+        ],
+        "base": [
+          "Mel",
+          "Patchouli",
+          "Âmbar"
+        ]
+      },
+      "notesRaw": {
+        "top": [
+          "Framboesa",
+          "Néroli",
+          "Laranja Amarga"
+        ],
+        "heart": [
+          "Jasmim Sambac",
+          "Flor de Laranjeira",
+          "Gardênia"
+        ],
+        "base": [
+          "Mel",
+          "Patchouli",
+          "Âmbar"
+        ]
+      },
+      "unknownNotes": [],
+      "inspiredName": "Lady Million EDP",
+      "review": "ok",
+      "fetchedAt": "2026-12-01T01:54:34.419Z"
+    },
+    {
+      "url": "https://intheboxperfumes.com.br/products/sweet-fruity-juice-100ml",
+      "name": "Sweet Fruity Juice",
+      "size": null,
+      "gender": "Feminino",
+      "family": "Floral Frutada Gourmand",
+      "notes": {
+        "top": [
+          "Pêssego",
+          "Tangerina",
+          "Laranja"
+        ],
+        "heart": [
+          "Caramelo",
+          "Flor de laranjeira",
+          "Jasmim"
+        ],
+        "base": [
+          "Âmbar",
+          "Sândalo",
+          "Guaiaco",
+          "Cedro"
+        ]
+      },
+      "notesRaw": {
+        "top": [
+          "Pêssego",
+          "Mandarina",
+          "Laranja"
+        ],
+        "heart": [
+          "Caramelo",
+          "Flor de Laranjeira",
+          "Jasmim"
+        ],
+        "base": [
+          "Âmbar",
+          "Sândalo",
+          "Madeira Guaiac",
+          "Cedro"
+        ]
+      },
+      "unknownNotes": [],
+      "inspiredName": null,
+      "review": "ok",
+      "fetchedAt": "2026-12-01T01:54:45.064Z"
+    },
+    {
+      "url": "https://intheboxperfumes.com.br/products/profumo-di-salerno-100ml",
+      "name": "Profumo Di Salerno",
+      "size": null,
+      "gender": "Masculino",
+      "family": "Cítrica Aromática Floral",
+      "notes": {
+        "top": [
+          "Limão",
+          "Toranja",
+          "Hortelã",
+          "Manjericão",
+          "Estragão",
+          "Cassis"
+        ],
+        "heart": [
+          "Flor de laranjeira",
+          "Jasmim",
+          "Sálvia-esclareia",
+          "Shissô",
+          "Coentro",
+          "Pimenta-preta"
+        ],
+        "base": [
+          "Almíscar",
+          "Vetiver",
+          "Civeta",
+          "Ládano",
+          "Âmbar"
+        ]
+      },
+      "notesRaw": {
+        "top": [
+          "Limão",
+          "Toranja",
+          "Hortelã",
+          "Manjericão",
+          "Estragão",
+          "Groselha Preta"
+        ],
+        "heart": [
+          "Flor de Laranjeira",
+          "Jasmim",
+          "Sálvia Esclaréia",
+          "Shissô",
+          "Coentro",
+          "Pimenta Preta"
+        ],
+        "base": [
+          "Musk",
+          "Vetiver",
+          "Civet",
+          "Ládano",
+          "Âmbar"
+        ]
+      },
+      "unknownNotes": [],
+      "inspiredName": "Mandarino di Amalfi",
+      "review": "ok",
+      "fetchedAt": "2026-12-01T01:54:55.690Z"
+    },
+    {
+      "url": "https://intheboxperfumes.com.br/products/sacred-love-100ml",
+      "name": "Sacred Love",
+      "size": null,
+      "gender": "Feminino",
+      "family": "Oriental Gourmand",
+      "notes": {
+        "top": [
+          "Limão cristalizado"
+        ],
+        "heart": [
+          "Flor de laranjeira",
+          "Panacota",
+          "Rum"
+        ],
+        "base": [
+          "Baunilha"
+        ]
+      },
+      "notesRaw": {
+        "top": [
+          "Limão Cristalizado"
+        ],
+        "heart": [
+          "Flor de Laranjeira",
+          "Panacotta",
+          "Rum"
+        ],
+        "base": [
+          "Baunilha"
+        ]
+      },
+      "unknownNotes": [],
+      "inspiredName": "Devotion",
+      "review": "ok",
+      "fetchedAt": "2026-12-01T01:55:06.363Z"
+    },
+    {
+      "url": "https://intheboxperfumes.com.br/products/soft-splendor-100-ml",
+      "name": "Soft Splendor",
+      "size": null,
+      "gender": "Feminino",
+      "family": "Floral Frutada",
+      "notes": {
+        "top": [
+          "Frutas vermelhas",
+          "Framboesa",
+          "Pêssego",
+          "Rosa",
+          "Violeta"
+        ],
+        "heart": [
+          "Íris",
+          "Gerânio"
+        ],
+        "base": [
+          "Almíscar branco",
+          "Cedro"
+        ]
+      },
+      "notesRaw": {
+        "top": [
+          "Frutas Vermelhas",
+          "Framboesa",
+          "Pêssego",
+          "Rosa",
+          "Violeta"
+        ],
+        "heart": [
+          "Íris",
+          "Gerânio Rosa"
+        ],
+        "base": [
+          "Musk Branco",
+          "Cedro"
+        ]
+      },
+      "unknownNotes": [],
+      "inspiredName": "Chance Eau Splendide",
+      "review": "ok",
+      "fetchedAt": "2026-12-01T01:55:17.015Z"
+    },
+    {
+      "url": "https://intheboxperfumes.com.br/products/prime-instinct-100-ml",
+      "name": "Prime Instinct",
+      "size": null,
+      "gender": "Masculino",
+      "family": "Aromática Fougère",
+      "notes": {
+        "top": [
+          "Limão",
+          "Bergamota",
+          "Tangerina",
+          "Laranja"
+        ],
+        "heart": [
+          "Jasmim",
+          "Ládano",
+          "Abacaxi"
+        ],
+        "base": [
+          "galbano",
+          "Elemi",
+          "Patchouli",
+          "Musgo de carvalho",
+          "Rum",
+          "Tabaco",
+          "Cipreste",
+          "Bálsamo de abeto",
+          "Zimbro",
+          "Madeira de cashmere",
+          "Sândalo",
+          "Benjoim",
+          "Âmbar",
+          "Incenso",
+          "Ládano",
+          "Couro",
+          "Âmbar-gris",
+          "Almíscar"
+        ]
+      },
+      "notesRaw": {
+        "top": [
+          "Limão",
+          "Bergamota",
+          "Mandarina Vermelha",
+          "Laranja"
+        ],
+        "heart": [
+          "Jasmim",
+          "Cistus",
+          "Abacaxi"
+        ],
+        "base": [
+          "Gálbano",
+          "Elemi",
+          "Patchouli",
+          "Musgo de Carvalho",
+          "Rum",
+          "Tabaco",
+          "Cipreste",
+          "Bálsamo de Abeto",
+          "Zimbro",
+          "Madeira de Cashmere",
+          "Sândalo",
+          "Benjoim",
+          "Âmbar",
+          "Incenso",
+          "Ládano",
+          "Couro",
+          "Ambergris",
+          "Musk"
+        ]
+      },
+      "unknownNotes": [],
+      "inspiredName": "Apex Eau de Parfum",
+      "review": "ok",
+      "fetchedAt": "2026-12-01T01:55:27.643Z"
+    },
+    {
+      "url": "https://intheboxperfumes.com.br/products/salt-crystal-100-ml",
+      "name": "Salt Crystal",
+      "size": null,
+      "gender": "Masculino",
+      "family": "Aquática Amadeirada",
+      "notes": {
+        "top": [
+          "Sal",
+          "Gengibre"
+        ],
+        "heart": [
+          "Alga marinha",
+          "Vetiver"
+        ],
+        "base": [
+          "Cedro",
+          "Musgo de carvalho"
+        ]
+      },
+      "notesRaw": {
+        "top": [
+          "Sal",
+          "Gengibre"
+        ],
+        "heart": [
+          "Alga Marinha",
+          "Vetiver"
+        ],
+        "base": [
+          "Cedro",
+          "Musgo de Carvalho"
+        ]
+      },
+      "unknownNotes": [],
+      "inspiredName": "Le Sel d'Issey EDT",
+      "review": "ok",
+      "fetchedAt": "2026-12-01T01:55:38.272Z"
+    },
+    {
+      "url": "https://intheboxperfumes.com.br/products/the-real-commander-100ml",
+      "name": "The Real Commander",
+      "size": null,
+      "gender": "Masculino",
+      "family": "Oriental Fougère",
+      "notes": {
+        "top": [
+          "Pimenta-rosa",
+          "Zimbro",
+          "Violeta"
+        ],
+        "heart": [
+          "Toffee",
+          "Canela",
+          "Lavanda",
+          "Sálvia"
+        ],
+        "base": [
+          "Baunilha",
+          "Fava-tonka",
+          "Âmbar",
+          "Camurça"
+        ]
+      },
+      "notesRaw": {
+        "top": [
+          "Pimenta Rosa",
+          "Zimbro",
+          "Violeta"
+        ],
+        "heart": [
+          "Toffee",
+          "Canela",
+          "Lavanda",
+          "Sálvia"
+        ],
+        "base": [
+          "Baunilha",
+          "Fava Tonka",
+          "Âmbar",
+          "Camurça"
+        ]
+      },
+      "unknownNotes": [],
+      "inspiredName": null,
+      "review": "ok",
+      "fetchedAt": "2026-12-01T01:55:48.856Z"
+    },
+    {
+      "url": "https://intheboxperfumes.com.br/products/terra-100-ml",
+      "name": "Terra",
+      "size": null,
+      "gender": null,
+      "family": "Amadeirada Especiada",
+      "notes": {
+        "top": [
+          "Laranja",
+          "Toranja"
+        ],
+        "heart": [
+          "Pimenta",
+          "Gerânio",
+          "Pederneira"
+        ],
+        "base": [
+          "Vetiver",
+          "Cedro",
+          "Patchouli",
+          "Benjoim"
+        ]
+      },
+      "notesRaw": {
+        "top": [
+          "Laranja",
+          "Toranja"
+        ],
+        "heart": [
+          "Pimenta",
+          "Sardinheira",
+          "Sílex"
+        ],
+        "base": [
+          "Vetiver",
+          "Cedro",
+          "Patchouli",
+          "Benjoim"
+        ]
+      },
+      "unknownNotes": [],
+      "inspiredName": "Terre d'Hermès",
+      "review": "ok",
+      "fetchedAt": "2026-12-01T01:55:59.738Z"
+    },
+    {
+      "url": "https://intheboxperfumes.com.br/products/uomo-di-lusso-100-ml",
+      "name": "Uomo di Lusso",
+      "size": null,
+      "gender": "Masculino",
+      "family": "Amadeirada",
+      "notes": {
+        "top": [
+          "Chá Darjeeling",
+          "Gengibre"
+        ],
+        "heart": [
+          "Chá preto",
+          "Guaiaco"
+        ],
+        "base": [
+          "Almíscar branco",
+          "Ambreta"
+        ]
+      },
+      "notesRaw": {
+        "top": [
+          "Chá Darjeeling",
+          "Gengibre"
+        ],
+        "heart": [
+          "Chá Preto",
+          "Madeira Guaiac"
+        ],
+        "base": [
+          "Musk Branco",
+          "Ambreta"
+        ]
+      },
+      "unknownNotes": [],
+      "inspiredName": "Bvlgari Pour Homme Eau de Parfum",
+      "review": "ok",
+      "fetchedAt": "2026-12-01T01:56:10.417Z"
+    },
+    {
+      "url": "https://intheboxperfumes.com.br/products/totally-scandalous-100-ml",
+      "name": "Totally Scandalous",
+      "size": null,
+      "gender": "Feminino",
+      "family": "Oriental Floral",
+      "notes": {
+        "top": [
+          "Tuberosa"
+        ],
+        "heart": [
+          "Figo"
+        ],
+        "base": [
+          "Sândalo"
+        ]
+      },
+      "notesRaw": {
+        "top": [
+          "Tuberosa"
+        ],
+        "heart": [
+          "Figo Preto"
+        ],
+        "base": [
+          "Sândalo"
+        ]
+      },
+      "unknownNotes": [],
+      "inspiredName": "Scandal Absolu",
+      "review": "ok",
+      "fetchedAt": "2026-12-01T01:56:21.142Z"
+    },
+    {
+      "url": "https://intheboxperfumes.com.br/products/the-trophy-elixir-100ml",
+      "name": "The Trophy Elixir",
+      "size": null,
+      "gender": "Masculino",
+      "family": "Âmbar Amadeirada",
+      "notes": {
+        "top": [
+          "Pimenta-preta",
+          "Lavanda",
+          "Cardamomo"
+        ],
+        "heart": [
+          "Incenso",
+          "Patchouli"
+        ],
+        "base": [
+          "Baunilha",
+          "Fava-tonka"
+        ]
+      },
+      "notesRaw": {
+        "top": [
+          "Pimenta Preta",
+          "Lavanda",
+          "Cardamomo"
+        ],
+        "heart": [
+          "Incenso",
+          "Patchouli"
+        ],
+        "base": [
+          "Fava de Baunilha",
+          "Fava Tonka"
+        ]
+      },
+      "unknownNotes": [],
+      "inspiredName": "Invictus Victory Elixir",
+      "review": "ok",
+      "fetchedAt": "2026-12-01T01:56:31.819Z"
+    },
+    {
+      "url": "https://intheboxperfumes.com.br/products/vanilush-100ml",
+      "name": "Vanilush",
+      "size": null,
+      "gender": "Feminino",
+      "family": "Floral Frutada Gourmand",
+      "notes": {
+        "top": [
+          "Pera glaceada",
+          "Creme de baunilha",
+          "Marshmallow",
+          "Folha de violeta",
+          "Ylang-ylang",
+          "Rum"
+        ],
+        "heart": [
+          "Caramelo",
+          "Chiclete",
+          "Jujuba",
+          "Jasmim",
+          "Ládano"
+        ],
+        "base": [
+          "Açúcar cristalizado",
+          "Fava-tonka",
+          "Vetiver",
+          "Sândalo",
+          "Madeira de cashmere",
+          "Patchouli"
+        ]
+      },
+      "notesRaw": {
+        "top": [
+          "Pera Glaceada",
+          "Creme de Baunilha",
+          "Marshmallow",
+          "Folha de Violeta",
+          "Ylang-Ylang",
+          "Rum"
+        ],
+        "heart": [
+          "Caramelo",
+          "Chiclete",
+          "Jujuba",
+          "Jasmim",
+          "Ládano"
+        ],
+        "base": [
+          "Açúcar Cristalizado",
+          "Fava Tonka",
+          "Vetiver",
+          "Sândalo",
+          "Madeira de Cashmere",
+          "Patchouli"
+        ]
+      },
+      "unknownNotes": [],
+      "inspiredName": "Vanilla Candy Rock Sugar 42 Kayali",
+      "review": "ok",
+      "fetchedAt": "2026-12-01T01:56:42.446Z"
+    },
+    {
+      "url": "https://intheboxperfumes.com.br/products/whoop-100ml",
+      "name": "Whoop",
+      "size": null,
+      "gender": "Masculino",
+      "family": "Oriental Amadeirada",
+      "notes": {
+        "top": [
+          "Sálvia-esclareia",
+          "Tangerina"
+        ],
+        "heart": [
+          "Caramelo",
+          "Fava-tonka"
+        ],
+        "base": [
+          "Vetiver",
+          "Notas amadeiradas"
+        ]
+      },
+      "notesRaw": {
+        "top": [
+          "Sálvia Esclaréia",
+          "Mandarina"
+        ],
+        "heart": [
+          "Caramelo",
+          "Fava Tonka"
+        ],
+        "base": [
+          "Vetiver",
+          "Notas Amadeiradas"
+        ]
+      },
+      "unknownNotes": [],
+      "inspiredName": "Scandal Pour Homme",
+      "review": "ok",
+      "fetchedAt": "2026-12-01T01:56:53.051Z"
+    },
+    {
+      "url": "https://intheboxperfumes.com.br/products/twice-love-100-ml",
+      "name": "Twice Love",
+      "size": null,
+      "gender": "Feminino",
+      "family": "Floral Frutada Cítrica",
+      "notes": {
+        "top": [
+          "Toranja",
+          "Laranja",
+          "Limão",
+          "Groselha"
+        ],
+        "heart": [
+          "Cana-de-açúcar",
+          "Pau-de-lagoa",
+          "Lírio-do-vale",
+          "Rosa-chá",
+          "Canela"
+        ],
+        "base": [
+          "Almíscar",
+          "Cedro",
+          "Thanaka"
+        ]
+      },
+      "notesRaw": {
+        "top": [
+          "Toranja",
+          "Laranja",
+          "Limão",
+          "Groselha Vermelha"
+        ],
+        "heart": [
+          "Cana-de-açúcar",
+          "Pau-de-Lagoa",
+          "Lírio-do-Vale",
+          "Rosa-chá",
+          "Canela"
+        ],
+        "base": [
+          "Musk",
+          "Cedro",
+          "Thanaka"
+        ]
+      },
+      "unknownNotes": [],
+      "inspiredName": "Cheap & Chic I Love Love",
+      "review": "ok",
+      "fetchedAt": "2026-12-01T01:57:03.690Z"
+    },
+    {
+      "url": "https://intheboxperfumes.com.br/products/versus-pour-homme-100ml",
+      "name": "Versus Pour Homme",
+      "size": null,
+      "gender": "Masculino",
+      "family": "Aromática Fougère",
+      "notes": {
+        "top": [
+          "Limão",
+          "Bergamota",
+          "Neroli",
+          "Rosa centifólia"
+        ],
+        "heart": [
+          "Jacinto",
+          "Cedro",
+          "Sálvia-esclareia",
+          "Gerânio"
+        ],
+        "base": [
+          "Fava-tonka",
+          "Almíscar",
+          "Âmbar"
+        ]
+      },
+      "notesRaw": {
+        "top": [
+          "Limão",
+          "Bergamota",
+          "Néroli",
+          "Rosa Centifólia"
+        ],
+        "heart": [
+          "Jacinto",
+          "Cedro",
+          "Sálvia Esclaréia",
+          "Gerânio"
+        ],
+        "base": [
+          "Fava Tonka",
+          "Musk",
+          "Âmbar"
+        ]
+      },
+      "unknownNotes": [],
+      "inspiredName": "Versace Pour Homme",
+      "review": "ok",
+      "fetchedAt": "2026-12-01T01:57:14.322Z"
+    },
+    {
+      "url": "https://intheboxperfumes.com.br/products/vanilla-dominion-100ml",
+      "name": "Vanilla Dominion",
+      "size": null,
+      "gender": "Masculino",
+      "family": "Oriental Especiada",
+      "notes": {
+        "top": [
+          "Bergamota",
+          "Canela",
+          "Cardamomo",
+          "Flor de laranjeira"
+        ],
+        "heart": [
+          "Baunilha Bourbon",
+          "Elemi"
+        ],
+        "base": [
+          "Praliné",
+          "Ambroxan",
+          "Guaiaco",
+          "Almíscar",
+          "Fava-tonka",
+          "Amêndoa"
+        ]
+      },
+      "notesRaw": {
+        "top": [
+          "Bergamota",
+          "Canela",
+          "Cardamomo",
+          "Flor de Laranjeira"
+        ],
+        "heart": [
+          "Baunilha de Bourbon",
+          "Elemi"
+        ],
+        "base": [
+          "Pralinê",
+          "Ambroxan",
+          "Madeira Guaiac",
+          "Musk",
+          "Fava Tonka",
+          "Amêndoa"
+        ]
+      },
+      "unknownNotes": [],
+      "inspiredName": "Althaïr",
+      "review": "ok",
+      "fetchedAt": "2026-12-01T01:57:24.970Z"
+    },
+    {
+      "url": "https://intheboxperfumes.com.br/products/veneration-100-ml",
+      "name": "Veneration",
+      "size": null,
+      "gender": "Masculino",
+      "family": "Amadeirada Especiada",
+      "notes": {
+        "top": [
+          "Limão"
+        ],
+        "heart": [
+          "Café"
+        ],
+        "base": [
+          "Patchouli"
+        ]
+      },
+      "notesRaw": {
+        "top": [
+          "Limão"
+        ],
+        "heart": [
+          "Café"
+        ],
+        "base": [
+          "Patchouli"
+        ]
+      },
+      "unknownNotes": [],
+      "inspiredName": "Devotion Pour Homme Eau de Parfum",
+      "review": "ok",
+      "fetchedAt": "2026-12-01T01:57:35.611Z"
+    },
+    {
+      "url": "https://intheboxperfumes.com.br/products/turim-100ml",
+      "name": "Turim",
+      "size": null,
+      "gender": "Masculino",
+      "family": "Aromática",
+      "notes": {
+        "top": [
+          "Hortelã",
+          "Limão",
+          "Manjericão",
+          "Tomilho"
+        ],
+        "heart": [
+          "Cassis",
+          "Lavanda",
+          "Alecrim",
+          "Jasmim"
+        ],
+        "base": [
+          "Almíscar",
+          "Verbena"
+        ]
+      },
+      "notesRaw": {
+        "top": [
+          "Hortelã",
+          "Limão",
+          "Manjericão",
+          "Tomilho"
+        ],
+        "heart": [
+          "Groselha Preta",
+          "Lavanda",
+          "Alecrim",
+          "Jasmim"
+        ],
+        "base": [
+          "Musk",
+          "Verbena"
+        ]
+      },
+      "unknownNotes": [],
+      "inspiredName": "Torino 21",
+      "review": "ok",
+      "fetchedAt": "2026-12-01T01:57:46.266Z"
+    },
+    {
+      "url": "https://intheboxperfumes.com.br/products/ultramen-100ml",
+      "name": "Ultramen",
+      "size": null,
+      "gender": "Masculino",
+      "family": "Oriental Fougère",
+      "notes": {
+        "top": [
+          "Pera",
+          "Lavanda",
+          "Hortelã",
+          "Bergamota",
+          "Limão"
+        ],
+        "heart": [
+          "Canela",
+          "Sálvia-esclareia",
+          "Alcaravia"
+        ],
+        "base": [
+          "Casca de baunilha negra",
+          "Âmbar",
+          "Patchouli",
+          "Cedro"
+        ]
+      },
+      "notesRaw": {
+        "top": [
+          "Pera",
+          "Lavanda",
+          "Hortelã",
+          "Bergamota",
+          "Limão"
+        ],
+        "heart": [
+          "Canela",
+          "Sálvia Esclaréia",
+          "Alcarávia"
+        ],
+        "base": [
+          "Casca de Baunilha Negra",
+          "Âmbar",
+          "Patchouli",
+          "Cedro"
+        ]
+      },
+      "unknownNotes": [],
+      "inspiredName": "Ultra Male",
+      "review": "ok",
+      "fetchedAt": "2026-12-01T01:57:57.439Z"
+    },
+    {
+      "url": "https://intheboxperfumes.com.br/products/unique-red-100ml",
+      "name": "Unique Red",
+      "size": null,
+      "gender": "Unissex",
+      "family": "Oriental Floral",
+      "notes": {
+        "top": [
+          "Açafrão",
+          "Jasmim"
+        ],
+        "heart": [
+          "Amberwood",
+          "Âmbar-gris"
+        ],
+        "base": [
+          "Bálsamo de abeto",
+          "Cedro"
+        ]
+      },
+      "notesRaw": {
+        "top": [
+          "Açafrão",
+          "Jasmim"
+        ],
+        "heart": [
+          "Madeira de Âmbar",
+          "Ambergris"
+        ],
+        "base": [
+          "Resina de Abeto",
+          "Cedro"
+        ]
+      },
+      "unknownNotes": [],
+      "inspiredName": "Baccarat Rouge 540",
+      "review": "ok",
+      "fetchedAt": "2026-12-01T01:58:08.092Z"
+    },
+    {
+      "url": "https://intheboxperfumes.com.br/products/lux-de-vie-100ml",
+      "name": "Lux de Vie",
+      "size": null,
+      "gender": null,
+      "family": "Floral Frutada Gourmand",
+      "notes": {
+        "top": [
+          "Cassis",
+          "Pera"
+        ],
+        "heart": [
+          "Íris",
+          "Jasmim",
+          "Flor de laranjeira"
+        ],
+        "base": [
+          "Praliné",
+          "Baunilha",
+          "Patchouli",
+          "Fava-tonka"
+        ]
+      },
+      "notesRaw": {
+        "top": [
+          "Groselha Preta",
+          "Pera"
+        ],
+        "heart": [
+          "Íris",
+          "Jasmim",
+          "Flor de Laranjeira"
+        ],
+        "base": [
+          "Pralinê",
+          "Baunilha",
+          "Patchouli",
+          "Fava Tonka"
+        ]
+      },
+      "unknownNotes": [],
+      "inspiredName": null,
+      "review": "ok",
+      "fetchedAt": "2026-12-01T01:58:18.761Z"
+    },
+    {
+      "url": "https://intheboxperfumes.com.br/products/codex-supreme-100ml",
+      "name": "Codex Supreme",
+      "size": null,
+      "gender": "Masculino",
+      "family": "Oriental Fougère",
+      "notes": {
+        "top": [
+          "Tangerina",
+          "Bergamota",
+          "Limão"
+        ],
+        "heart": [
+          "Alecrim",
+          "Lavanda"
+        ],
+        "base": [
+          "Baunilha",
+          "Fava-tonka",
+          "Almíscar",
+          "Cedro",
+          "Camurça"
+        ]
+      },
+      "notesRaw": {
+        "top": [
+          "Mandarina",
+          "Bergamota",
+          "Limão"
+        ],
+        "heart": [
+          "Alecrim",
+          "Lavanda"
+        ],
+        "base": [
+          "Baunilha",
+          "Fava Tonka",
+          "Musk",
+          "Cedro",
+          "Camurça"
+        ]
+      },
+      "unknownNotes": [],
+      "inspiredName": "Armani Code Eau de Parfum (versão 2021)",
+      "review": "ok",
+      "fetchedAt": "2026-12-01T01:58:29.425Z"
+    },
+    {
+      "url": "https://intheboxperfumes.com.br/products/lemon-vanilla-amp-wood-100ml",
+      "name": "Lemon Vanilla & Wood",
+      "size": null,
+      "gender": "Masculino",
+      "family": "Cítrica Amadeirada",
+      "notes": {
+        "top": [
+          "Limão",
+          "Bergamota"
+        ],
+        "heart": [
+          "Sândalo",
+          "Notas amadeiradas"
+        ],
+        "base": [
+          "Baunilha de Madagascar",
+          "Vetiver"
+        ]
+      },
+      "notesRaw": {
+        "top": [
+          "Limão",
+          "Bergamota"
+        ],
+        "heart": [
+          "Sândalo",
+          "Notas Amadeiradas"
+        ],
+        "base": [
+          "Baunilha de Madagascar",
+          "Vetiver"
+        ]
+      },
+      "unknownNotes": [],
+      "inspiredName": "Allure Homme Edition Blanche EDP",
+      "review": "ok",
+      "fetchedAt": "2026-12-01T01:58:40.081Z"
+    },
+    {
+      "url": "https://intheboxperfumes.com.br/products/lord-town-100ml",
+      "name": "Lord Town",
+      "size": null,
+      "gender": "Masculino",
+      "family": "Oriental Floral",
+      "notes": {
+        "top": [
+          "Maçã",
+          "Lavanda",
+          "Bergamota",
+          "Tangerina"
+        ],
+        "heart": [
+          "Gerânio",
+          "Violeta",
+          "Jasmim"
+        ],
+        "base": [
+          "Baunilha",
+          "Cardamomo",
+          "Sândalo",
+          "Pimenta",
+          "Patchouli",
+          "Guaiaco"
+        ]
+      },
+      "notesRaw": {
+        "top": [
+          "Maçã",
+          "Lavanda",
+          "Bergamota",
+          "Mandarina"
+        ],
+        "heart": [
+          "Gerânio",
+          "Violeta",
+          "Jasmim"
+        ],
+        "base": [
+          "Baunilha",
+          "Cardamomo",
+          "Sândalo",
+          "Pimenta",
+          "Patchouli",
+          "Madeira Guaiac"
+        ]
+      },
+      "unknownNotes": [],
+      "inspiredName": "Layton",
+      "review": "ok",
+      "fetchedAt": "2026-12-01T01:58:50.779Z"
+    },
+    {
+      "url": "https://intheboxperfumes.com.br/products/fleur-delicate-100ml",
+      "name": "Fleur Délicate",
+      "size": null,
+      "gender": "Feminino",
+      "family": "Floral",
+      "notes": {
+        "top": [
+          "Peônia",
+          "Lichia",
+          "Frésia"
+        ],
+        "heart": [
+          "Rosa",
+          "Lírio-do-vale",
+          "Magnólia"
+        ],
+        "base": [
+          "Cedro",
+          "Âmbar"
+        ]
+      },
+      "notesRaw": {
+        "top": [
+          "Peônia",
+          "Lichia",
+          "Frésia"
+        ],
+        "heart": [
+          "Rosa",
+          "Lírio-do-Vale",
+          "Magnólia"
+        ],
+        "base": [
+          "Cedro da Virgínia",
+          "Âmbar"
+        ]
+      },
+      "unknownNotes": [],
+      "inspiredName": "Chloé Eau de Parfum",
+      "review": "ok",
+      "fetchedAt": "2026-12-01T01:59:01.704Z"
+    },
+    {
+      "url": "https://intheboxperfumes.com.br/products/la-belle-fleur-100ml",
+      "name": "La Belle Fleur",
+      "size": null,
+      "gender": "Feminino",
+      "family": "Floral",
+      "notes": {
+        "top": [
+          "Laranja",
+          "Pera",
+          "Petitgrain"
+        ],
+        "heart": [
+          "Ylang-ylang",
+          "Flor de laranjeira",
+          "Jasmim sambac"
+        ],
+        "base": [
+          "Âmbar",
+          "Baunilha",
+          "Sândalo"
+        ]
+      },
+      "notesRaw": {
+        "top": [
+          "Laranja",
+          "Pera",
+          "Petitgrain"
+        ],
+        "heart": [
+          "Ylang-Ylang",
+          "Flor de Laranjeira",
+          "Jasmim Sambac"
+        ],
+        "base": [
+          "Âmbar",
+          "Baunilha",
+          "Sândalo"
+        ]
+      },
+      "unknownNotes": [],
+      "inspiredName": null,
+      "review": "ok",
+      "fetchedAt": "2026-12-01T01:59:12.352Z"
+    },
+    {
+      "url": "https://intheboxperfumes.com.br/products/homine-optimum-100ml",
+      "name": "Homine Optimum",
+      "size": null,
+      "gender": "Masculino",
+      "family": "Oriental Amadeirada",
+      "notes": {
+        "top": [
+          "Cardamomo"
+        ],
+        "heart": [
+          "Lavanda",
+          "Íris"
+        ],
+        "base": [
+          "Baunilha",
+          "Notas orientais",
+          "Notas amadeiradas"
+        ]
+      },
+      "notesRaw": {
+        "top": [
+          "Cardamomo"
+        ],
+        "heart": [
+          "Lavanda",
+          "Íris"
+        ],
+        "base": [
+          "Baunilha",
+          "Notas Orientais",
+          "Notas Amadeiradas"
+        ]
+      },
+      "unknownNotes": [],
+      "inspiredName": "Le Male Le Parfum",
+      "review": "ok",
+      "fetchedAt": "2026-12-01T01:59:22.942Z"
+    },
+    {
+      "url": "https://intheboxperfumes.com.br/products/grand-cheval-100ml",
+      "name": "Grand Cheval",
+      "size": null,
+      "gender": "Masculino",
+      "family": "Oriental Amadeirada",
+      "notes": {
+        "top": [
+          "Cardamomo",
+          "Heliotrópio",
+          "Pimenta-rosa",
+          "Bergamota"
+        ],
+        "heart": [
+          "Amêndoa amarga",
+          "Lavanda",
+          "Jasmim",
+          "Gerânio"
+        ],
+        "base": [
+          "Baunilha",
+          "Guaiaco",
+          "Oud",
+          "Sândalo",
+          "Âmbar"
+        ]
+      },
+      "notesRaw": {
+        "top": [
+          "Cardamomo",
+          "Heliotrópio",
+          "Pimenta Rosa",
+          "Bergamota"
+        ],
+        "heart": [
+          "Amêndoa Amarga",
+          "Lavanda",
+          "Jasmim",
+          "Gerânio"
+        ],
+        "base": [
+          "Baunilha",
+          "Madeira Guaiac",
+          "Oud",
+          "Sândalo",
+          "Âmbar"
+        ]
+      },
+      "unknownNotes": [],
+      "inspiredName": "Pegasus Exclusif",
+      "review": "ok",
+      "fetchedAt": "2026-12-01T01:59:33.623Z"
+    },
+    {
+      "url": "https://intheboxperfumes.com.br/products/irish-green-man-100ml",
+      "name": "Irish Green Man",
+      "size": null,
+      "gender": "Masculino",
+      "family": "Amadeirada Floral Musk",
+      "notes": {
+        "top": [
+          "Verbena",
+          "Íris"
+        ],
+        "heart": [
+          "Folha de violeta"
+        ],
+        "base": [
+          "Âmbar-gris",
+          "Sândalo"
+        ]
+      },
+      "notesRaw": {
+        "top": [
+          "Lúcia-lima",
+          "Íris"
+        ],
+        "heart": [
+          "Folha de Violeta"
+        ],
+        "base": [
+          "Ambergris",
+          "Sândalo"
+        ]
+      },
+      "unknownNotes": [],
+      "inspiredName": "Green Irish Tweed",
+      "review": "ok",
+      "fetchedAt": "2026-12-01T01:59:44.307Z"
+    },
+    {
+      "url": "https://intheboxperfumes.com.br/products/elian-100ml",
+      "name": "Elian",
+      "size": null,
+      "gender": "Feminino",
+      "family": "Floral Amadeirada",
+      "notes": {
+        "top": [
+          "Jasmim sambac"
+        ],
+        "heart": [
+          "Cashmeran"
+        ],
+        "base": [
+          "Âmbar"
+        ]
+      },
+      "notesRaw": {
+        "top": [
+          "Acorde de Jasmim Sambac"
+        ],
+        "heart": [
+          "Acorde Cashmeran Wood"
+        ],
+        "base": [
+          "Acorde Âmbar"
+        ]
+      },
+      "unknownNotes": [],
+      "inspiredName": "Alien",
+      "review": "ok",
+      "fetchedAt": "2026-12-01T01:59:55.052Z"
+    },
+    {
+      "url": "https://intheboxperfumes.com.br/products/la-deesse-100ml",
+      "name": "La Déesse",
+      "size": null,
+      "gender": "Feminino",
+      "family": "Oriental Floral",
+      "notes": {
+        "top": [
+          "Tangerina",
+          "Jasmim",
+          "Flor de gengibre"
+        ],
+        "heart": [
+          "Baunilha",
+          "Notas salgadas"
+        ],
+        "base": [
+          "Âmbar-gris",
+          "Madeira de cashmere",
+          "Sândalo"
+        ]
+      },
+      "notesRaw": {
+        "top": [
+          "Tangerina Verde",
+          "Jasmim",
+          "Flor de Gengibre"
+        ],
+        "heart": [
+          "Baunilha",
+          "Notas Salgadas"
+        ],
+        "base": [
+          "Ambergris",
+          "Madeira de Cashmere",
+          "Sândalo"
+        ]
+      },
+      "unknownNotes": [],
+      "inspiredName": "Olympéa",
+      "review": "ok",
+      "fetchedAt": "2026-12-01T02:00:05.782Z"
+    },
+    {
+      "url": "https://intheboxperfumes.com.br/products/capri-wind-100ml",
+      "name": "Capri Wind",
+      "size": null,
+      "gender": "Masculino",
+      "family": "Amadeirada Aromática",
+      "notes": {
+        "top": [
+          "Pimenta-preta"
+        ],
+        "heart": [
+          "Figo"
+        ],
+        "base": [
+          "Patchouli"
+        ]
+      },
+      "notesRaw": {
+        "top": [
+          "Pimenta Preta"
+        ],
+        "heart": [
+          "Figo"
+        ],
+        "base": [
+          "Patchouli"
+        ]
+      },
+      "unknownNotes": [],
+      "inspiredName": "Light Blue Capri In Love EDP",
+      "review": "ok",
+      "fetchedAt": "2026-12-01T02:00:16.487Z"
+    },
+    {
+      "url": "https://intheboxperfumes.com.br/products/cotton-veil-100ml",
+      "name": "Cotton Veil",
+      "size": null,
+      "gender": "Feminino",
+      "family": "Floral Frutada",
+      "notes": {
+        "top": [
+          "Aldeídos",
+          "Pêssego",
+          "Bergamota",
+          "Tangerina"
+        ],
+        "heart": [
+          "Flor de laranjeira",
+          "Petalia",
+          "Lírio-do-vale",
+          "Vetiver",
+          "Mahonia"
+        ],
+        "base": [
+          "Almíscar",
+          "Ambroxan",
+          "Akigalawood",
+          "Baunilha"
+        ]
+      },
+      "notesRaw": {
+        "top": [
+          "Aldeídos",
+          "Pêssego Branco",
+          "Bergamota",
+          "Mandarina"
+        ],
+        "heart": [
+          "Flor de Laranjeira",
+          "Petalia",
+          "Lírio-do-Vale",
+          "Vetiver",
+          "Uva do Oregon"
+        ],
+        "base": [
+          "Musk",
+          "Ambroxan",
+          "Akigalawood",
+          "Baunilha"
+        ]
+      },
+      "unknownNotes": [],
+      "inspiredName": "Valaya",
+      "review": "ok",
+      "fetchedAt": "2026-12-01T02:00:27.238Z"
+    },
+    {
+      "url": "https://intheboxperfumes.com.br/products/infinite-horizon-100-ml",
+      "name": "Infinite Horizon",
+      "size": null,
+      "gender": null,
+      "family": "Cítrica Aromática",
+      "notes": {
+        "top": [
+          "Cidra",
+          "Bergamota"
+        ],
+        "heart": [
+          "Neroli",
+          "Gengibre",
+          "Canela"
+        ],
+        "base": [
+          "Ambroxan",
+          "Chá preto"
+        ]
+      },
+      "notesRaw": {
+        "top": [
+          "Cidra Siciliana",
+          "Bergamota da Calábria"
+        ],
+        "heart": [
+          "Néroli da Tunísia",
+          "Gengibre Nigeriano",
+          "Canela do Ceilão"
+        ],
+        "base": [
+          "Ambroxan",
+          "Chá Preto Chinês"
+        ]
+      },
+      "unknownNotes": [],
+      "inspiredName": "Imagination",
+      "review": "ok",
+      "fetchedAt": "2026-12-01T02:00:37.927Z"
+    },
+    {
+      "url": "https://intheboxperfumes.com.br/products/spiced-agarwood-100ml",
+      "name": "Spiced Agarwood",
+      "size": null,
+      "gender": "Masculino",
+      "family": "Oriental Amadeirada",
+      "notes": {
+        "top": [
+          "Especiarias",
+          "Olíbano",
+          "Gengibre",
+          "Bergamota"
+        ],
+        "heart": [
+          "Rosa centifólia"
+        ],
+        "base": [
+          "Alcaçuz",
+          "Mirra",
+          "Oud",
+          "Fava-tonka",
+          "Sândalo",
+          "Patchouli"
+        ]
+      },
+      "notesRaw": {
+        "top": [
+          "Especiarias",
+          "Olíbano",
+          "Gengibre",
+          "Bergamota"
+        ],
+        "heart": [
+          "Rosa Centifólia"
+        ],
+        "base": [
+          "Alcaçuz",
+          "Mirra",
+          "Oud",
+          "Fava Tonka",
+          "Sândalo",
+          "Patchouli"
+        ]
+      },
+      "unknownNotes": [],
+      "inspiredName": "Oud Zarian",
+      "review": "ok",
+      "fetchedAt": "2026-12-01T02:00:48.646Z"
+    }
+  ],
+  "skipped": [],
+  "updatedAt": "2026-12-01T02:00:48.646Z"
+}
