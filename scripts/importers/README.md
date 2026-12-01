@@ -44,7 +44,7 @@ Verificado em 25/10/2026 (termos de uso + robots.txt). Rever antes de cada nova 
 | Parfumo | parfumo.com | ⏸ Base protegida pelo direito europeu de bases de dados; há contato de licenciamento — só com autorização. |
 | Basenotes | basenotes.com | ⛔ Acesso negado (403). |
 | Open Beauty Facts | openbeautyfacts.org | ⛔ robots.txt bloqueia robôs de IA; sem pirâmide. |
-| In The Box | intheboxperfumes.com.br | ⛔ Bloqueado por proteção antirrobô (Cloudflare). Mesmo caminho acima. |
+| In The Box | intheboxperfumes.com.br | ✅ Rev. 01/12/2026: sem o bloqueio anterior; robots.txt libera produtos; termos sem proibição a robôs. Pirâmide e família em português, e a marca cita o perfume de referência ("agradará quem aprecia X") → vira "Inspirado em". **Fotos não**: rodapé "todos os direitos reservados", sem licença. `inthebox.mjs` |
 
 Marcas bloqueadas podem entrar pelo **cadastro manual** no painel (`/admin` → Perfumes), com a fonte citada.
 
@@ -56,6 +56,9 @@ NODE_USE_ENV_PROXY=1 node scripts/importers/lattafa.mjs --limit 30
 NODE_USE_ENV_PROXY=1 node scripts/importers/lattafa.mjs --only /art-of-universe/
 # lojas Shopify (afnan | swiss-arabian | khadlaj)
 NODE_USE_ENV_PROXY=1 node scripts/importers/shopify.mjs afnan --limit 100
+# In The Box (pirâmide já em português; grafias novas em scripts/importers/inthebox-aliases.json)
+NODE_USE_ENV_PROXY=1 node scripts/importers/inthebox.mjs
+node scripts/importers/inthebox.mjs --retranslate   # reaplica as grafias sem acessar o site
 # Wikidata (todas as marcas de uma vez; marcas com site oficial importado ficam de fora)
 NODE_USE_ENV_PROXY=1 node scripts/importers/wikidata.mjs
 ```

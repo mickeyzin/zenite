@@ -283,6 +283,26 @@ await as("authenticated", ADMIN, async () => {
   check("admin marca inspiração", !ok.error && ok.rows.length === 1, ok.error);
 });
 
+// ——— aprovação com família e referência citada pela marca ———
+{
+  const refP = (await db.query(`select slug, name from perfumes p where id = '${pubId}'`)).rows[0];
+  const refName = refP.name.replace(/'/g, "''").replace(/"/g, '\\"');
+  await db.exec(`insert into import_drafts (source, url, brand_slug, payload) values
+    ('in-the-box', 'https://itb.local/a', 'in-the-box', '{"name":"Copia Pub","brandName":"In The Box","family":"Cítrica Aromática","inspiredName":"${refName}","notes":{"top":["Bergamota"],"heart":[],"base":[]}}'),
+    ('in-the-box', 'https://itb.local/b', 'in-the-box', '{"name":"Outra","brandName":"In The Box","inspiredName":"Desconhecido X"}')`);
+  const ids = (await db.query(`select id, url from import_drafts where source = 'in-the-box' order by url`)).rows;
+  await as("authenticated", ADMIN, async () => {
+    const a = await tryq(`select public.approve_draft('${ids[0].id}') as id`);
+    const b = await tryq(`select public.approve_draft('${ids[1].id}') as id`);
+    check("aprova rascunho com família e referência", !a.error && !b.error, a.error ?? b.error);
+    const pa = (await db.query(`select p.family, p.family_status, i.slug ref, p.inspired_by_name, p.inspired_note from perfumes p left join perfumes i on i.id = p.inspired_by_id where p.id = '${a.rows[0].id}'`)).rows[0];
+    check("família da marca entra verificada", pa.family === "Cítrica Aromática" && pa.family_status === "verificado", JSON.stringify(pa));
+    check("referência liga ao perfume do catálogo", pa.ref === refP.slug && pa.inspired_by_name === null && /In The Box/.test(pa.inspired_note), JSON.stringify(pa));
+    const pb = (await db.query(`select inspired_by_id, inspired_by_name from perfumes where id = '${b.rows[0].id}'`)).rows[0];
+    check("referência fora do catálogo fica só com o nome", pb.inspired_by_id === null && pb.inspired_by_name === "Desconhecido X", JSON.stringify(pb));
+  });
+}
+
 // ——— conexão com o Mercado Livre (tokens) ———
 await as("authenticated", ADMIN, async () => {
   const w = await tryq(`insert into integration_tokens (provider, access_token, expires_at) values ('mercadolivre', 'tok', now()) on conflict (provider) do update set access_token = excluded.access_token returning provider`);

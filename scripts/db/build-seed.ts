@@ -57,6 +57,7 @@ const brands = [
   { slug: "afnan", name: "Afnan", website: "https://afnan.com" },
   { slug: "swiss-arabian", name: "Swiss Arabian", website: "https://swissarabian.com" },
   { slug: "khadlaj", name: "Khadlaj", website: "https://khadlaj-perfumes.com" },
+  { slug: "in-the-box", name: "In The Box", website: "https://intheboxperfumes.com.br" },
 ];
 brands.forEach((b) => out.push(`insert into public.brands (slug, name, website) values (${q(b.slug)}, ${q(b.name)}, ${q(b.website)}) on conflict (slug) do nothing;`));
 
@@ -102,7 +103,7 @@ on conflict (perfume_id) do nothing;`);
 
 // ——— Rascunhos importados ———
 // Só os campos que o painel e a aprovação usam (o texto original fica no repositório).
-const KEEP = ["name", "sku", "size", "gender", "notes", "unknownNotes", "review", "brand", "brandName", "year", "perfumers", "sourceLabel", "notesStatus", "notesNote", "imageUrl", "imageCredit", "imageLicense", "imagePage"];
+const KEEP = ["name", "sku", "size", "gender", "notes", "unknownNotes", "review", "brand", "brandName", "year", "perfumers", "sourceLabel", "notesStatus", "notesNote", "imageUrl", "imageCredit", "imageLicense", "imagePage", "family", "inspiredName"];
 const slim = (it: Record<string, unknown>) => Object.fromEntries(KEEP.filter((k) => it[k] !== undefined && it[k] !== null).map((k) => [k, it[k]]));
 type Row = { source: string; url: string; brand_slug: string; payload: Record<string, unknown>; status: string; linked: string | null; fetched_at: string | null };
 const perBrand = new Map<string, Row[]>();
