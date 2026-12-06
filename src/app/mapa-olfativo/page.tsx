@@ -1,10 +1,10 @@
 import type { Metadata } from "next";
-import { QuizView } from "@/components/quiz/QuizView";
+import { MapaOlfativo } from "@/components/quiz/MapaOlfativo";
 import { getPerfumes } from "@/data/catalog";
 
 export const metadata: Metadata = {
   title: "Mapa olfativo",
-  description: "Responda a perguntas rápidas sobre famílias, notas, intensidade e ocasião e descubra os perfumes do catálogo da Zênite mais compatíveis com você.",
+  description: "Converse com a guia da Zênite sobre ocasião, estilo e perfumes que você ama: suas preferências viram uma constelação e revelam o perfume mais indicado do catálogo.",
   alternates: { canonical: "/mapa-olfativo" },
 };
 
@@ -17,11 +17,11 @@ export default async function MapaOlfativoPage() {
         </p>
         <h1 className="stage-title">Descubra o seu mapa</h1>
         <p className="review-method">
-          Perguntas rápidas sobre o que você gosta. As respostas viram um perfil de acordes e são comparadas com o perfil estimado
-          de cada perfume do catálogo, no seu navegador.
+          Converse com a guia da Zênite: cada coisa que ela entender sobre você acende uma estrela. No fim, as estrelas formam a sua
+          constelação e revelam o perfume do catálogo mais indicado para o que você procura.
         </p>
       </header>
-      <QuizView catalog={await getPerfumes()} aiEnabled={Boolean(process.env.OPENAI_API_KEY)} />
+      <MapaOlfativo catalog={await getPerfumes()} aiEnabled={Boolean(process.env.OPENAI_API_KEY)} />
     </main>
   );
 }

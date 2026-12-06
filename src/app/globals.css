@@ -1142,3 +1142,65 @@ body {
 .admin-paste.has-img { border: 1px solid var(--z-cyan); }
 .admin-paste-new { position: absolute; bottom: 2px; left: 2px; background: rgba(3,4,11,.8); color: var(--z-cyan); font-size: .6rem; padding: 0 .25rem; border-radius: 3px; }
 @media (max-width: 600px) { .admin-links-row { grid-template-columns: 56px 1fr; } .admin-links-row > .admin-link { grid-column: 2; justify-self: start; } }
+
+/* ——— Mapa olfativo: conversa astral ——— */
+.astral-modes { display: flex; flex-wrap: wrap; gap: .5rem; margin-bottom: 1rem; }
+.astral { max-width: 56rem; display: grid; gap: 1rem; padding: 1rem; border: 1px solid var(--z-line); border-radius: 18px; overflow: hidden;
+  background: radial-gradient(ellipse at 50% 0%, rgba(121,40,202,.22), transparent 60%), radial-gradient(ellipse at 80% 100%, rgba(18,105,211,.18), transparent 55%), var(--z-glass); }
+@media (min-width: 768px) { .astral { padding: 1.5rem; } }
+.astral-sky { width: 100%; height: auto; display: block; border-radius: 14px; background: radial-gradient(ellipse at 50% 40%, rgba(7,19,43,.9), rgba(3,4,11,.95)); }
+.astral-dust { fill: #cfd8ff; opacity: .5; animation: astral-twinkle 3.4s ease-in-out infinite; }
+@keyframes astral-twinkle { 0%, 100% { opacity: .2; } 50% { opacity: .8; } }
+.astral-star { animation: astral-born .9s cubic-bezier(.2,.9,.3,1.3) both; transform-box: fill-box; transform-origin: center; }
+.astral-star .astral-halo { animation: astral-pulse 2.6s ease-in-out infinite; transform-origin: center; transform-box: fill-box; }
+.astral-core { fill: #fff; filter: drop-shadow(0 0 4px #9fe6ff) drop-shadow(0 0 10px rgba(166,92,255,.8)); }
+.kind-evitar .astral-core { fill: #ffb3c0; }
+.kind-referencia .astral-core { fill: #ffe9a8; }
+.astral-label { fill: #e6e9ff; font-size: 13px; letter-spacing: .04em; paint-order: stroke; stroke: rgba(3,4,11,.85); stroke-width: 4px; animation: astral-fade 1s .3s both; }
+.astral-empty { fill: var(--z-muted); font-size: 14px; font-style: italic; }
+@keyframes astral-born { 0% { opacity: 0; transform: scale(.1); } 60% { opacity: 1; transform: scale(1.6); } 100% { transform: scale(1); } }
+@keyframes astral-pulse { 0%, 100% { opacity: .55; transform: scale(.85); } 50% { opacity: 1; transform: scale(1.15); } }
+@keyframes astral-fade { from { opacity: 0; } }
+.astral-line { stroke: rgba(159,230,255,.85); stroke-width: 1.4; stroke-dasharray: 1; stroke-dashoffset: 1; filter: drop-shadow(0 0 3px rgba(49,199,243,.9));
+  animation: astral-draw .8s ease-out forwards; }
+@keyframes astral-draw { to { stroke-dashoffset: 0; } }
+.astral-sky.is-linking .astral-halo { animation-duration: 1s; }
+.astral-sky.is-revealed { animation: astral-flash 1.2s ease-out; }
+@keyframes astral-flash { 0% { filter: brightness(2.2) saturate(1.4); } 100% { filter: none; } }
+.astral-status { text-align: center; color: var(--z-cyan); letter-spacing: .14em; text-transform: uppercase; font-size: .75rem; animation: astral-twinkle 1.6s infinite; }
+.astral-chat { display: grid; gap: .8rem; }
+.astral-log { display: grid; gap: .6rem; max-height: 22rem; overflow-y: auto; padding: .2rem .1rem; }
+.astral-msg { display: flex; gap: .6rem; align-items: flex-start; max-width: 85%; margin: 0; line-height: 1.55; font-size: .95rem; animation: astral-fade .4s both; }
+.astral-msg > span:last-child { padding: .65rem .9rem; border-radius: 14px; }
+.astral-msg.is-assistant > span:last-child { background: rgba(121,40,202,.16); border: 1px solid rgba(166,92,255,.3); color: #ecebff; border-top-left-radius: 4px; }
+.astral-msg.is-user { margin-left: auto; flex-direction: row-reverse; }
+.astral-msg.is-user > span:last-child { background: rgba(49,199,243,.14); border: 1px solid rgba(49,199,243,.32); color: #e6f8ff; border-top-right-radius: 4px; }
+.astral-avatar { flex: none; width: 1.9rem; height: 1.9rem; border-radius: 50%; display: grid; place-items: center; color: #fff; font-size: .9rem;
+  background: radial-gradient(circle, rgba(159,230,255,.6), rgba(121,40,202,.7)); box-shadow: 0 0 14px rgba(166,92,255,.6); }
+.astral-msg.is-typing i { display: inline-block; width: 6px; height: 6px; margin: 0 2px; border-radius: 50%; background: #cdb6ff; animation: astral-twinkle 1s infinite; }
+.astral-msg.is-typing i:nth-child(2) { animation-delay: .2s; }
+.astral-msg.is-typing i:nth-child(3) { animation-delay: .4s; }
+.astral-options { display: flex; flex-wrap: wrap; gap: .45rem; }
+.astral-chip { padding: .45rem .85rem; border-radius: 999px; border: 1px solid rgba(166,92,255,.45); background: rgba(121,40,202,.12); color: #ecebff; font-size: .85rem; transition: background .2s, border-color .2s; }
+.astral-chip:hover:not(:disabled) { background: rgba(121,40,202,.3); border-color: var(--z-violet); }
+.astral-input { display: flex; gap: .5rem; }
+.astral-input input { flex: 1; min-width: 0; padding: .7rem .9rem; border-radius: 999px; border: 1px solid var(--z-line); background: rgba(3,6,18,.7); color: var(--z-white); font: inherit; }
+.astral-input input:focus { outline: none; border-color: var(--z-cyan); box-shadow: 0 0 0 3px rgba(49,199,243,.12); }
+.astral-foot, .astral-ready { display: flex; flex-wrap: wrap; gap: 1rem; align-items: center; }
+.astral-note { font-size: .72rem; color: var(--z-muted); margin: 0; }
+.astral-result { display: grid; gap: 1rem; animation: astral-fade .9s both; }
+.astral-best { display: grid; gap: 1.2rem; align-items: start; }
+@media (min-width: 640px) { .astral-best { grid-template-columns: 220px 1fr; } }
+.astral-best-img { display: block; border-radius: 12px; overflow: hidden; box-shadow: 0 0 40px rgba(121,40,202,.45); max-width: 260px; }
+.astral-best-img img { width: 100%; height: auto; display: block; }
+.astral-best p { color: #dfe3f6; line-height: 1.6; }
+.astral-stars-used { font-size: .85rem; color: var(--z-cyan) !important; }
+.astral-more { list-style: none; padding: 0; margin: 0; display: grid; gap: .7rem; }
+.astral-more li { border: 1px solid var(--z-line); border-radius: 10px; padding: .8rem 1rem; }
+.astral-more a { color: var(--z-white); font-family: var(--font-serif); font-size: 1.1rem; }
+.astral-more span { margin-left: .6rem; color: var(--z-muted); font-size: .8rem; }
+.astral-more p { margin: .3rem 0 0; font-size: .88rem; color: #cfd4ee; }
+@media (prefers-reduced-motion: reduce) {
+  .astral *, .astral-sky * { animation: none !important; }
+  .astral-line { stroke-dashoffset: 0; }
+}
